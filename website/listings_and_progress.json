@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-21T06:54:45+09:00",
+  "generated_at": "2026-12-02T00:18:18+09:00",
   "period": {
-    "start": "2026-11-21",
-    "end": "2026-12-31"
+    "start": "2026-12-02",
+    "end": "2027-01-11"
   },
   "shops": [
     {
@@ -37,91 +37,6 @@
     },
     {
       "address": null,
-      "station": "大手町駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "フェスティブアフタヌーンティー （11/16～）（平日限定）",
-          "price_yen": 9800,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:24+09:00",
-          "source_url": "https://restaurant.ikyu.com/115189/plan12835763"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9800,
-      "name": "フォーシーズンズホテル東京大手町 / THE LOUNGE",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c10",
-      "candidate_no": 10,
-      "origin": "list",
-      "genre": "ラウンジ"
-    },
-    {
-      "address": null,
-      "station": "東京駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "マロン・洋梨アフタヌーンティー タイムレスエレガンス【2時間制】（月～木曜の平日限定）",
-          "price_yen": 7900,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:27+09:00",
-          "source_url": "https://restaurant.ikyu.com/102900/plan12787122"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 7900,
-      "name": "東京ステーションホテル / ロビーラウンジ",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c39",
-      "candidate_no": 39,
-      "origin": "list",
-      "genre": "ラウンジ"
-    },
-    {
-      "address": null,
-      "station": "東京駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "カメリアイブニングアフタヌーンティー＋乾杯ドリンク＋2時間フリー",
-          "price_yen": 8500,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:30+09:00",
-          "source_url": "https://restaurant.ikyu.com/102901/plan12854246"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 8500,
-      "name": "東京ステーションホテル / バー＆カフェ カメリア（2F）",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c33",
-      "candidate_no": 33,
-      "origin": "list",
-      "genre": "バー＆カフェ"
-    },
-    {
-      "address": null,
       "station": "三越前駅",
       "source_site": "一休.com",
       "plans": [
@@ -148,120 +63,6 @@
       "candidate_no": 5,
       "origin": "list",
       "genre": "ラウンジ"
-    },
-    {
-      "address": null,
-      "station": "東京駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【オータム アフタヌーンティー】秋の味覚を心ゆくまで堪能！（11/1～11/30）",
-          "price_yen": 9867,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "season": [
-            "season"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:39+09:00",
-          "source_url": "https://restaurant.ikyu.com/100707/plan12791492"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9867,
-      "name": "シャングリ・ラ 東京 / ザ・ロビーラウンジ",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c11",
-      "candidate_no": 11,
-      "origin": "list",
-      "genre": "ロビーラウンジ"
-    },
-    {
-      "address": null,
-      "station": "大手町駅／二重橋前駅／東京駅",
-      "source_site": "TableCheck",
-      "plans": [
-        {
-          "plan_name": "Afternoon Tea \"Stones\" Autumn（秋）",
-          "price_yen": null,
-          "price_note": "料金は原文の対応が曖昧なため未確認",
-          "start": "2026-09-01",
-          "end": "2026-11-30",
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:32:12+09:00",
-          "source_url": "https://www.tablecheck.com/en/shops/palacehoteltokyo-the-palace-lounge/reserve"
-        }
-      ],
-      "category": "unknown",
-      "category_price_yen": null,
-      "name": "パレスホテル東京 / ザ パレス ラウンジ（1F）",
-      "hotel_name": "パレスホテル東京",
-      "area_no": 1,
-      "id": "c75",
-      "candidate_no": 75,
-      "origin": "list",
-      "genre": "ラウンジ"
-    },
-    {
-      "address": null,
-      "station": "大手町駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "クリスマス アフタヌーンティー 2026 11.16～12.18",
-          "price_yen": 13000,
-          "price_note": "税サ込（1人あたり）",
-          "start": "2026-11-16",
-          "end": "2026-12-18",
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:42+09:00",
-          "source_url": "https://restaurant.ikyu.com/105756/plan12854308"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 13000,
-      "name": "アマン東京 / ザ・ラウンジ by アマン（33F）",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c22",
-      "candidate_no": 22,
-      "origin": "list",
-      "genre": "バーラウンジ"
-    },
-    {
-      "address": null,
-      "station": "大手町駅／二重橋前駅／東京駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "アフタヌーンティー テール エ メール（店内席／最大150分制／14：30）",
-          "price_yen": 10350,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:45+09:00",
-          "source_url": "https://restaurant.ikyu.com/106795/plan12250640"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 10350,
-      "name": "パレスホテル東京 / ラウンジバー プリヴェ（6F）",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c36",
-      "candidate_no": 36,
-      "origin": "list",
-      "genre": "ラウンジバー"
     },
     {
       "address": null,
@@ -319,67 +120,6 @@
     },
     {
       "address": null,
-      "station": "大手町駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【Xmas2026】フェスティブアフタヌーンティー （11/16～）＋ミニピザ付（平日）",
-          "price_yen": 9300,
-          "price_note": "税サ込（1人あたり）",
-          "start": "2026-11-16",
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:16+09:00",
-          "source_url": "https://restaurant.ikyu.com/115187/plan12845039"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9300,
-      "name": "フォーシーズンズホテル東京大手町 / PIGNETO（39F）",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "x-61b92a02dc",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "水天宮前駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【チーズとナッツのアフタヌーンティー】11/1～11/30（平日・2時間制）",
-          "price_yen": 8500,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:19+09:00",
-          "source_url": "https://restaurant.ikyu.com/102990/plan12850481"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 8500,
-      "name": "ロイヤルパークホテル（東京・日本橋） / ロビーラウンジ フォンテーヌ",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c45",
-      "candidate_no": 45,
-      "origin": "list",
-      "genre": "ロビーラウンジ"
-    },
-    {
-      "address": null,
       "station": "水天宮前駅",
       "source_site": "一休.com",
       "plans": [
@@ -409,33 +149,6 @@
     },
     {
       "address": null,
-      "station": "東京駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "Silk ＆ Steam Afternoon Tea＋ウェルカムドリンク＋ティーフリー",
-          "price_yen": 11000,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:33+09:00",
-          "source_url": "https://restaurant.ikyu.com/102902/plan12857218"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 11000,
-      "name": "東京ステーションホテル / ゲストラウンジ アトリウム（4F）",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c68",
-      "candidate_no": 68,
-      "origin": "list",
-      "genre": "ゲストラウンジ"
-    },
-    {
-      "address": null,
       "station": "新橋駅／銀座駅",
       "source_site": "TableCheck",
       "plans": [
@@ -461,124 +174,6 @@
       "candidate_no": null,
       "origin": "explore",
       "genre": null
-    },
-    {
-      "address": null,
-      "station": "大門駅／御成門駅／芝公園駅／赤羽橋駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【ピエールマルコリーニ オリジナルクーベルチュール使用】Christmas Afternoon Tea（3時間）",
-          "price_yen": 9200,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:27:44+09:00",
-          "source_url": "https://restaurant.ikyu.com/103334/plan12844256"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9200,
-      "name": "ザ・プリンス パークタワー東京 / ロビーラウンジ",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "c25",
-      "candidate_no": 25,
-      "origin": "list",
-      "genre": "ティーラウンジ"
-    },
-    {
-      "address": null,
-      "station": "竹芝駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "オータムパレスアフタヌーンティーwith Bacha Coffee＋乾杯酒",
-          "price_yen": 9487,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:27:50+09:00",
-          "source_url": "https://restaurant.ikyu.com/102281/plan12794313"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9487,
-      "name": "ホテル インターコンチネンタル 東京ベイ / ニューヨーク ラウンジ",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "c52",
-      "candidate_no": 52,
-      "origin": "list",
-      "genre": "ラウンジ"
-    },
-    {
-      "address": null,
-      "station": "汐留駅／新橋駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "＜10/1～＞アート・オブ・オータム・アフタヌーンティー（平日）",
-          "price_yen": 8500,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:27:57+09:00",
-          "source_url": "https://restaurant.ikyu.com/100854/plan12805497"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 8500,
-      "name": "コンラッド東京 / トゥエンティエイト（28F）",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "c7",
-      "candidate_no": 7,
-      "origin": "list",
-      "genre": "バー＆ラウンジ"
-    },
-    {
-      "address": null,
-      "station": "竹芝駅／浜松町駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【Xmas 2026】クリスマス アフタヌーンティー（平日）",
-          "price_yen": 9700,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:00+09:00",
-          "source_url": "https://restaurant.ikyu.com/146488/plan12856413"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9700,
-      "name": "フェアモント東京 / Vue Mer（ビュメール）",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "c23",
-      "candidate_no": 23,
-      "origin": "list",
-      "genre": "ラウンジ"
     },
     {
       "address": null,
@@ -639,62 +234,6 @@
     },
     {
       "address": null,
-      "station": "竹芝駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "オータムパレスアフタヌーンティー with Bacha Coffee＋乾杯酒",
-          "price_yen": 10183,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:27:54+09:00",
-          "source_url": "https://restaurant.ikyu.com/114993/plan12793685"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 10183,
-      "name": "ホテル インターコンチネンタル 東京ベイ / HUDSON LOUNGE（1F）",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "c34",
-      "candidate_no": 34,
-      "origin": "list",
-      "genre": "バーラウンジ・フランス料理"
-    },
-    {
-      "address": null,
-      "station": "新橋駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【11～12月限定】いちごのWinter Holiday Afternoon Tea＋スイスSIROCCO約12種等飲み放題（平日・BAR）",
-          "price_yen": 12700,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:04+09:00",
-          "source_url": "https://restaurant.ikyu.com/100352/plan12878493"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 12700,
-      "name": "ザ ロイヤルパークホテル アイコニック 東京汐留 / THE BAR（24F）",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "c41",
-      "candidate_no": 41,
-      "origin": "list",
-      "genre": "ブッフェ・洋食・バー&ラウンジ"
-    },
-    {
-      "address": null,
       "station": "新橋駅",
       "source_site": "一休.com",
       "plans": [
@@ -722,89 +261,6 @@
       "candidate_no": 58,
       "origin": "list",
       "genre": "ラウンジ"
-    },
-    {
-      "address": null,
-      "station": "浜松町駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【和洋中のスイーツ】茶葉交換ができる本のあるアフタヌーンティー",
-          "price_yen": 6325,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:13+09:00",
-          "source_url": "https://restaurant.ikyu.com/116186/plan11960212"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6325,
-      "name": "芝パークホテル / ザ ダイニング",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "c38",
-      "candidate_no": 38,
-      "origin": "list",
-      "genre": "オールデイダイニング"
-    },
-    {
-      "address": null,
-      "station": "汐留駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【 Afternoon Tea 】実りの秋を味わう収穫祭 アフタヌーンティー＋茶葉交換（窓側確約）",
-          "price_yen": 7000,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:16+09:00",
-          "source_url": "https://restaurant.ikyu.com/101111/plan12808461"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 7000,
-      "name": "パークホテル東京 / アートカラーズダイニング",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "x-d19a2fc937",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "竹芝駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【アフタヌーンティープログラム】東博～カラフルアジア～（平日）",
-          "price_yen": 7000,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:19+09:00",
-          "source_url": "https://restaurant.ikyu.com/119094/plan12819792"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 7000,
-      "name": "メズム東京、オートグラフ コレクション / ウィスク",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "c59",
-      "candidate_no": 59,
-      "origin": "list",
-      "genre": "バー＆ラウンジ"
     },
     {
       "address": null,
@@ -837,63 +293,6 @@
     },
     {
       "address": null,
-      "station": "浜松町駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "ショコラ×いちご アフタヌーンティー（1部 11時30分～14時30分）",
-          "price_yen": 7684,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:25+09:00",
-          "source_url": "https://restaurant.ikyu.com/109387/plan12893769"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 7684,
-      "name": "東京プリンスホテル / ティーサロン ピカケ",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "x-d45c9bc461",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "赤坂見附駅／永田町駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【Xmas2026】ラグジュアリーコレクションが贈るXmasアフタヌーンティー",
-          "price_yen": 9200,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:29:02+09:00",
-          "source_url": "https://restaurant.ikyu.com/106682/plan12867585"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9200,
-      "name": "ザ・プリンスギャラリー 東京紀尾井町 / レヴィータ（35F）",
-      "hotel_name": null,
-      "area_no": 4,
-      "id": "c6",
-      "candidate_no": 6,
-      "origin": "list",
-      "genre": "ラウンジ・バー"
-    },
-    {
-      "address": null,
       "station": "虎ノ門ヒルズ駅",
       "source_site": "一休.com",
       "plans": [
@@ -917,36 +316,6 @@
       "hotel_name": null,
       "area_no": 4,
       "id": "x-be6f51f251",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "赤坂見附駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【Xmas2026】ラグジュアリーコレクションが贈るXmasアフタヌーンティー",
-          "price_yen": 9200,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:35+09:00",
-          "source_url": "https://restaurant.ikyu.com/106681/plan12867603"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9200,
-      "name": "ザ・プリンスギャラリー 東京紀尾井町 / All-Day Dining OASIS GARDEN",
-      "hotel_name": null,
-      "area_no": 4,
-      "id": "x-e3fab59785",
       "candidate_no": null,
       "origin": "explore",
       "genre": null
@@ -985,36 +354,6 @@
       "plans": [
         {
           "plan_name": "【Xmas2026】クリスマスアフタヌーンティー",
-          "price_yen": 9000,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:44+09:00",
-          "source_url": "https://restaurant.ikyu.com/105131/plan12861297"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9000,
-      "name": "ANAインターコンチネンタルホテル東京 / アトリウムラウンジ & ジュネヴァ ロビーバー（2F）",
-      "hotel_name": null,
-      "area_no": 4,
-      "id": "x-78ff7ab4c8",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "溜池山王駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【Xmas2026】クリスマスアフタヌーンティー",
           "price_yen": 8500,
           "price_note": "税サ込（1人あたり）",
           "start": null,
@@ -1034,64 +373,6 @@
       "hotel_name": null,
       "area_no": 4,
       "id": "x-793bfc99e7",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "虎ノ門ヒルズ駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【アフタヌーンティー×平日限定】冬を彩るアフタヌーンティー",
-          "price_yen": 8500,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:50+09:00",
-          "source_url": "https://restaurant.ikyu.com/113419/plan12865828"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 8500,
-      "name": "オークラ東京 / バーラウンジ スターライト",
-      "hotel_name": null,
-      "area_no": 4,
-      "id": "c24",
-      "candidate_no": 24,
-      "origin": "list",
-      "genre": "バー・ラウンジ・レストラン"
-    },
-    {
-      "address": null,
-      "station": "虎ノ門ヒルズ駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "ル プリスティン アフタヌーンティー ～かぼちゃ＆栗～＋シグネチャーモクテル付き（平日）",
-          "price_yen": 6900,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:54+09:00",
-          "source_url": "https://restaurant.ikyu.com/152275/plan12805394"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6900,
-      "name": "ハイアット・ホテル虎ノ門ヒルズ / ル・プリスティン東京 カフェエリア",
-      "hotel_name": null,
-      "area_no": 4,
-      "id": "x-60065da7a2",
       "candidate_no": null,
       "origin": "explore",
       "genre": null
@@ -1149,38 +430,6 @@
       "candidate_no": null,
       "origin": "explore",
       "genre": null
-    },
-    {
-      "address": null,
-      "station": "六本木一丁目駅／神谷町駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【Xmas2026】クリスマスアフタヌーンティー（11/21～12/25）＋モクテル含むカフェフリー（平日）",
-          "price_yen": 8800,
-          "price_note": "税サ込（1人あたり）",
-          "start": "2026-11-21",
-          "end": "2026-12-25",
-          "weekday_available": true,
-          "weekend_available": false,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:29:17+09:00",
-          "source_url": "https://restaurant.ikyu.com/125030/plan12830252"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 8800,
-      "name": "ジャヌ東京 / ジャヌ ラウンジ＆ガーデンテラス",
-      "hotel_name": null,
-      "area_no": 5,
-      "id": "c3",
-      "candidate_no": 3,
-      "origin": "list",
-      "genre": "ラウンジ"
     },
     {
       "address": null,
@@ -1276,35 +525,6 @@
     },
     {
       "address": null,
-      "station": "新宿駅／南新宿駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "シャインマスカットアフタヌーンティー＋カフェフリー（土日祝）",
-          "price_yen": 6000,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": false,
-          "weekend_available": true,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:29:53+09:00",
-          "source_url": "https://restaurant.ikyu.com/103306/plan12792401"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6000,
-      "name": "小田急ホテルセンチュリーサザンタワー / ラウンジ サウスコート",
-      "hotel_name": null,
-      "area_no": 6,
-      "id": "x-6d3b6b2b55",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
       "station": "西新宿駅／都庁前駅",
       "source_site": "一休.com",
       "plans": [
@@ -1329,65 +549,6 @@
       "candidate_no": 2,
       "origin": "list",
       "genre": "カフェ"
-    },
-    {
-      "address": null,
-      "station": "西新宿駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【平日】秋のアフタヌーンティー「魔法使いのパン工房」",
-          "price_yen": 5900,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:29:27+09:00",
-          "source_url": "https://restaurant.ikyu.com/103985/plan12797665"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 5900,
-      "name": "ヒルトン東京 / バー＆ラウンジ ZATTA",
-      "hotel_name": null,
-      "area_no": 6,
-      "id": "x-660c6c6e91",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "新宿駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【Xmas2026】ホリデーアフタヌーンティー＋メッセージプレート（早割）",
-          "price_yen": 8050,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:29:29+09:00",
-          "source_url": "https://restaurant.ikyu.com/115611/plan12880133"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 8050,
-      "name": "キンプトン新宿東京 / District - Brasserie, Bar, Lounge",
-      "hotel_name": null,
-      "area_no": 6,
-      "id": "x-700cdfe93f",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
     },
     {
       "address": null,
@@ -1418,36 +579,6 @@
       "candidate_no": null,
       "origin": "explore",
       "genre": null
-    },
-    {
-      "address": null,
-      "station": "新宿駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "アフタヌーンティー～マロン×秋の味覚～＋乾杯スパークリングワイン（11月限定）",
-          "price_yen": 6900,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "season": [
-            "season"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:29:32+09:00",
-          "source_url": "https://restaurant.ikyu.com/103085/plan12829652"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6900,
-      "name": "京王プラザホテル / スカイラウンジ オーロラ 45F",
-      "hotel_name": null,
-      "area_no": 6,
-      "id": "c16",
-      "candidate_no": 16,
-      "origin": "list",
-      "genre": "ラウンジ"
     },
     {
       "address": null,
@@ -1558,89 +689,6 @@
       "candidate_no": null,
       "origin": "explore",
       "genre": null
-    },
-    {
-      "address": null,
-      "station": "渋谷駅／神泉駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【約30種のティーコレクションが楽しめる】アフタヌーンティー3段仕立て＋ゆったり過ごせる3H（～11/30）",
-          "price_yen": 6000,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:30:02+09:00",
-          "source_url": "https://restaurant.ikyu.com/107718/plan12255764"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6000,
-      "name": "セルリアンタワー東急ホテル / ガーデンラウンジ 坐忘",
-      "hotel_name": null,
-      "area_no": 7,
-      "id": "c12",
-      "candidate_no": 12,
-      "origin": "list",
-      "genre": "ホテルラウンジ"
-    },
-    {
-      "address": null,
-      "station": "渋谷駅／神泉駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【土日祝限定】アフタヌーンティーを地上150mからの眺望と共に！＋季節のシャンパンカクテル＋2時間30分制",
-          "price_yen": 8000,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": false,
-          "weekend_available": true,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:30:05+09:00",
-          "source_url": "https://restaurant.ikyu.com/101738/plan12685902"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 8000,
-      "name": "セルリアンタワー東急ホテル / 40階 タワーズバー ベロビスト",
-      "hotel_name": null,
-      "area_no": 7,
-      "id": "x-2d95d5a540",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "渋谷駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "季節のアフターヌーンティー＋ノンアルコールカクテル1杯（12：00or12：30入店）",
-          "price_yen": 5000,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:30:08+09:00",
-          "source_url": "https://restaurant.ikyu.com/115887/plan12652208"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 5000,
-      "name": "渋谷エクセルホテル東急 / 5F エスタシオン カフェ",
-      "hotel_name": null,
-      "area_no": 7,
-      "id": "c62",
-      "candidate_no": 62,
-      "origin": "list",
-      "genre": "ラウンジ"
     },
     {
       "address": null,
@@ -2343,66 +1391,6 @@
       "genre": "ラウンジ"
     },
     {
-      "address": "東京都千代田区紀尾井町4-1",
-      "station": "赤坂見附駅／永田町駅",
-      "source_site": "ホテルニューオータニ公式サイト",
-      "plans": [
-        {
-          "plan_name": "新アフタヌーンティーセット～栗とぶどう～",
-          "price_yen": 8200,
-          "price_note": "税込表記は本文で未確認／サービス料別の記載はSKYのみ確認",
-          "start": "2026-09-01",
-          "end": "2026-11-30",
-          "weekday_available": null,
-          "weekend_available": null,
-          "menu": null,
-          "source_url": "https://www.newotani.co.jp/tokyo/afternoontea/",
-          "checked_at": "2026-11-08T11:31:54+09:00",
-          "cc": null,
-          "time_note": "15:15／15:45／16:15入店、2時間制"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 8200,
-      "name": "ホテルニューオータニ（東京） / ガーデンラウンジ",
-      "hotel_name": null,
-      "area_no": 4,
-      "id": "x-33fc1588e1",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": "東京都千代田区紀尾井町4-1",
-      "station": "赤坂見附駅／永田町駅",
-      "source_site": "ホテルニューオータニ公式サイト",
-      "plans": [
-        {
-          "plan_name": "【平日限定】スーパーアフタヌーンティー～マロン～",
-          "price_yen": 11000,
-          "price_note": "税金共・サービス料別",
-          "start": "2026-09-01",
-          "end": "2026-11-30",
-          "weekday_available": true,
-          "weekend_available": false,
-          "menu": "上段:スーパーモンブラン/新モンブラン/モンブラン アンフィニマン ヴァニーユ。中段:サラ/イスパハン/スーパーメロンショートケーキ/ナポレオンパイ。下段:ターキーパストラミと豆乳クリームのオープンサンド/オシェトラ キャビアと蟹セロリーラブのレムラード/ホタテのポアレ。サイド:マロンスコーン、紅茶(ダージリン・アッサム・ニルギリ・アールグレイ・ハーブティー等)",
-          "source_url": "https://www.newotani.co.jp/tokyo/restaurant/sky/super-afternoontea/",
-          "checked_at": "2026-11-08T11:32:02+09:00",
-          "cc": null,
-          "time_note": "14:00／14:30入店、2時間制"
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 11000,
-      "name": "ホテルニューオータニ（東京） / VIEW & DINING THE SKY",
-      "hotel_name": null,
-      "area_no": 4,
-      "id": "x-dc8db7f4d6",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
       "address": null,
       "station": null,
       "source_site": "品川プリンスホテル公式サイト",
@@ -2431,77 +1419,6 @@
       "candidate_no": null,
       "origin": "explore",
       "genre": null
-    },
-    {
-      "id": "c29",
-      "candidate_no": 29,
-      "origin": "list",
-      "name": "Lounge Momiji",
-      "hotel_name": "グランドプリンスホテル新高輪",
-      "area_no": 10,
-      "genre": "ラウンジ",
-      "address": "東京都港区高輪3-13-1",
-      "station": null,
-      "source_site": "公式サイト",
-      "info_url": "https://www.princehotels.co.jp/shintakanawa/plan/momiji/autumn-afternoon-tea-2026/",
-      "plans": [
-        {
-          "plan_name": "Autumn Harvest Afternoon Tea",
-          "source_url": "https://www.princehotels.co.jp/shintakanawa/plan/momiji/autumn-afternoon-tea-2026/",
-          "checked_at": "2026-11-12T22:19:34+09:00",
-          "price_yen": 6500,
-          "discount_price_yen": null,
-          "start": "2026-09-17",
-          "end": "2026-11-25",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "消費税込・サービス料13%別",
-          "time_note": "平日12:00〜最終入店18:00（3時間制）／土休日13:00〜最終入店18:00（2時間制）",
-          "menu": "シャインマスカットとぶどうのアミューズ、シグネチャー「ラザーニア」、かぼちゃのブレットカップや栗のスコーンなど、栗やかぼちゃ、さつまいもが彩るスイーツとセイボリー",
-          "cc": null,
-          "season": [
-            "season"
-          ]
-        },
-        {
-          "plan_name": "Autumn Harvest Afternoon Tea（アニバーサリープレート付きプラン）",
-          "source_url": "https://www.princehotels.co.jp/shintakanawa/plan/momiji/autumn-afternoon-tea-2026/",
-          "checked_at": "2026-11-12T22:19:34+09:00",
-          "price_yen": 7200,
-          "discount_price_yen": null,
-          "start": "2026-09-17",
-          "end": "2026-11-25",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "消費税込・サービス料13%別・各種割引対象外",
-          "time_note": "平日12:00〜最終入店18:00（3時間制）／土休日13:00〜最終入店18:00（2時間制）",
-          "menu": "メッセージを添えたデザートプレート付き",
-          "cc": null,
-          "season": [
-            "season"
-          ]
-        },
-        {
-          "plan_name": "Autumn Harvest Afternoon Tea（フライドポテト付きプラン）",
-          "source_url": "https://www.princehotels.co.jp/shintakanawa/plan/momiji/autumn-afternoon-tea-2026/",
-          "checked_at": "2026-11-12T22:19:34+09:00",
-          "price_yen": 7200,
-          "discount_price_yen": null,
-          "start": "2026-09-17",
-          "end": "2026-11-25",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "消費税込・サービス料13%別・各種割引対象外",
-          "time_note": "平日・土休日15:00〜最終入店18:00（平日3時間制・土休日2時間制）",
-          "menu": "フライドポテト付き（ケイジャン風味へのアレンジ可）",
-          "cc": null,
-          "season": [
-            "season"
-          ]
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6500
     },
     {
       "id": "c8",
@@ -2534,41 +1451,6 @@
       ],
       "category": "lux",
       "category_price_yen": 10000
-    },
-    {
-      "id": "c46",
-      "candidate_no": 46,
-      "origin": "list",
-      "name": "ル サロン ド ニナス 日比谷",
-      "hotel_name": null,
-      "area_no": 2,
-      "genre": "カフェ",
-      "address": "東京都千代田区有楽町1-5-2 東宝日比谷プロムナードビル 2F",
-      "station": "日比谷駅／銀座駅／有楽町駅",
-      "source_site": "公式サイト",
-      "info_url": "https://www.les-deux.co.jp/nns/menu/",
-      "plans": [
-        {
-          "plan_name": "「マリー・アントワネット・スタイル」展 スペシャルコラボレーションアフタヌーンティー For HIBIYA",
-          "source_url": "https://www.les-deux.co.jp/nns/menu/",
-          "checked_at": "2026-11-21T06:59:13+09:00",
-          "price_yen": null,
-          "discount_price_yen": null,
-          "start": "2026-07-01",
-          "end": "2026-11-23",
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "料金は公式ページに記載なし。2名様より",
-          "time_note": null,
-          "menu": "[1ère assiette] ヴェリーヌ・パレス、オペラ・フラングレ、パヴェ・ド・ショコラ（大理石模様／オレンジ／ヤグルマギク） [2ème assiette] ルリジューズ、アールグレイ香るロカイユ、フランボワーズマカロン、マリー・アントワネットケーキ [3ème assiette] 鶏胸肉とフロマージュブランのブリオッシュサンド、ジャガイモと山羊チーズの村里風キッシュ、ラベンダー香るムース・オ・ココ、スコーン（ピーチとパインのココナッツジャム＆クロテッドクリーム）。日比谷店限定メニュー",
-          "cc": null,
-          "season": [
-            "collab"
-          ]
-        }
-      ],
-      "category": "unknown",
-      "category_price_yen": null
     },
     {
       "id": "c60",
@@ -3106,21 +1988,6 @@
       "info_url": "https://www.kaikan.co.jp/restaurant/rossini-terrace/",
       "plans": [
         {
-          "plan_name": "笠間の新栗と宇治抹茶のプレミアムアフタヌーンティーセット",
-          "source_url": "https://www.kaikan.co.jp/restaurant/rossini-terrace/menu/afternoon_tea_set2611.html",
-          "checked_at": "2026-11-21T07:24:25+09:00",
-          "price_yen": 5500,
-          "discount_price_yen": null,
-          "start": "2026-09-16",
-          "end": "2026-11-30",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "税込・サービス料別（15%）。グラスシャンパーニュ付き8,800円。予約制",
-          "time_note": "14:30〜16:30、2時間制（ドリンクは90分制）",
-          "menu": "笠間の栗と宇治抹茶モンブラン、芝庭の宇治抹茶ロール、笠間の栗と白ごまのムース、笠間の栗と宇治抹茶のミルフィーユ、宇治抹茶ガナッシュのタルト、ほうじ茶香るぜんざい仕立て、柿とカラマンシーのグラスジュレ、キウイフルーツのフロマージュブラン、フォア・グラ入りのじゃがいものブルテ、自家製ハムのクロックムッシュ、スコーン2種（プレーン・宇治抹茶ホワイトチョコチップ）、フルーツジャム・クロテッドクリーム、紅茶またはコーヒー",
-          "cc": null
-        },
-        {
           "plan_name": "白雪に実る果実のプレミアムアフタヌーンティーセット",
           "source_url": "https://www.kaikan.co.jp/restaurant/rossini-terrace/menu/afternoon_tea_set.html",
           "checked_at": "2026-11-21T07:24:28+09:00",
@@ -3202,10 +2069,1715 @@
       ],
       "category": "hotel",
       "category_price_yen": 6300
+    },
+    {
+      "id": "c15",
+      "candidate_no": 15,
+      "origin": "list",
+      "name": "ブルガリ ラウンジ",
+      "hotel_name": "ブルガリ ホテル 東京",
+      "area_no": 1,
+      "genre": "ラウンジ",
+      "address": "東京都中央区八重洲2-2-1 40F",
+      "station": "東京駅／京橋駅",
+      "source_site": "公式サイト",
+      "info_url": "https://www.bulgarihotels.com/ja-JP/tokyo/dining/the-bvlgari-lounge",
+      "plans": [
+        {
+          "plan_name": "フェスティブ アフタヌーンティー",
+          "source_url": "https://www.bulgarihotels.com/ja-JP/tokyo/festive-season",
+          "checked_at": "2026-12-02T00:21:06+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": "2026-11-26",
+          "end": "2027-01-03",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": null,
+          "time_note": "120分制（11:30／11:45／14:00／14:15／16:30／16:45／19:00／19:15）",
+          "menu": "宝石のようなスイーツとセイボリー、イタリアのホリデーシーズンを象徴する「パネットーネ」。マルドワインまたはホットチョコレートとともに",
+          "cc": null
+        },
+        {
+          "plan_name": "プレミアム フェスティブ アフタヌーンティー",
+          "source_url": "https://www.bulgarihotels.com/ja-JP/tokyo/festive-season",
+          "checked_at": "2026-12-02T00:21:06+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": "2026-11-26",
+          "end": "2027-01-03",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": null,
+          "time_note": null,
+          "menu": "ベラヴィスタ アルマ・ロゼ・アッサンブラージュ 3（ワングラス）付き、イタリアの伝統的なヌガー菓子「トッローネ」をテイクアウトギフトとして用意",
+          "cc": null
+        },
+        {
+          "plan_name": "シーズナルアフタヌーンティー",
+          "source_url": "https://www.tablecheck.com/ja/bulgarihotels-tokyo-the-bulgari-lounge",
+          "checked_at": "2026-12-02T00:21:29+09:00",
+          "price_yen": 13500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税サ込",
+          "time_note": null,
+          "menu": null,
+          "cc": null
+        },
+        {
+          "plan_name": "ブルガリシーズナルアフタヌーンティー",
+          "source_url": "https://www.tablecheck.com/ja/bulgarihotels-tokyo-the-bulgari-lounge",
+          "checked_at": "2026-12-02T00:21:29+09:00",
+          "price_yen": 17000,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税サ込",
+          "time_note": null,
+          "menu": null,
+          "cc": null
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 13500
+    },
+    {
+      "id": "c21",
+      "candidate_no": 21,
+      "origin": "list",
+      "name": "ザ・ラウンジ ＆ ザ・バー",
+      "hotel_name": "ウェスティンホテル東京",
+      "area_no": 9,
+      "genre": "ロビーラウンジ＆バー",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.theloungetokyo.com/jp",
+      "plans": [
+        {
+          "plan_name": "クリスマスアフタヌーンティー",
+          "source_url": "https://www.theloungetokyo.com/jp",
+          "checked_at": "2026-12-02T00:24:17+09:00",
+          "price_yen": 8900,
+          "discount_price_yen": null,
+          "start": "2026-11-07",
+          "end": "2026-12-27",
+          "weekday_available": false,
+          "weekend_available": true,
+          "price_note": "税・サービス料込",
+          "time_note": "土日祝日限定。11:30／12:00／12:30／14:00／14:30／15:00／16:30／17:00／17:30開始、2時間制",
+          "menu": "輪切り苺のショートケーキ、2種類のチーズを使用したツリー仕立ての抹茶レアチーズタルト、クリスマスモンブラン、赤いベリーのブランマンジェ、ターキーとブロッコリーのサラダ、エビと平飼いたまごのブラックミニドック、カニと彩り野菜のブーシェ。8種類のTWGティーを含むドリンクのフリーフロー",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "クリスマスウィークデイ アフタヌーンティー",
+          "source_url": "https://www.theloungetokyo.com/jp",
+          "checked_at": "2026-12-02T00:24:17+09:00",
+          "price_yen": 7500,
+          "discount_price_yen": null,
+          "start": "2026-11-16",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "税・サービス料込、1日40セット限定",
+          "time_note": "平日限定。12:00〜14:00／12:30〜14:30／13:00〜15:00",
+          "menu": "グラス仕立てのショートケーキ、熊本県産栗の「モンブランバスケット」、切り株をイメージした「クリスマスタルトショコラ」、ズワイ蟹とブロッコリーのムース、ロブスターと冬人参のキッシュ、焼きたてのスコーン、8種類のTWGティーを含むドリンクのフリーフロー",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "ストロベリー アフタヌーンティー",
+          "source_url": "https://www.theloungetokyo.com/jp",
+          "checked_at": "2026-12-02T00:24:17+09:00",
+          "price_yen": 9400,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": false,
+          "weekend_available": true,
+          "price_note": null,
+          "time_note": "土日祝日限定。提供期間：1.9 (Sat) - 4.29 (Thu)（公式ページに年の記載なし）",
+          "menu": "苺とピスタチオのロールケーキ、バニラフラン イチゴのムースなど8種類のスイーツ、ポークチキンハムを挟んだピンク色のミニドッグ、苺とカッテージチーズを添えたスモークサーモンのタブレ、プレーンと苺とクランベリーのスコーン、ストロベリーロイヤルミルクティーやTWG Teaなど19種類のドリンク",
+          "cc": null
+        },
+        {
+          "plan_name": "ストロベリー ウィークデイ アフタヌーンティー",
+          "source_url": "https://www.theloungetokyo.com/jp",
+          "checked_at": "2026-12-02T00:24:17+09:00",
+          "price_yen": 7800,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "1日40セット限定",
+          "time_note": "平日限定。提供期間：1.4 (Mon) - 4.30 (Fri)（公式ページに年の記載なし）",
+          "menu": "4粒の苺をあしらった「苺のタルト」、「イチゴとフロマージュブランのバスケット」、トリュフ香るタマゴとトマトのクロワッサンサンド、スチームチキンとマスタードポテトのトルティーヤロール、プレーンと苺＆クランベリーの2種類のスコーン、TWG Teaをはじめとする約14種類のドリンク",
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 7500
+    },
+    {
+      "id": "c43",
+      "candidate_no": 43,
+      "origin": "list",
+      "name": "Cafe&Bar Lounge Celecroix",
+      "hotel_name": "ホテル ザ セレスティン 東京芝",
+      "area_no": 3,
+      "genre": "カフェ＆バーラウンジ",
+      "address": "東京都港区芝3-23-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.celestinehotels.jp/tokyo-shiba/restaurant/",
+      "plans": [
+        {
+          "plan_name": "アフタヌーンティー【カフェフリー】",
+          "source_url": "https://www.celestinehotels.jp/tokyo-shiba/restaurant/",
+          "checked_at": "2026-12-02T00:26:25+09:00",
+          "price_yen": 5500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": null,
+          "price_note": "平日販売価格",
+          "time_note": "フリードリンク付 2時間30分制（2時間ドリンクラストオーダー）。全日14:30〜の予約制（土日祝日は13:00〜）、2日前の15:00までに予約",
+          "menu": "レギュラードリンク他、季節毎のシーズナルドリンク、Teaセレクション等",
+          "cc": null
+        },
+        {
+          "plan_name": "アフタヌーンティー【アルコールフリー】",
+          "source_url": "https://www.celestinehotels.jp/tokyo-shiba/restaurant/",
+          "checked_at": "2026-12-02T00:26:25+09:00",
+          "price_yen": 6500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": null,
+          "price_note": "平日販売価格",
+          "time_note": "フリードリンク付 2時間30分制（2時間ドリンクラストオーダー）。全日14:30〜の予約制（土日祝日は13:00〜）、2日前の15:00までに予約",
+          "menu": null,
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 5500
+    },
+    {
+      "id": "c78",
+      "candidate_no": 78,
+      "origin": "list",
+      "name": "新宿 アクアリウムダイニング JeMare",
+      "hotel_name": null,
+      "area_no": 6,
+      "genre": "ダイニングバー、イタリアン、居酒屋",
+      "address": "東京都新宿区新宿3-10-10 4F",
+      "station": "新宿三丁目駅",
+      "source_site": "楽天ぐるなび",
+      "info_url": "https://r.gnavi.co.jp/j0z8pygn0000/",
+      "plans": [
+        {
+          "plan_name": "<11月1日～>旬のいちごを楽しむ【深海ｱﾌﾀﾇｰﾝﾃｨ】Mighty Leafの紅茶飲み放題！乾杯ｽﾊﾟｰｸﾘﾝｸﾞ＆世界三大珍味",
+          "source_url": "https://r.gnavi.co.jp/j0z8pygn0000/menu3/",
+          "checked_at": "2026-12-02T00:32:45+09:00",
+          "price_yen": 5000,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2027-05-31",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "1名様",
+          "time_note": "来店時間12:00～16:30、120分制（飲み放題L.O.30分前）、2名様～",
+          "menu": "■フード：黒毛和牛とフォアグラのロッシーニバーガー、有機野菜と黒トリュフのキッシュ、フランス産 オシェトラキャビア最中、スモークサーモンのクロワッサンサンド、生ハム ハモンセラーノのグリッシーニロール ■スイーツ：苺のショートケーキ、苺とブルーベリーのダブルベリーケーキ、苺とメロンパンのマリトッツォ、とちおとめのロールケーキ、苺と練乳のムース。Mighty Leaf社の9種の紅茶飲み放題、乾杯スパークリング",
+          "cc": null
+        }
+      ],
+      "category": "cafe",
+      "category_price_yen": 5000
+    },
+    {
+      "id": "c10",
+      "candidate_no": 10,
+      "origin": "list",
+      "name": "THE LOUNGE",
+      "hotel_name": "フォーシーズンズホテル東京大手町",
+      "area_no": 1,
+      "genre": "ラウンジ",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.fourseasons.com/jp/otemachi/dining/lounges/the-lounge/",
+      "plans": [
+        {
+          "plan_name": "フェスティブアフタヌーンティー",
+          "source_url": "https://www.fourseasons.com/jp/otemachi/dining/lounges/the-lounge/",
+          "checked_at": "2026-12-02T00:38:00+09:00",
+          "price_yen": 9800,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "9,800円～",
+          "time_note": "期間：11月16日（月）～1月6日（水）（公式ページに年の記載なし）。アフタヌーンティー提供時間 平日11:00～21:00（LO 20:30）、土日祝 11:00～13:00／13:30～15:30／16:00～18:00／18:30～",
+          "menu": "北ヨーロッパのクリスマスに着想。クリスマスツリーやテディベアをモチーフにしたスイーツ、イタリアの伝統菓子パンドーロ、オーストリアのキップフェル、セイボリーにフォアグラのタルト、ビーフブレゼのパイ包みなど",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "サンセットアフタヌーンティー",
+          "source_url": "https://www.fourseasons.com/jp/otemachi/dining/lounges/the-lounge/",
+          "checked_at": "2026-12-02T00:38:00+09:00",
+          "price_yen": 9300,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "10,300円（スパークリングワイン1杯付き）",
+          "time_note": "期間：通年、18:30～。18:30以降はミュージックカバーチャージお一人様1,000円（宿泊者は対象外）",
+          "menu": "フレンチシェフが手掛けるセイボリー、スイーツ",
+          "cc": null
+        },
+        {
+          "plan_name": "SABOE エリートジャパニーズティージャーニー",
+          "source_url": "https://www.fourseasons.com/jp/otemachi/dining/lounges/the-lounge/",
+          "checked_at": "2026-12-02T00:38:00+09:00",
+          "price_yen": 12300,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": null,
+          "time_note": "期間：通年",
+          "menu": "フレンチシェフによるアフタヌーンティーとSABOEによる厳選されたお茶のコース（季節限定のお茶、玉露や抹茶など）のペアリング",
+          "cc": null,
+          "season": [
+            "season"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9300
+    },
+    {
+      "id": "c45",
+      "candidate_no": 45,
+      "origin": "list",
+      "name": "ロビーラウンジ フォンテーヌ",
+      "hotel_name": "ロイヤルパークホテル（東京・日本橋）",
+      "area_no": 1,
+      "genre": "ロビーラウンジ",
+      "address": "東京都中央区日本橋蛎殻町2-1-1",
+      "station": "水天宮前駅",
+      "source_site": "公式サイト",
+      "info_url": "https://www.rph.co.jp/restaurants/fontaine/",
+      "plans": [
+        {
+          "plan_name": "クリスマスアフタヌーンティー",
+          "source_url": "https://www.rph.co.jp/restaurants/plan/msdlfudan69a/",
+          "checked_at": "2026-12-02T00:39:00+09:00",
+          "price_yen": 9000,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2026-12-25",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "消費税・サービス料込",
+          "time_note": null,
+          "menu": "子犬のサンタクロース、スノーマンのロールケーキ、ジンジャーマンクッキー、ミートローフのパイなど。スミックティーの紅茶含む17種類のフリードリンク",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "ミート ザ サンタ クリスマスアフタヌーンティー",
+          "source_url": "https://www.rph.co.jp/restaurants/plan/s8qtlfjzsy/",
+          "checked_at": "2026-12-02T00:39:08+09:00",
+          "price_yen": 10000,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "消費税・サービス料込、予約限定（前日17:00まで）",
+          "time_note": null,
+          "menu": "サンタクロースと記念撮影やおしゃべりを楽しめるプラン。クリスマスをモチーフにしたスイーツやセイボリー、スミックティーの紅茶含む17種類のフリードリンク",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "新春アフタヌーンティー",
+          "source_url": "https://www.rph.co.jp/restaurants/plan/58fpeoged/",
+          "checked_at": "2026-12-02T00:39:14+09:00",
+          "price_yen": 8500,
+          "discount_price_yen": null,
+          "start": "2026-12-26",
+          "end": "2027-01-17",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "消費税・サービス料込",
+          "time_note": "11:00～19:00（ロビーラウンジ フォンテーヌ）",
+          "menu": "ひつじのチョコレート細工、伊達巻やかまぼこに見立てたスイーツなど干支やお正月をイメージしたスイーツとセイボリー。スミックティーの紅茶含む17種類のフリードリンク",
+          "cc": null
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 8500
+    },
+    {
+      "id": "c39",
+      "candidate_no": 39,
+      "origin": "list",
+      "name": "The Lobby Lounge",
+      "hotel_name": "東京ステーションホテル",
+      "area_no": 1,
+      "genre": "ラウンジ",
+      "address": "東京都千代田区丸の内1-9-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.tokyostationhotel.jp/restaurants/lobbylounge/",
+      "plans": [
+        {
+          "plan_name": "マロンと洋梨のアフタヌーンティー",
+          "source_url": "https://www.tokyostationhotel.jp/restaurants/lobbylounge/",
+          "checked_at": "2026-12-02T00:41:04+09:00",
+          "price_yen": 7900,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "月～木曜 7,900円／金～日曜・祝日 8,400円（消費税・サービス料込）",
+          "time_note": "期間：10月1日(木)～12月18日(金)（年の記載なし）。13:00～18:00、2時間制、1日20名様限定、前日12時までの事前予約制",
+          "menu": "和栗のショートケーキ、洋梨の果肉をしのばせたクレームブリュレ、ミニマロンパフェなど6種のスイーツ、きのこやごぼう、いちじくなど秋の味覚を取り入れたセイボリー",
+          "cc": null,
+          "season": [
+            "season"
+          ]
+        },
+        {
+          "plan_name": "いちごとショコラのアフタヌーンティー",
+          "source_url": "https://www.tokyostationhotel.jp/restaurants/lobbylounge/",
+          "checked_at": "2026-12-02T00:41:04+09:00",
+          "price_yen": 7900,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "月～木曜 7,900円／金～日曜・祝日 8,400円（消費税・サービス料込）",
+          "time_note": "期間：12月26日(土)～3月31日(水)（年の記載なし）。13:00～18:00、2時間制、前日12時までの事前予約制",
+          "menu": "濃厚なタルトショコラ、いちごショートケーキ、ミニパフェ、いちごを取り入れたセイボリー",
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 7900
+    },
+    {
+      "id": "c68",
+      "candidate_no": 68,
+      "origin": "list",
+      "name": "Guest Lounge Atrium",
+      "hotel_name": "東京ステーションホテル",
+      "area_no": 1,
+      "genre": "ゲストラウンジ",
+      "address": "東京都千代田区丸の内1-9-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.tokyostationhotel.jp/restaurants/atrium/",
+      "plans": [
+        {
+          "plan_name": "Silk & Steam Afternoon Tea〈第3弾〉",
+          "source_url": "https://www.tokyostationhotel.jp/restaurants/atrium/",
+          "checked_at": "2026-12-02T00:41:10+09:00",
+          "price_yen": 11000,
+          "discount_price_yen": 10000,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "消費税・サービス料込。オンライン事前決済予約 10,000円",
+          "time_note": "実施日（年の記載なし）：12月7日(月)、8日(火)、11日(金)、12日(土)、14日(月)、15日(火)ほか。13:00または13:30～、2時間制、2日前12時までの事前予約制",
+          "menu": "中東（アラブやペルシャ）の伝統料理に着想を得たスイーツ＆セイボリー。香辛料やナッツ、果実、ピスタチオや柑橘、ラズベリー。英国の紅茶ブランドNEWBYのティーセレクションとのペアリング",
+          "cc": null
+        },
+        {
+          "plan_name": "ペントハウス クリスマス アフタヌーンティー",
+          "source_url": "https://www.tokyostationhotel.jp/restaurants/atrium/",
+          "checked_at": "2026-12-02T00:41:10+09:00",
+          "price_yen": 11000,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": false,
+          "weekend_available": true,
+          "price_note": "消費税・サービス料込",
+          "time_note": "期間：12月19日(土)～20日(日)（年の記載なし）。13:00または13:30～、2時間制、2日前12時までの事前予約制",
+          "menu": "七面鳥やブッシュ・ド・ノエルなどクリスマスならではのアイテム",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 11000
+    },
+    {
+      "id": "c33",
+      "candidate_no": 33,
+      "origin": "list",
+      "name": "Bar & Cafe Camellia",
+      "hotel_name": "東京ステーションホテル",
+      "area_no": 1,
+      "genre": "バー＆カフェ",
+      "address": "東京都千代田区丸の内1-9-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.tokyostationhotel.jp/restaurants/camellia/",
+      "plans": [
+        {
+          "plan_name": "シャンパンアフタヌーンティー（シャンパーニュフリーフロー付き）",
+          "source_url": "https://www.tokyostationhotel.jp/restaurants/camellia/",
+          "checked_at": "2026-12-02T00:40:41+09:00",
+          "price_yen": 12000,
+          "discount_price_yen": 11000,
+          "start": null,
+          "end": "2027-01-31",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税・サービス料込。特定日（平日 月・火・水曜日）限定 11,000円。グラスシャンパーニュ1杯付きは 8,500円（特定日 8,000円）",
+          "time_note": "日程：8月1日(土)～2027年1月31日(日)。平日 11:30～13:30までの入店（店内席）、11:30または14:00の入店（パサージュ席）、土日祝 11:30または14:00の入店。2時間制、ご利用2日前20時までの事前予約制",
+          "menu": "趣向を凝らしたフレンチセイボリーとクラシカルなフランス伝統菓子をシャンパーニュとともに",
+          "cc": null
+        },
+        {
+          "plan_name": "イブニングアフタヌーンティー（シャンパーニュフリーフロー付き）",
+          "source_url": "https://www.tokyostationhotel.jp/restaurants/camellia/",
+          "checked_at": "2026-12-02T00:40:41+09:00",
+          "price_yen": 12000,
+          "discount_price_yen": 11000,
+          "start": null,
+          "end": "2027-01-31",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税・サービス料込。特定日（平日 月・火・水曜日）限定 11,000円。グラスシャンパーニュ1杯付きは 8,500円（特定日 8,000円）",
+          "time_note": "～2027年1月31日(日)、17:00～17:30までの入店、2時間制。除外日：12月19日(土)～25日(金)。ご利用2日前20時までの事前予約制",
+          "menu": "フレンチセイボリーとクラシカルなフランス伝統菓子をシャンパーニュとともに",
+          "cc": null
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 12000
+    },
+    {
+      "id": "c11",
+      "candidate_no": 11,
+      "origin": "list",
+      "name": "ザ・ロビーラウンジ",
+      "hotel_name": "シャングリ・ラ  東京",
+      "area_no": 1,
+      "genre": "ロビーラウンジ",
+      "address": null,
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/157063",
+      "plans": [
+        {
+          "plan_name": "クリスマスアフタヌーンティー",
+          "source_url": "https://bestcalendar.jp/press/157063",
+          "checked_at": "2026-12-02T00:42:38+09:00",
+          "price_yen": 9680,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2026-12-26",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税込、サービス料15％別",
+          "time_note": "平日 12:00～17:30／土曜・日曜・祝日 13:00～17:30",
+          "menu": "スイーツ：ストロベリームース メープルケーキ、「まどんな」みかん ホワイトチョコレートクリーム、シナモンマカロン、抹茶ロールケーキ、バブカ／セイボリー：クラムチャウダー、トリュフ風味のカリフラワームース、紅ズワイガニとキャビアのクリスマスリース仕立て、フォアグラとドライフルーツのクロワッサンサンド、ローストビーフとサンタンドレのサンドイッチ／スコーン：クラシック、ピスタチオ、チェリー＆チョコレート／パスアラウンド：いちごのタルト（おかわり自由）／お土産：シャングリ・ラ ベアのクッキー",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9680
+    },
+    {
+      "id": "c22",
+      "candidate_no": 22,
+      "origin": "list",
+      "name": "ザ・ラウンジ by アマン",
+      "hotel_name": "アマン東京",
+      "area_no": 1,
+      "genre": "バーラウンジ",
+      "address": "Otemachi Tower, 1-5-6 Otemachi Chiyoda-ku, Tokyo",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.aman.com/hotels/aman-tokyo/dining/seasonal-exclusives/christmas-afternoon-tea",
+      "plans": [
+        {
+          "plan_name": "Christmas Afternoon Tea",
+          "source_url": "https://www.aman.com/hotels/aman-tokyo/dining/seasonal-exclusives/christmas-afternoon-tea",
+          "checked_at": "2026-12-02T00:42:52+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": "2026-11-16",
+          "end": "2026-12-25",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": null,
+          "time_note": "12月19日～25日は特別なホリデーギフト付き",
+          "menu": "Ecuadorian chocolate forêt noire, Madagascar vanilla pavlova, Sicilian pistachio and strawberry gâteau, savouries featuring lobster, black truffle and crab",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "クリスマス アフタヌーンティー 2026 11.16～12.18",
+          "price_yen": 13000,
+          "price_note": "税サ込（1人あたり）",
+          "start": "2026-11-16",
+          "end": "2026-12-18",
+          "season": [
+            "xmas"
+          ],
+          "cc": null,
+          "menu": null,
+          "checked_at": "2026-11-07T18:26:42+09:00",
+          "source_url": "https://restaurant.ikyu.com/105756/plan12854308"
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 13000
+    },
+    {
+      "id": "c36",
+      "candidate_no": 36,
+      "origin": "list",
+      "name": "ラウンジバー プリヴェ",
+      "hotel_name": "パレスホテル東京",
+      "area_no": 1,
+      "genre": "ラウンジバー",
+      "address": "東京都千代田区丸の内1-1-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.palacehoteltokyo.com/restaurant/lounge-bar-prive/",
+      "plans": [
+        {
+          "plan_name": "アフタヌーンティー “テール エ メール”",
+          "source_url": "https://www.palacehoteltokyo.com/restaurant/lounge-bar-prive/",
+          "checked_at": "2026-12-02T00:43:50+09:00",
+          "price_yen": 9000,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2027-02-28",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税込、別途サービス料15%。グラスシャンパーニュ付き 12,000円",
+          "time_note": "月曜・火曜以外（祝日は提供）、2:30 pm～、2時間半。1日限定15食、ご利用前日の5:00 pmまでの事前予約制",
+          "menu": null,
+          "cc": null
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9000
+    },
+    {
+      "id": "c25",
+      "candidate_no": 25,
+      "origin": "list",
+      "name": "ロビーラウンジ",
+      "hotel_name": "ザ・プリンス パークタワー東京",
+      "area_no": 3,
+      "genre": "ティーラウンジ",
+      "address": "東京都港区芝公園4-8-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.princehotels.co.jp/parktower/restaurant/lobbylounge/",
+      "plans": [
+        {
+          "plan_name": "【12月】Christmas Afternoon Tea",
+          "source_url": "https://www.princehotels.co.jp/parktower/plan/lobbylounge/afternoontea_2026.11-12/",
+          "checked_at": "2026-12-02T00:44:35+09:00",
+          "price_yen": 8000,
+          "discount_price_yen": 7500,
+          "start": "2026-11-01",
+          "end": "2026-12-30",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "平日 8,000円／土休日 8,500円（消費税込、別途サービス料15％）。Seibu Prince Global Rewards会員 平日7,500円／土休日8,000円",
+          "time_note": "12:00NOON〜8:00P.M.（最終入店6:00P.M.）、3時間制、前日までの完全予約制",
+          "menu": "ピエール マルコリーニのオリジナルクーベルチュールを使用。タルトショコラ ヴィオレット、バターサンドジンジャーマン、ショコラバニーユ、サバラン カカオオランジュ、ショコラフランボワーズ、スコーン（ショコラオランジュ・ショコラブラン）、ショコラサンドウィッチ、ビーフシチュー、フォアグラフラン、バーニャカウダ",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "【1～2月】Strawberry Afternoon Tea ～淡雪×あまおう～",
+          "source_url": "https://www.princehotels.co.jp/parktower/plan/lobbylounge/afternoontea_2027.1-2/",
+          "checked_at": "2026-12-02T00:44:45+09:00",
+          "price_yen": 8000,
+          "discount_price_yen": 7500,
+          "start": "2027-01-08",
+          "end": "2027-02-28",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "平日 8,000円／土休日 8,500円（消費税込、別途サービス料15％）。Seibu Prince Global Rewards会員 平日7,500円／土休日8,000円",
+          "time_note": "12:00NOON〜8:00P.M.（最終入店6:00P.M.）、3時間制、前日までの完全予約制",
+          "menu": "淡雪タルト、あまおうミルフィーユ、あまおうヴェリーヌ、ストロベリーキス、ストロベリーブルーム、スコーン（バニラ・いちご）、クルミバトンのオープンサンド、トリュフアランチーニ、スパニッシュオムレツ、キャロットラペ。ウェルカムドリンク：アールグレイ・ルージュフィズ",
+          "cc": null
+        },
+        {
+          "plan_name": "【東京タワービュー確約】レイトアフタヌーンティー",
+          "source_url": "https://www.princehotels.co.jp/parktower/plan/lobbylounge/lateafternoontea_2026/",
+          "checked_at": "2026-12-02T00:44:55+09:00",
+          "price_yen": 7500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "平日 7,500円／土休日 8,000円（消費税込、別途サービス料15％）",
+          "time_note": "5:00P.M.～7:00P.M.／6:00P.M.〜8:00P.M.、2時間制、前日までの完全予約制。内容はChristmas Afternoon Tea（11/1～12/30）、Strawberry Afternoon Tea（1/8～2/28）",
+          "menu": "季節ごとに変わるアフタヌーンティー（Christmas Afternoon Tea／Strawberry Afternoon Tea ～淡雪×あまおう～と同内容）",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 7500
+    },
+    {
+      "id": "c52",
+      "candidate_no": 52,
+      "origin": "list",
+      "name": "ニューヨーク ラウンジ by インターコンチネンタル 東京ベイ",
+      "hotel_name": null,
+      "area_no": 3,
+      "genre": "ラウンジ",
+      "address": null,
+      "station": "竹芝駅",
+      "source_site": "レッツエンジョイ東京",
+      "info_url": "https://www.enjoytokyo.jp/event/2042573/",
+      "plans": [
+        {
+          "plan_name": "ホワイトセレブレーションアフタヌーンティー",
+          "source_url": "https://www.enjoytokyo.jp/event/2042573/",
+          "checked_at": "2026-12-02T00:45:41+09:00",
+          "price_yen": 8800,
+          "discount_price_yen": null,
+          "start": "2026-11-17",
+          "end": "2027-01-19",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "乾杯酒（ロゼスパークリングワイン）付き",
+          "time_note": "11:30～19:00（L.O.）",
+          "menu": "スペシャルディッシュ：ポワール パリ・ブレスト／プティ・ガトー：セレブレーション グラス、ホワイトモンブラン、プラリネマドレーヌ、コフレ ブラン、ハニーアップルパイ／スコーン：オニオン&ブラックペッパースコーン、ティー&ホワイトショコラスコーン（ストロベリージャム、ブルーベリージャム、クロテッドクリーム）／セイボリー：カリフラワーのポタージュ、ポテトサラダのトルティーヤ、鶏の三角パイとサワークリーム、カリフラワーと魚介のサラダ、オニオンキッシュ。ドリンク28種",
+          "cc": null
+        },
+        {
+          "plan_name": "ホワイトセレブレーションアフタヌーンティー スペシャルドリンク（ノンアルコール）セット",
+          "source_url": "https://www.enjoytokyo.jp/event/2042573/",
+          "checked_at": "2026-12-02T00:45:41+09:00",
+          "price_yen": 10120,
+          "discount_price_yen": null,
+          "start": "2026-11-17",
+          "end": "2027-01-19",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": null,
+          "time_note": "11:30～19:00（L.O.）",
+          "menu": "スペシャルドリンク（ノンアルコール）とアフタヌーンティーのセット",
+          "cc": null
+        },
+        {
+          "plan_name": "ホワイトセレブレーションアフタヌーンティー ハーマン・テディ「ハートテディ」付き",
+          "source_url": "https://www.enjoytokyo.jp/event/2042573/",
+          "checked_at": "2026-12-02T00:45:41+09:00",
+          "price_yen": 14575,
+          "discount_price_yen": null,
+          "start": "2026-11-17",
+          "end": "2027-01-19",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "数量限定",
+          "time_note": "11:30～19:00（L.O.）",
+          "menu": "ハーマン・テディの「ハートテディ」1体とアフタヌーンティーのセット",
+          "cc": null
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 8800
+    },
+    {
+      "id": "c34",
+      "candidate_no": 34,
+      "origin": "list",
+      "name": "HUDSON LOUNGE",
+      "hotel_name": "ホテル インターコンチネンタル 東京ベイ",
+      "area_no": 3,
+      "genre": "バーラウンジ・フランス料理",
+      "address": null,
+      "station": "竹芝駅",
+      "source_site": "レッツエンジョイ東京",
+      "info_url": "https://www.enjoytokyo.jp/event/2042573/",
+      "plans": [
+        {
+          "plan_name": "ホワイトセレブレーションアフタヌーンティー",
+          "source_url": "https://www.enjoytokyo.jp/event/2042573/",
+          "checked_at": "2026-12-02T00:45:41+09:00",
+          "price_yen": 7700,
+          "discount_price_yen": null,
+          "start": "2026-11-17",
+          "end": "2027-01-19",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": null,
+          "time_note": "11:30～19:30（L.O.）",
+          "menu": "スペシャルディッシュ：ポワール パリ・ブレスト／プティ・ガトー：セレブレーション グラス、ホワイトモンブラン、プラリネマドレーヌ、コフレ ブラン、ハニーアップルパイ／スコーン：オニオン&ブラックペッパースコーン、ティー&ホワイトショコラスコーン（ストロベリージャム、ブルーベリージャム、クロテッドクリーム）／セイボリー：カリフラワーのポタージュ、ポテトサラダのトルティーヤ、鶏の三角パイとサワークリーム、カリフラワーと魚介のサラダ、オニオンキッシュ。ドリンク27種",
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 7700
+    },
+    {
+      "id": "c7",
+      "candidate_no": 7,
+      "origin": "list",
+      "name": "トゥエンティエイト",
+      "hotel_name": "コンラッド東京",
+      "area_no": 3,
+      "genre": "バー＆ラウンジ",
+      "address": null,
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/163073",
+      "plans": [
+        {
+          "plan_name": "Her lip to Lounge 2026 フェスティブアフタヌーンティー（スタンダード）",
+          "source_url": "https://bestcalendar.jp/press/163073",
+          "checked_at": "2026-12-02T00:46:12+09:00",
+          "price_yen": 9200,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税金・サービス料込。ホテル公式サイトでのクレジットカード事前決済のみ",
+          "time_note": "毎日11:00～16:30、2時間制",
+          "menu": "スイーツ：ベルベットケーキ ラズベリーのコンフィチュール、ルビーオペラケーキ、モンブランツリー、いちごのレアチーズケーキ、いちごのヴェリーヌ／セイボリー：フォアグラテリーヌのブリオッシュトースト、オマール海老とカリフラワーのカプレーゼ風、ミルフィーユクロックムッシュ／スコーン：プレーン、瀬戸内レモン（クロテッドクリーム、いちごジャム）。ウェルカムドリンク「バラといちごのカカオビネガースパークリング with 米糀フォーム」、クスミティーの紅茶やコーヒーなど約20種類のドリンク",
+          "cc": null
+        },
+        {
+          "plan_name": "コラボレーション限定コンラッド・ベア付きスタンダードアフタヌーンティー",
+          "source_url": "https://bestcalendar.jp/press/163073",
+          "checked_at": "2026-12-02T00:46:12+09:00",
+          "price_yen": 10500,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税金・サービス料込",
+          "time_note": "毎日11:00～16:30、2時間制",
+          "menu": "スタンダードプランに限定柄のコンラッド・ベア付き",
+          "cc": null,
+          "season": [
+            "collab"
+          ]
+        },
+        {
+          "plan_name": "フェスティブナイトティー",
+          "source_url": "https://bestcalendar.jp/press/163073",
+          "checked_at": "2026-12-02T00:46:12+09:00",
+          "price_yen": 15000,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2026-12-30",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税金・サービス料込、利用当日の午前9時までの事前予約制",
+          "time_note": "開催日：12月1日～23日、12月26日～30日。18:30～21:00（最終入店19:00）、2時間制",
+          "menu": "スイーツ5種、セイボリー3種、ウェルカムドリンク、シャンパーニュ・赤白ワイン・ビール・コーヒー・紅茶・ソフトドリンクのフリーフロー、限定柄のコンラッド・ベア付き",
+          "cc": null
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9200
+    },
+    {
+      "id": "c23",
+      "candidate_no": 23,
+      "origin": "list",
+      "name": "Vue Mer（ビュメール）",
+      "hotel_name": "フェアモント東京",
+      "area_no": 3,
+      "genre": "ラウンジ",
+      "address": "東京都港区芝浦1-1-1",
+      "station": null,
+      "source_site": "Precious.jp",
+      "info_url": "https://precious.jp/articles/-/63142",
+      "plans": [
+        {
+          "plan_name": "クリスマス アフタヌーンティー",
+          "source_url": "https://precious.jp/articles/-/63142",
+          "checked_at": "2026-12-02T00:46:50+09:00",
+          "price_yen": 9700,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "平日 9,700円／土日祝 11,000円（税込）",
+          "time_note": "11:00〜17:30（35Fロビーラウンジ「Vue Mer」）",
+          "menu": "ホワイトチョコレートのギフトボックスにオレンジのムースを忍ばせた「クリスマスプレゼント」、クリスマスオーナメントを模した「ジンジャーブレッドデリス」、トロリーサービスの「リースバウムクーヘン」など。ドリンクにスパイスとドライフルーツを組み合わせる「ティーパレット」",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9700
+    },
+    {
+      "id": "c41",
+      "candidate_no": 41,
+      "origin": "list",
+      "name": "レストラン ハーモニー/THE BAR",
+      "hotel_name": "ザ ロイヤルパークホテル アイコニック 東京汐留",
+      "area_no": 3,
+      "genre": "ブッフェ・洋食・バー&ラウンジ",
+      "address": "東京都港区東新橋1-6-3",
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/158969",
+      "plans": [
+        {
+          "plan_name": "AFTERNOON TEA with “SIROCCO”『Winter Holiday』カフェフリー",
+          "source_url": "https://bestcalendar.jp/press/158969",
+          "checked_at": "2026-12-02T00:47:23+09:00",
+          "price_yen": 8500,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税・サービス料込",
+          "time_note": "THE BAR 13:00～15:00、ハーモニー 平日13:00～14:00・土日祝14:00～14:30。120分制、平日1日15食・土日祝1日30食限定",
+          "menu": "セイボリー：紅ズワイ蟹とモッツァレラチーズのノエルサンドウィッチ、苺と生ハムのピンチョス、海老のカダイフ巻き 苺とバジルのソース、カリフラワーのポタージュ 聖夜を彩る二色のピューレ／スイーツ：苺とショコラが彩るホリデーパフェ、苺のムースタルト、苺とスパークリングワインのジュレ、フロマージュムース、苺とレモンクリームのマカロン、スコーン",
+          "cc": null
+        },
+        {
+          "plan_name": "AFTERNOON TEA with “SIROCCO”『Winter Holiday』カフェ＆SIROCCO TEAフリー",
+          "source_url": "https://bestcalendar.jp/press/158969",
+          "checked_at": "2026-12-02T00:47:23+09:00",
+          "price_yen": 12700,
+          "discount_price_yen": 7000,
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税・サービス料込。オンライン予約 7,000円（12月19日・20日・24日・25日は8,000円）",
+          "time_note": "THE BAR 13:00～15:00、ハーモニー 平日13:00～14:00・土日祝14:00～14:30。120分制",
+          "menu": "セイボリー：紅ズワイ蟹とモッツァレラチーズのノエルサンドウィッチ、苺と生ハムのピンチョス、海老のカダイフ巻き 苺とバジルのソース、カリフラワーのポタージュ 聖夜を彩る二色のピューレ／スイーツ：苺とショコラが彩るホリデーパフェ、苺のムースタルト、苺とスパークリングワインのジュレ、フロマージュムース、苺とレモンクリームのマカロン、スコーン。SIROCCOティー（紅茶、緑茶、ハーブティー、フルーツティー）フリー",
+          "cc": null
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 8500
+    },
+    {
+      "id": "c38",
+      "candidate_no": 38,
+      "origin": "list",
+      "name": "ザ ダイニング",
+      "hotel_name": "芝パークホテル",
+      "area_no": 3,
+      "genre": "オールデイダイニング",
+      "address": null,
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/165073",
+      "plans": [
+        {
+          "plan_name": "至福のアフタヌーンティー（クリスマス限定）",
+          "source_url": "https://bestcalendar.jp/press/165073",
+          "checked_at": "2026-12-02T00:48:12+09:00",
+          "price_yen": 7500,
+          "discount_price_yen": null,
+          "start": "2026-12-12",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税込、別途サービス料15％",
+          "time_note": "開始 13:30〜15:30／土日・祝日 11:30〜15:30、2.5時間制、お一人様から",
+          "menu": "クリスマスプレート：クリスマスケーキ、シュトーレン、ツリー型サブレブルトン、イチゴムース／中國料理 北京：紫芋の揚げ餅、黒豆入り北京風汁粉、黒ゴマプリンと杏仁の二層仕立て／花山椒：りんごと金柑の三河コンポート、ほうじ茶カステラ／ブラッスリー プリムラ：チョコレートムースのオペラ仕立て／セイボリー：チーズバーガー、フォワグラブリュレ、トリュフリゾットのクロケット、蕪のムース カニコンソメジュレ添え／スコーン：プレーン、チョコ。ART OF TEAなど150分のカフェフリー",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "【和洋中のスイーツ】茶葉交換ができる本のあるアフタヌーンティー",
+          "price_yen": 6325,
+          "price_note": "税サ込（1人あたり）",
+          "start": null,
+          "end": null,
+          "cc": null,
+          "menu": null,
+          "checked_at": "2026-11-07T18:28:13+09:00",
+          "source_url": "https://restaurant.ikyu.com/116186/plan11960212"
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 6325
+    },
+    {
+      "id": "x-d19a2fc937",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "パークホテル東京 / アートカラーズダイニング",
+      "hotel_name": null,
+      "area_no": 3,
+      "genre": "ダイニング",
+      "address": null,
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/164764",
+      "plans": [
+        {
+          "plan_name": "Art Colours Afternoon Tea ～彩りが語る、午後の小さなギャラリー～（三木みどりコラボ クリスマス限定）",
+          "source_url": "https://bestcalendar.jp/press/164764",
+          "checked_at": "2026-12-02T00:48:17+09:00",
+          "price_yen": 9000,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2026-12-25",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込、サービス料15％込み",
+          "time_note": "2時間制、12:00～13:30最終入店、1名から、利用日の2日前14:00までの事前予約制",
+          "menu": "1段目：ホワイトティラミス、レモンとヨーグルトのブッシュドノエル、ホワイトチョコとヘーゼルナッツのパールムース、オレンジとキャラメルのマカロン／2段目：ピスタチオとラズベリーのミニタルト、紅茶といちごのエクレア、りんごのチーズケーキサンドクッキー／パフェ：いちごのグラスパフェ×三木みどり／3段目：スパイスマリネした海老のハンバーガー、フォアグラプリン 生姜キャラメルソース、口水鶏／スコーン：プレーン、チェリーとメープル入りシロップ",
+          "cc": null,
+          "season": [
+            "collab",
+            "xmas"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9000
+    },
+    {
+      "id": "c59",
+      "candidate_no": 59,
+      "origin": "list",
+      "name": "ウィスク",
+      "hotel_name": "メズム東京、オートグラフ コレクション",
+      "area_no": 3,
+      "genre": "バー＆ラウンジ",
+      "address": "東京都港区海岸1-10-30 16F",
+      "station": null,
+      "source_site": "Precious.jp",
+      "info_url": "https://precious.jp/articles/-/62710",
+      "plans": [
+        {
+          "plan_name": "アフタヌーン・エキシビション チャプター18『東博～カラフルアジア～』",
+          "source_url": "https://precious.jp/articles/-/62710",
+          "checked_at": "2026-12-02T00:49:04+09:00",
+          "price_yen": 7000,
+          "discount_price_yen": null,
+          "start": "2026-10-01",
+          "end": "2027-01-31",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税・サービス料込み",
+          "time_note": "2026年12月31日、2027年1月1日を除く。平日 14:00〜／14:30〜／15:00〜／18:00〜、土日・祝日 14:00〜／14:30〜／15:00〜。前日21:00までの要予約",
+          "menu": "東京国立博物館東洋館「博物館でアジアの旅 カラフルアジア」の作品をモチーフにした8つの球体のスイーツ（胡桃入りチーズケーキ、マンゴープリン、ジャスミンジュレ、ザクロムースなど）、パレットモクテル",
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 7000
+    },
+    {
+      "id": "x-d45c9bc461",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "東京プリンスホテル / ティーサロン ピカケ",
+      "hotel_name": null,
+      "area_no": 3,
+      "genre": "ティーサロン",
+      "address": "東京都港区芝公園3-3-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.princehotels.co.jp/tokyo/restaurant/pikake/",
+      "plans": [
+        {
+          "plan_name": "ショコラ×いちご アフタヌーンティー",
+          "source_url": "https://www.princehotels.co.jp/tokyo/plan/pikake/afternoontea.chocolate_strawberry/",
+          "checked_at": "2026-12-02T00:50:03+09:00",
+          "price_yen": 6800,
+          "discount_price_yen": 6000,
+          "start": "2026-12-01",
+          "end": "2027-03-12",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税込、別途サービス料13%。Seibu Prince Global Rewards会員 6,000円。1・2月はWeb予約限定の平日プランあり",
+          "time_note": "第1部 11:30A.M.～2:30P.M.／第2部 3:00P.M.～6:00P.M.、最大3時間制、各時間帯5組限定、前日3:00P.M.までの予約制。2026年12月31日～2027年1月11日は販売休止",
+          "menu": "上段：濃厚ショコラといちごのプラリネトライフル、いちご香るフロマージュムース、ハートジュレを添えたショコラテリーヌ／中段：チョコレートショートケーキ、いちごとラズベリーのボンボンショコラ、アーモンド香るいちごのショコラ掛け、いちごとショコラの贅沢タルト／下段：冷製のビシソワーズ いちごゼリー添え、フィッシュバーガーのいちごタルタルソースなど。ウェルカムドリンク：ゆうやけベリースパークリング",
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 6800
+    },
+    {
+      "id": "x-e3fab59785",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "ザ・プリンスギャラリー 東京紀尾井町 / All-Day Dining OASIS GARDEN",
+      "hotel_name": null,
+      "area_no": 4,
+      "genre": "オールデイダイニング",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.princehotels.co.jp/kioicho/plan/special/afternoontea_information/",
+      "plans": [
+        {
+          "plan_name": "Christmas Wish Afternoon Tea",
+          "source_url": "https://www.princehotels.co.jp/kioicho/plan/garden/christmas_wish/",
+          "checked_at": "2026-12-02T00:51:36+09:00",
+          "price_yen": 8000,
+          "discount_price_yen": 6800,
+          "start": "2026-11-01",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税込、別途サービス料15％。会員オンライン予約限定 平日6,800円／土休日7,200円",
+          "time_note": "11:30A.M.〜1:30P.M.入店（12月24日 11:30A.M.～1:00P.M.、25日 12:00NOON～1:00P.M.）、2時間制、2名さまから、前日5:00P.M.までの予約制",
+          "menu": "Sweets Plate：クリスマスウィッシュツリー、ホワイトショコラプレゼントケーキ、バニラムースタルト、シトロンエクレア、塩キャラメルマカロン、チーズムース、スノーボールクッキー／Savory Plate：パテドカンパーニュのサンド、ローストビーフタルト、フォアグラとカボチャのボンボン、白身魚のタルタル シャンパンゼリー／Glass Sweets：ポワールブリュレ／Scone：紅茶、プレーン",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 8000
+    },
+    {
+      "id": "c6",
+      "candidate_no": 6,
+      "origin": "list",
+      "name": "レヴィータ＆イルミード",
+      "hotel_name": "ザ・プリンスギャラリー 東京紀尾井町，ラグジュアリーコレクションホテル",
+      "area_no": 4,
+      "genre": "ラウンジ・バー",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.princehotels.co.jp/kioicho/plan/special/afternoontea_information/",
+      "plans": [
+        {
+          "plan_name": "Christmas Wish Afternoon Tea～with Steiff～",
+          "source_url": "https://www.princehotels.co.jp/kioicho/plan/special/afternoontea_information/",
+          "checked_at": "2026-12-02T00:51:10+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-25",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "表示料金は消費税込、別途サービス料15％（料金は未確認）",
+          "time_note": "2名さまから、前日5:00P.M.までの予約制",
+          "menu": null,
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "Japanese Afternoon Tea～華凛～（Sky Gallery Lounge Levita）",
+          "source_url": "https://www.princehotels.co.jp/kioicho/plan/special/afternoontea_information/",
+          "checked_at": "2026-12-02T00:51:10+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": "2026-09-01",
+          "end": "2026-12-15",
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": null,
+          "time_note": "平日限定。2名さまから、前日5:00P.M.までの予約制",
+          "menu": null,
+          "cc": null
+        },
+        {
+          "plan_name": "【Xmas2026】ラグジュアリーコレクションが贈るXmasアフタヌーンティー",
+          "price_yen": 9200,
+          "price_note": "税サ込（1人あたり）・通常価格",
+          "start": null,
+          "end": null,
+          "season": [
+            "xmas"
+          ],
+          "cc": null,
+          "menu": null,
+          "checked_at": "2026-11-07T18:29:02+09:00",
+          "source_url": "https://restaurant.ikyu.com/106682/plan12867585"
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9200
+    },
+    {
+      "id": "x-78ff7ab4c8",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "ANAインターコンチネンタルホテル東京 / アトリウムラウンジ & ジュネヴァ ロビーバー（2F）",
+      "hotel_name": null,
+      "area_no": 4,
+      "genre": "ラウンジ",
+      "address": "東京都港区赤坂1-12-33",
+      "station": "溜池山王駅",
+      "source_site": "レッツエンジョイ東京",
+      "info_url": "https://www.enjoytokyo.jp/event/2042584/",
+      "plans": [
+        {
+          "plan_name": "クリスマス・アフタヌーンティー",
+          "source_url": "https://www.enjoytokyo.jp/event/2042584/",
+          "checked_at": "2026-12-02T00:52:49+09:00",
+          "price_yen": 9000,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-26",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税・サービス料込み。モエ・エ・シャンドン グラスシャンパン付き 10,500円",
+          "time_note": "11:00～19:30（最終入店）、2時間制",
+          "menu": "スイーツ12種：ブランマンジェ、ピスタチオケーキ、プラリネクリーム、ラズベリーとココナッツのゼリー、コーヒーチョコレートケーキ、ルビーチョコレートガナッシュ、ヨーグルトとレモンのクリーム、ジンジャーマンクッキー、シュトーレン、チョコレートスノーマン、アーモンドドーナッツ、クランベリーゼリー／セイボリー7種：栗のクリームスープ、ローストビーフ＆プチワッフル、ボイルシュリンプとコーン ツナのソース、スモークサーモンオントースト、チキンサンドイッチ、きのこのクリーム煮 パイケース仕立て、トリュフポップコーン／ロンネフェルトの紅茶など全15種類のフリードリンク",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9000
+    },
+    {
+      "id": "c24",
+      "candidate_no": 24,
+      "origin": "list",
+      "name": "バーラウンジ スターライト",
+      "hotel_name": "オークラ東京",
+      "area_no": 5,
+      "genre": "バー・ラウンジ・レストラン",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://theokuratokyo.jp/ja/dining/starlight/",
+      "plans": [
+        {
+          "plan_name": "Starlight Afternoon Tea～Patissier’s Table～（12月）",
+          "source_url": "https://theokuratokyo.jp/ja/dining/starlight/",
+          "checked_at": "2026-12-02T00:53:40+09:00",
+          "price_yen": 9500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "平日 9,500円／土・日・祝日 10,500円",
+          "time_note": "平日 14:00／17:00／17:30、土・日・祝日 11:30／14:00（プレステージタワー41階）",
+          "menu": "多彩なデザートとセイボリー。12月はピスタチオや苺、チョコレートなどのスイーツをクリスマスらしい装いで",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9500
+    },
+    {
+      "id": "x-60065da7a2",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "ハイアット・ホテル虎ノ門ヒルズ / ル・プリスティン東京 カフェエリア",
+      "hotel_name": null,
+      "area_no": 4,
+      "genre": "カフェ",
+      "address": "東京都港区虎ノ門2-6-4 虎ノ門ヒルズ ステーションタワー",
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/158993",
+      "plans": [
+        {
+          "plan_name": "フェスティブ アフタヌーンティー",
+          "source_url": "https://bestcalendar.jp/press/158993",
+          "checked_at": "2026-12-02T00:53:57+09:00",
+          "price_yen": 7700,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2026-12-26",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税込、別途サービス料15％。コーヒー・紅茶付き",
+          "time_note": "90分制。平日 14:00～17:00（L.O.17:00）、土日祝 12:00～14:00または14:30～16:30",
+          "menu": "スイーツ：洋梨・栗・バニラのフェスティブクロスタータ、ピスタチオ・アマレーナチェリーのクロスタータ、ミカンと柚子のショートケーキ、オレンジブロッサムとマロングラッセのカンノンチーニ、苺とライムのマカロン、苺のソフトサーブ（ダークチョコレート、柚子、わさび）／セイボリー：ウフマヨネーズ（ツナ、ケッパー、バジル）、ブッラータチーズと洋梨・スペック・ヘーゼルナッツ・エルダーフラワー、黒トリュフのアランチーニ、ベルギー産オセトラキャビアとブールブランのロブスターロール",
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 7700
+    },
+    {
+      "id": "c3",
+      "candidate_no": 3,
+      "origin": "list",
+      "name": "ジャヌ ラウンジ＆ガーデンテラス",
+      "hotel_name": "ジャヌ東京",
+      "area_no": 5,
+      "genre": "ラウンジ",
+      "address": null,
+      "station": null,
+      "source_site": "TableCheck",
+      "info_url": "https://www.tablecheck.com/ja/janu-tokyo-lounge-bar",
+      "plans": [
+        {
+          "plan_name": "【平日】クリスマス アフタヌーンティー(11/21～12/18)",
+          "source_url": "https://www.tablecheck.com/ja/janu-tokyo-lounge-bar",
+          "checked_at": "2026-12-02T00:55:06+09:00",
+          "price_yen": 8800,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "税サ込",
+          "time_note": "12:00～15:15。期間：11月21日(土)～12月18日(金)（年の記載なし）",
+          "menu": "スイーツ：ブッシュ・ド・ノエル、メープルシュトーレン、ストロベリーショートケーキ、もみの木の蜂蜜と抹茶のムース、オレンジガナッシュブラウニー、アップルパイ／セイボリー：スモークサーモンのロール仕立て、茸のデュクセルとチョリソーの香草パン粉焼き、オマール海老と紋甲いかのタルタル、帆立貝とキャビアのタルト 柚子みそ風味／スコーン：プレーン、伊予柑（苺ジャム、豆乳ホイップ、糀みつ、さつまいも餡）／SABOE、RONNEFELDTなどのティー＆コーヒー",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "【土日祝】クリスマス アフタヌーンティー(11/21～12/18)",
+          "source_url": "https://www.tablecheck.com/ja/janu-tokyo-lounge-bar",
+          "checked_at": "2026-12-02T00:55:06+09:00",
+          "price_yen": 10100,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": false,
+          "weekend_available": true,
+          "price_note": "税サ込",
+          "time_note": "12:00～15:15。期間：11月21日(土)～12月18日(金)（年の記載なし）",
+          "menu": "スイーツ：ブッシュ・ド・ノエル、メープルシュトーレン、ストロベリーショートケーキ、もみの木の蜂蜜と抹茶のムース、オレンジガナッシュブラウニー、アップルパイ／セイボリー：スモークサーモンのロール仕立て、茸のデュクセルとチョリソーの香草パン粉焼き、オマール海老と紋甲いかのタルタル、帆立貝とキャビアのタルト 柚子みそ風味／スコーン：プレーン、伊予柑（苺ジャム、豆乳ホイップ、糀みつ、さつまいも餡）／SABOE、RONNEFELDTなどのティー＆コーヒー",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "【12/19～25】クリスマス アフタヌーンティー＋乾杯シャンパン付き",
+          "source_url": "https://www.tablecheck.com/ja/janu-tokyo-lounge-bar",
+          "checked_at": "2026-12-02T00:55:06+09:00",
+          "price_yen": 12500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税サ込",
+          "time_note": "12:00～15:15。期間：12月19日(土)～12月25日(金)（年の記載なし）",
+          "menu": "スイーツ：ブッシュ・ド・ノエル、メープルシュトーレン、ストロベリーショートケーキ、もみの木の蜂蜜と抹茶のムース、オレンジガナッシュブラウニー、アップルパイ／セイボリー：スモークサーモンのロール仕立て、茸のデュクセルとチョリソーの香草パン粉焼き、オマール海老と紋甲いかのタルタル、帆立貝とキャビアのタルト 柚子みそ風味／スコーン：プレーン、伊予柑（苺ジャム、豆乳ホイップ、糀みつ、さつまいも餡）／SABOE、RONNEFELDTなどのティー＆コーヒー。乾杯シャンパン付き",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 8800
+    },
+    {
+      "id": "x-660c6c6e91",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "ヒルトン東京 / バー＆ラウンジ ZATTA",
+      "hotel_name": null,
+      "area_no": 6,
+      "genre": "バー＆ラウンジ",
+      "address": null,
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/157343",
+      "plans": [
+        {
+          "plan_name": "アフタヌーンティー『ホワイトクリスマス』プティ・ブーランジェリー",
+          "source_url": "https://bestcalendar.jp/press/157343",
+          "checked_at": "2026-12-02T00:55:47+09:00",
+          "price_yen": 6500,
+          "discount_price_yen": null,
+          "start": "2026-11-13",
+          "end": "2026-12-26",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税金・サービス料込。土・日・祝日と12月24日、25日は7,000円",
+          "time_note": "営業時間11:30～20:00、予約は11:30／14:30／18:00からの3部制",
+          "menu": "スノーフレークスコーン、トロペジェンヌ エピス、アップルクランブル、ミニシュトーレン、柚子カスタード入りクリームチーズのモンブランデニッシュ、ラズベリーコロネ、クロワッサンフラン、ブール・ド・ネージュ エピス、チョコクリームパン、オレンジマーマレードチキン、ケークサレ ポルチーニ、鴨とポテトのオープンサンド、ショートケーキ風イングリッシュサンド、トリュフ入りマッシュルーム 若鶏のフリカッセ。ART OF TEAの紅茶を含む20種類のドリンク",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 6500
+    },
+    {
+      "id": "x-700cdfe93f",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "キンプトン新宿東京 / District - Brasserie, Bar, Lounge",
+      "hotel_name": null,
+      "area_no": 6,
+      "genre": "ブラッスリー・バー・ラウンジ",
+      "address": null,
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/157195",
+      "plans": [
+        {
+          "plan_name": "クリスマスアフタヌーンティー「Christmas in NEW YORK」スタンダード",
+          "source_url": "https://bestcalendar.jp/press/157195",
+          "checked_at": "2026-12-02T00:56:01+09:00",
+          "price_yen": 7000,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "平日 7,000円／土日祝 7,800円（税込、サービス料別）",
+          "time_note": "11:30～17:00、120分制、最終入店15:00（12月19日・20日・24日・25日は14:30）、前日16時までの事前予約制",
+          "menu": "スイーツ：LOVEシャンパンゼリー、ベリーベリームース、ビッグアップルキャラメル、ピスタチオロックフェラー、サンタの大ピンチNYチーズケーキ、イエローキャブカヌレフィナンシェ、雪だるまホワイトチョコムース／セイボリー：ズワイガニのエクレア、クリスピーブリオッシュ（赤ワイン煮ドライいちじくとシェーブルチーズ）、クリスマスチキンフリット、トリュフマヨタマゴサンドイッチ／紅茶：HARNEY & SONS",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "クリスマスアフタヌーンティー「Christmas in NEW YORK」プレミアム",
+          "source_url": "https://bestcalendar.jp/press/157195",
+          "checked_at": "2026-12-02T00:56:01+09:00",
+          "price_yen": 9800,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "平日 9,800円／土日祝 10,600円（税込、サービス料別）",
+          "time_note": "11:30～17:00、120分制、最終入店15:00（12月19日・20日・24日・25日は14:30）、前日16時までの事前予約制",
+          "menu": "スタンダードの内容に「あまおうのクリスマスリース、ミックスベリーソース仕立て」とモクテル「ウィンターロマンスNYC」を追加",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 7000
+    },
+    {
+      "id": "c16",
+      "candidate_no": 16,
+      "origin": "list",
+      "name": "スカイラウンジ オーロラ",
+      "hotel_name": "京王プラザホテル",
+      "area_no": 6,
+      "genre": "ラウンジ",
+      "address": "東京都新宿区西新宿2-2-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.keioplaza.co.jp/restaurant/list/aurora/",
+      "plans": [
+        {
+          "plan_name": "【12月】アフタヌーンティー ～クリスマス～《要予約》",
+          "source_url": "https://www.keioplaza.co.jp/restaurant/list/aurora/",
+          "checked_at": "2026-12-02T00:56:32+09:00",
+          "price_yen": 6300,
+          "discount_price_yen": null,
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "6,300円～（サービス料・税金込）",
+          "time_note": "要予約",
+          "menu": null,
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "【1〜2月】アフタヌーンティー 〜いちご×チョコレート〜《要予約》",
+          "source_url": "https://www.keioplaza.co.jp/restaurant/list/aurora/",
+          "checked_at": "2026-12-02T00:56:32+09:00",
+          "price_yen": 8000,
+          "discount_price_yen": null,
+          "start": "2027-01-01",
+          "end": "2027-02-28",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "8,000円～（サービス料・税金込）",
+          "time_note": "要予約",
+          "menu": null,
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 6300
+    },
+    {
+      "id": "x-6d3b6b2b55",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "小田急ホテルセンチュリーサザンタワー / ラウンジ サウスコート",
+      "hotel_name": null,
+      "area_no": 6,
+      "genre": "ラウンジ",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.southerntower.co.jp/restaurant_lounge/christmas_2026/",
+      "plans": [
+        {
+          "plan_name": "クリスマスアフタヌーンティー",
+          "source_url": "https://www.southerntower.co.jp/restaurant_lounge/christmas_2026/",
+          "checked_at": "2026-12-02T01:00:59+09:00",
+          "price_yen": 6500,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税・サービス料込（税サ抜5,372円）",
+          "time_note": "2時間制。月～木 12:00～20:00（最終予約18:00）、金 12:00～21:00、土 11:30～21:00、日祝 11:30～20:00、オンライン予約",
+          "menu": "スイーツ：苺のショートケーキ、苺のムース、クリスマスツリーレアチーズ、トナカイのチョコレートタルト、苺とカスタードのヴェリーヌ／セイボリー：ローストビーフのラップサンドウィッチ、モッツァレラチーズとかぼちゃのキッシュ、ケイジャンチキンのピンチョス、サーモンマリネとクリームチーズ／焼き菓子：シュトーレン、サンタクロースマカロン、ピスタチオクッキー／スコーン2種（プレーン・紅茶）／約15種類以上のお飲み物（1時間30分）",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        },
+        {
+          "plan_name": "シャンパンカクテル付き クリスマスアフタヌーンティー",
+          "source_url": "https://www.southerntower.co.jp/restaurant_lounge/christmas_2026/",
+          "checked_at": "2026-12-02T01:00:59+09:00",
+          "price_yen": 8000,
+          "discount_price_yen": null,
+          "start": "2026-12-19",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税・サービス料込（税サ抜6,612円）",
+          "time_note": "12月19日、20日、24日、25日の4日間",
+          "menu": "クリスマスアフタヌーンティーにシャンパンカクテル付き",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 6500
+    },
+    {
+      "id": "c12",
+      "candidate_no": 12,
+      "origin": "list",
+      "name": "ガーデンラウンジ「坐忘」",
+      "hotel_name": "セルリアンタワー東急ホテル",
+      "area_no": 7,
+      "genre": "ホテルラウンジ",
+      "address": "東京都渋谷区桜丘町26-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.tokyuhotels.co.jp/cerulean-h/eat/zabou/index.html",
+      "plans": [
+        {
+          "plan_name": "坐忘 アフタヌーンティー トゥール ド アンサンブル",
+          "source_url": "https://www.tokyuhotels.co.jp/cerulean-h/eat/zabou/menu/123548/index.html",
+          "checked_at": "2026-12-02T01:03:03+09:00",
+          "price_yen": 6500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "サービス料15%・消費税10%込、前日16:00までの要予約",
+          "time_note": "期間：通年。第1部11:00～14:00／第2部12:00～15:00／第3部13:00～16:00／第4部15:00～18:00／第5部16:00～19:00。お飲み物2時間・お席3時間",
+          "menu": "サンドウィッチやデザートが3段のスタンド、約30種類の「ティーセレクション」",
+          "cc": null
+        },
+        {
+          "plan_name": "坐忘 ソワレ",
+          "source_url": "https://www.tokyuhotels.co.jp/cerulean-h/eat/zabou/menu/33945/index.html",
+          "checked_at": "2026-12-02T01:03:13+09:00",
+          "price_yen": 7700,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "サービス料15%・消費税10%込、前日16:00までの要予約",
+          "time_note": "期間：通年。17:00～20:00（最終入店）、21:30 L.O.",
+          "menu": "3段仕立てのアフタヌーンティーセットと、シャンパンを含むお好きなお飲み物3杯",
+          "cc": null
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 6500
+    },
+    {
+      "id": "x-2d95d5a540",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "セルリアンタワー東急ホテル / 40階 タワーズバー ベロビスト",
+      "hotel_name": null,
+      "area_no": 7,
+      "genre": "バー",
+      "address": "東京都渋谷区桜丘町26-1",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.tokyuhotels.co.jp/cerulean-h/eat/bellovisto/index.html",
+      "plans": [
+        {
+          "plan_name": "クリスマスアフタヌーンティー〈2.5ｈティーフリーフロー＋シャンパンカクテル〉",
+          "source_url": "https://www.tokyuhotels.co.jp/cerulean-h/eat/bellovisto/menu/159888/index.html",
+          "checked_at": "2026-12-02T01:02:50+09:00",
+          "price_yen": 9500,
+          "discount_price_yen": null,
+          "start": "2026-12-12",
+          "end": "2026-12-20",
+          "weekday_available": false,
+          "weekend_available": true,
+          "price_note": "サービス料15%・消費税10%込、2名さまより・前日18:00までの要予約",
+          "time_note": "対象日：2026年12月12日(土)・13日(日)・19日(土)・20日(日)のみ。13:30／14:00／14:30のご来店、2.5時間制",
+          "menu": "プティフール、季節のシャンパンカクテル、オリジナルコーヒーカクテル\"Latte Gradiente\"（ノンアルコール）",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "lux",
+      "category_price_yen": 9500
+    },
+    {
+      "id": "c62",
+      "candidate_no": 62,
+      "origin": "list",
+      "name": "エスタシオンカフェ",
+      "hotel_name": "渋谷エクセルホテル東急",
+      "area_no": 7,
+      "genre": "ラウンジ",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.tokyuhotels.co.jp/shibuya-e/eat/estacion/menu/index.html",
+      "plans": [
+        {
+          "plan_name": "季節のアフタヌーンティー",
+          "source_url": "https://www.tokyuhotels.co.jp/shibuya-e/eat/estacion/menu/115989/index.html",
+          "checked_at": "2026-12-02T01:05:09+09:00",
+          "price_yen": 5000,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "1名さま",
+          "time_note": "入店 1部 12:00～12:30／2部 15:00～15:30、各2時間制",
+          "menu": "3段のティースタンドに並ぶパティシエ特製スイーツとフレンチ仕込みのシェフのセイボリー、お好きなお飲みもの",
+          "cc": null
+        }
+      ],
+      "category": "cafe",
+      "category_price_yen": 5000
+    },
+    {
+      "id": "x-1bad7c2514",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "Cafe & Dining ZelkovA（ザ ストリングス 表参道 1F）",
+      "hotel_name": "ザ ストリングス 表参道",
+      "area_no": 8,
+      "genre": "カフェ＆ダイニング",
+      "address": null,
+      "station": null,
+      "source_site": "ベストカレンダー（PR TIMES発表の紹介）",
+      "info_url": "https://bestcalendar.jp/press/155234",
+      "plans": [
+        {
+          "plan_name": "レッドジュエル クリスマス アフタヌーンティー",
+          "source_url": "https://bestcalendar.jp/press/155234",
+          "checked_at": "2026-12-02T01:05:24+09:00",
+          "price_yen": 5600,
+          "discount_price_yen": null,
+          "start": "2026-11-03",
+          "end": "2026-12-28",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "平日5,600円／土日祝6,000円（税金・サービス料込）。12月18日～25日はクリスマス期間料金6,500円",
+          "time_note": "11:30～18:00（L.O.）。12月18日～25日は2部制（11:30～13:30／14:00～16:00）",
+          "menu": "12月1日～：クリスマスパンナコッタ、クリスマスオーナメントムース、ベリーシュークリーム、チョコレートロリポップ、ストロベリータルト、クリスマスツリーケーキなどのスイーツ7品と、フォアグラのテリーヌ、生ハムのミニクロワッサンサンドなどのセイボリー4品。TWG Teaの紅茶など全16種類のカフェフリー",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 5600
     }
   ],
   "progress": {
-    "updated_at": "2026-11-21T07:26:27+09:00",
+    "updated_at": "2026-12-02T01:06:11+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -3214,12 +3786,14 @@
         "hotel_name": null,
         "area_no": 1,
         "genre": "カフェ／カジュアル",
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:50+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:44:16+09:00",
         "confirmed_at": "2026-11-07T18:26:50+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "検索結果は一休・食べログ・OZmallのみで、今回の実行ではいずれも取得不能（一休robots.txt拒否、食べログ・OZmall HTTP 403）。公式ページは見つからず",
+        "urls": [
+          "https://restaurant.ikyu.com/112520/reviews"
+        ]
       },
       "x-ffd6bf5b02": {
         "key": "x-ffd6bf5b02",
@@ -3256,72 +3830,86 @@
       "c10": {
         "key": "c10",
         "origin": "list",
-        "name": "フォーシーズンズホテル東京大手町 / THE LOUNGE",
-        "hotel_name": null,
+        "name": "THE LOUNGE",
+        "hotel_name": "フォーシーズンズホテル東京大手町",
         "area_no": 1,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:24+09:00",
-        "confirmed_at": "2026-11-07T18:26:24+09:00",
+        "attempted_at": "2026-12-02T00:38:26+09:00",
+        "confirmed_at": "2026-12-02T00:38:00+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のTHE LOUNGEページでフェスティブ・サンセット・SABOEの各アフタヌーンティーを確認（フェスティブの期間表記に年の記載なし）",
+        "urls": [
+          "https://www.fourseasons.com/jp/otemachi/dining/lounges/the-lounge/"
+        ]
       },
       "c39": {
         "key": "c39",
         "origin": "list",
-        "name": "東京ステーションホテル / ロビーラウンジ",
-        "hotel_name": null,
+        "name": "The Lobby Lounge",
+        "hotel_name": "東京ステーションホテル",
         "area_no": 1,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:27+09:00",
-        "confirmed_at": "2026-11-07T18:26:27+09:00",
+        "attempted_at": "2026-12-02T00:41:41+09:00",
+        "confirmed_at": "2026-12-02T00:41:04+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のロビーラウンジページで確認（期間表記に年の記載なし）",
+        "urls": [
+          "https://www.tokyostationhotel.jp/restaurants/lobbylounge/",
+          "https://www.tokyostationhotel.jp/event/afternoontea"
+        ]
       },
       "c33": {
         "key": "c33",
         "origin": "list",
-        "name": "東京ステーションホテル / バー＆カフェ カメリア（2F）",
-        "hotel_name": null,
+        "name": "Bar & Cafe Camellia",
+        "hotel_name": "東京ステーションホテル",
         "area_no": 1,
         "genre": "バー＆カフェ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:30+09:00",
-        "confirmed_at": "2026-11-07T18:26:30+09:00",
+        "attempted_at": "2026-12-02T00:41:41+09:00",
+        "confirmed_at": "2026-12-02T00:40:41+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のカメリアページで確認",
+        "urls": [
+          "https://www.tokyostationhotel.jp/restaurants/camellia/",
+          "https://www.tokyostationhotel.jp/event/afternoontea"
+        ]
       },
       "c5": {
         "key": "c5",
         "origin": "list",
-        "name": "マンダリン オリエンタル 東京 / オリエンタルラウンジ（38F）",
+        "name": "オリエンタルラウンジ",
         "hotel_name": "マンダリン オリエンタル 東京",
         "area_no": 1,
         "genre": "ラウンジ",
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:36+09:00",
+        "status": "general_only",
+        "attempted_at": "2026-12-02T00:42:30+09:00",
         "confirmed_at": "2026-11-07T18:26:36+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "公式のオリエンタルラウンジページでアフタヌーンティー提供（11:00～18:00）を確認したがプラン詳細の記載なし。フェスティブシーズンページはページサイズ上限超過で読めず、一休・OZmallは今回取得不能",
+        "urls": [
+          "https://www.mandarinoriental.com/ja/tokyo/nihonbashi/dine/oriental-lounge",
+          "https://www.mandarinoriental.com/ja/tokyo/nihonbashi/festive-season"
+        ]
       },
       "c11": {
         "key": "c11",
         "origin": "list",
-        "name": "シャングリ・ラ 東京 / ザ・ロビーラウンジ",
-        "hotel_name": null,
+        "name": "ザ・ロビーラウンジ",
+        "hotel_name": "シャングリ・ラ  東京",
         "area_no": 1,
         "genre": "ロビーラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:39+09:00",
-        "confirmed_at": "2026-11-07T18:26:39+09:00",
+        "attempted_at": "2026-12-02T00:42:50+09:00",
+        "confirmed_at": "2026-12-02T00:42:38+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "公式サイトは今回robots.txtで拒否。PR TIMES発表をもとにしたベストカレンダーの記事で確認",
+        "urls": [
+          "https://bestcalendar.jp/press/157063",
+          "https://www.shangri-la.com/jp/tokyo/shangrila/dining/bars-lounges/lobby-lounge/"
+        ]
       },
       "c75": {
         "key": "c75",
@@ -3330,7 +3918,7 @@
         "hotel_name": "パレスホテル東京",
         "area_no": 1,
         "genre": "ラウンジ",
-        "status": "plan_confirmed",
+        "status": "plans_ended",
         "attempted_at": "2026-11-07T18:32:12+09:00",
         "confirmed_at": "2026-11-07T18:32:12+09:00",
         "reason": null,
@@ -3340,30 +3928,35 @@
       "c22": {
         "key": "c22",
         "origin": "list",
-        "name": "アマン東京 / ザ・ラウンジ by アマン（33F）",
-        "hotel_name": null,
+        "name": "ザ・ラウンジ by アマン",
+        "hotel_name": "アマン東京",
         "area_no": 1,
         "genre": "バーラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:42+09:00",
-        "confirmed_at": "2026-11-07T18:26:42+09:00",
+        "attempted_at": "2026-12-02T00:43:17+09:00",
+        "confirmed_at": "2026-12-02T00:42:52+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "アマン東京公式（英語）のシーズナルページで期間・内容を確認。料金の記載なし（料金PDFは読めず）。前回の一休のプラン情報は過去の確認として残す",
+        "urls": [
+          "https://www.aman.com/hotels/aman-tokyo/dining/seasonal-exclusives/christmas-afternoon-tea"
+        ]
       },
       "c36": {
         "key": "c36",
         "origin": "list",
-        "name": "パレスホテル東京 / ラウンジバー プリヴェ（6F）",
-        "hotel_name": null,
+        "name": "ラウンジバー プリヴェ",
+        "hotel_name": "パレスホテル東京",
         "area_no": 1,
         "genre": "ラウンジバー",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:45+09:00",
-        "confirmed_at": "2026-11-07T18:26:45+09:00",
+        "attempted_at": "2026-12-02T00:44:04+09:00",
+        "confirmed_at": "2026-12-02T00:43:50+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のプリヴェページで冬のアフタヌーンティーを確認",
+        "urls": [
+          "https://www.palacehoteltokyo.com/restaurant/lounge-bar-prive/",
+          "https://www.tablecheck.com/ja/palacehoteltokyo-bar-lounge-prive"
+        ]
       },
       "x-1252d0968c": {
         "key": "x-1252d0968c",
@@ -3405,12 +3998,15 @@
         "hotel_name": null,
         "area_no": 1,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:03+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:36:47+09:00",
         "confirmed_at": "2026-11-07T18:26:03+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "前回出典の一休は今回robots.txtで拒否。文明堂公式トップにアフタヌーンティーの記載なし。公開検索で他の現行プランページは見つからず",
+        "urls": [
+          "https://restaurant.ikyu.com/154158/highlights",
+          "https://www.bunmeido.co.jp/"
+        ]
       },
       "x-ca3c7eabf3": {
         "key": "x-ca3c7eabf3",
@@ -3419,12 +4015,16 @@
         "hotel_name": null,
         "area_no": 1,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:06+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:37:28+09:00",
         "confirmed_at": "2026-11-07T18:26:06+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "前回出典の一休は今回robots.txtで拒否、EPARKはrobots.txt確認不能。ぐるなび英語版の地図ページにアフタヌーンティーの記載なし（ジャンル表記はItalian Cuisine）",
+        "urls": [
+          "https://restaurant.ikyu.com/101719/reviews",
+          "https://epark.jp/shopinfo/ozr659513/",
+          "https://gurunavi.com/en/gj5g801/mp/rst/"
+        ]
       },
       "c26": {
         "key": "c26",
@@ -3446,27 +4046,34 @@
         "name": "フォーシーズンズホテル東京大手町 / PIGNETO（39F）",
         "hotel_name": null,
         "area_no": 1,
-        "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:16+09:00",
+        "genre": "イタリアン",
+        "status": "excluded_genre",
+        "attempted_at": "2026-12-02T00:38:26+09:00",
         "confirmed_at": "2026-11-07T18:26:16+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式ページでPIGNETOは「大手町のイタリアン」と紹介され、会場の主ジャンルがイタリアン（除外ジャンル）。同館のアフタヌーンティーはTHE LOUNGE（c10）で扱う",
+        "urls": [
+          "https://www.fourseasons.com/jp/otemachi/dining/lounges/the-lounge/"
+        ]
       },
       "c45": {
         "key": "c45",
         "origin": "list",
-        "name": "ロイヤルパークホテル（東京・日本橋） / ロビーラウンジ フォンテーヌ",
-        "hotel_name": null,
+        "name": "ロビーラウンジ フォンテーヌ",
+        "hotel_name": "ロイヤルパークホテル（東京・日本橋）",
         "area_no": 1,
         "genre": "ロビーラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:19+09:00",
-        "confirmed_at": "2026-11-07T18:26:19+09:00",
+        "attempted_at": "2026-12-02T00:39:51+09:00",
+        "confirmed_at": "2026-12-02T00:39:14+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のフォンテーヌページと各プランページで確認",
+        "urls": [
+          "https://www.rph.co.jp/restaurants/fontaine/",
+          "https://www.rph.co.jp/restaurants/plan/msdlfudan69a/",
+          "https://www.rph.co.jp/restaurants/plan/s8qtlfjzsy/",
+          "https://www.rph.co.jp/restaurants/plan/58fpeoged/"
+        ]
       },
       "x-80787d4fb0": {
         "key": "x-80787d4fb0",
@@ -3475,26 +4082,32 @@
         "hotel_name": null,
         "area_no": 1,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:22+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:40:01+09:00",
         "confirmed_at": "2026-11-07T18:26:22+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_unavailable",
+        "note": "公式サイトはrobots.txt確認不能、TableCheckは予約系URLとして開かず、前回出典の一休は今回robots.txtで拒否",
+        "urls": [
+          "https://hamacho-hotel.jp/",
+          "https://www.tablecheck.com/ja/session-hamacho"
+        ]
       },
       "c68": {
         "key": "c68",
         "origin": "list",
-        "name": "東京ステーションホテル / ゲストラウンジ アトリウム（4F）",
-        "hotel_name": null,
+        "name": "Guest Lounge Atrium",
+        "hotel_name": "東京ステーションホテル",
         "area_no": 1,
         "genre": "ゲストラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:26:33+09:00",
-        "confirmed_at": "2026-11-07T18:26:33+09:00",
+        "attempted_at": "2026-12-02T00:41:41+09:00",
+        "confirmed_at": "2026-12-02T00:41:10+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のゲストラウンジ アトリウムページで確認",
+        "urls": [
+          "https://www.tokyostationhotel.jp/restaurants/atrium/",
+          "https://www.tokyostationhotel.jp/event/afternoontea"
+        ]
       },
       "x-2c7a943379": {
         "key": "x-2c7a943379",
@@ -3513,58 +4126,70 @@
       "c25": {
         "key": "c25",
         "origin": "list",
-        "name": "ザ・プリンス パークタワー東京 / ロビーラウンジ",
-        "hotel_name": null,
+        "name": "ロビーラウンジ",
+        "hotel_name": "ザ・プリンス パークタワー東京",
         "area_no": 3,
         "genre": "ティーラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:27:44+09:00",
-        "confirmed_at": "2026-11-07T18:27:44+09:00",
+        "attempted_at": "2026-12-02T00:45:16+09:00",
+        "confirmed_at": "2026-12-02T00:44:55+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式の各プランページで確認",
+        "urls": [
+          "https://www.princehotels.co.jp/parktower/restaurant/lobbylounge/",
+          "https://www.princehotels.co.jp/parktower/plan/lobbylounge/afternoontea_2026.11-12/",
+          "https://www.princehotels.co.jp/parktower/plan/lobbylounge/afternoontea_2027.1-2/",
+          "https://www.princehotels.co.jp/parktower/plan/lobbylounge/lateafternoontea_2026/"
+        ]
       },
       "c52": {
         "key": "c52",
         "origin": "list",
-        "name": "ホテル インターコンチネンタル 東京ベイ / ニューヨーク ラウンジ",
+        "name": "ニューヨーク ラウンジ by インターコンチネンタル 東京ベイ",
         "hotel_name": null,
         "area_no": 3,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:27:50+09:00",
-        "confirmed_at": "2026-11-07T18:27:50+09:00",
+        "attempted_at": "2026-12-02T00:45:59+09:00",
+        "confirmed_at": "2026-12-02T00:45:41+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "レッツエンジョイ東京のイベント掲載で確認（公式サイトURLはHTTP 404）",
+        "urls": [
+          "https://www.enjoytokyo.jp/event/2042573/"
+        ]
       },
       "c7": {
         "key": "c7",
         "origin": "list",
-        "name": "コンラッド東京 / トゥエンティエイト（28F）",
-        "hotel_name": null,
+        "name": "トゥエンティエイト",
+        "hotel_name": "コンラッド東京",
         "area_no": 3,
         "genre": "バー＆ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:27:57+09:00",
-        "confirmed_at": "2026-11-07T18:27:57+09:00",
+        "attempted_at": "2026-12-02T00:46:26+09:00",
+        "confirmed_at": "2026-12-02T00:46:12+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "PR TIMES発表をもとにしたベストカレンダーの記事で確認（Her lip to Lounge 2026）",
+        "urls": [
+          "https://bestcalendar.jp/press/163073"
+        ]
       },
       "c23": {
         "key": "c23",
         "origin": "list",
-        "name": "フェアモント東京 / Vue Mer（ビュメール）",
-        "hotel_name": null,
+        "name": "Vue Mer（ビュメール）",
+        "hotel_name": "フェアモント東京",
         "area_no": 3,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:00+09:00",
-        "confirmed_at": "2026-11-07T18:28:00+09:00",
+        "attempted_at": "2026-12-02T00:47:04+09:00",
+        "confirmed_at": "2026-12-02T00:46:50+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "公式サイトは今回HTTP 403。Precious.jp（2026年9月29日）の記事で確認",
+        "urls": [
+          "https://precious.jp/articles/-/63142",
+          "https://www.fairmont.com/ja/hotels/tokyo/fairmont-tokyo/fairmont-tokyo-festive-promotion.html"
+        ]
       },
       "c67": {
         "key": "c67",
@@ -3583,58 +4208,66 @@
       "c34": {
         "key": "c34",
         "origin": "list",
-        "name": "ホテル インターコンチネンタル 東京ベイ / HUDSON LOUNGE（1F）",
-        "hotel_name": null,
+        "name": "HUDSON LOUNGE",
+        "hotel_name": "ホテル インターコンチネンタル 東京ベイ",
         "area_no": 3,
         "genre": "バーラウンジ・フランス料理",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:27:54+09:00",
-        "confirmed_at": "2026-11-07T18:27:54+09:00",
+        "attempted_at": "2026-12-02T00:46:00+09:00",
+        "confirmed_at": "2026-12-02T00:45:41+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "レッツエンジョイ東京のイベント掲載で確認",
+        "urls": [
+          "https://www.enjoytokyo.jp/event/2042573/"
+        ]
       },
       "c41": {
         "key": "c41",
         "origin": "list",
-        "name": "ザ ロイヤルパークホテル アイコニック 東京汐留 / THE BAR（24F）",
-        "hotel_name": null,
+        "name": "レストラン ハーモニー/THE BAR",
+        "hotel_name": "ザ ロイヤルパークホテル アイコニック 東京汐留",
         "area_no": 3,
         "genre": "ブッフェ・洋食・バー&ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:04+09:00",
-        "confirmed_at": "2026-11-07T18:28:04+09:00",
+        "attempted_at": "2026-12-02T00:47:37+09:00",
+        "confirmed_at": "2026-12-02T00:47:23+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "PR TIMES発表をもとにしたベストカレンダーの記事で確認。会場はTHE BARとハーモニー",
+        "urls": [
+          "https://bestcalendar.jp/press/158969"
+        ]
       },
       "c58": {
         "key": "c58",
         "origin": "list",
-        "name": "第一ホテル東京 / ロビーラウンジ",
-        "hotel_name": null,
+        "name": "ロビーラウンジ",
+        "hotel_name": "第一ホテル東京",
         "area_no": 3,
         "genre": "ラウンジ",
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:10+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:47:53+09:00",
         "confirmed_at": "2026-11-07T18:28:10+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_unavailable",
+        "note": "公式サイトはrobots.txt確認不能、検索結果のOZmallは今回HTTP 403、前回出典の一休はrobots.txt拒否",
+        "urls": [
+          "https://www.daiichihotel-tokyo.com/restaurant/lounge/"
+        ]
       },
       "c38": {
         "key": "c38",
         "origin": "list",
-        "name": "芝パークホテル / ザ ダイニング",
-        "hotel_name": null,
+        "name": "ザ ダイニング",
+        "hotel_name": "芝パークホテル",
         "area_no": 3,
         "genre": "オールデイダイニング",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:13+09:00",
-        "confirmed_at": "2026-11-07T18:28:13+09:00",
+        "attempted_at": "2026-12-02T00:48:36+09:00",
+        "confirmed_at": "2026-12-02T00:48:12+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "PR TIMES発表をもとにしたベストカレンダーの記事でクリスマス限定版を確認。公式サイトURLはHTTP 404",
+        "urls": [
+          "https://bestcalendar.jp/press/165073"
+        ]
       },
       "x-d19a2fc937": {
         "key": "x-d19a2fc937",
@@ -3642,27 +4275,31 @@
         "name": "パークホテル東京 / アートカラーズダイニング",
         "hotel_name": null,
         "area_no": 3,
-        "genre": null,
+        "genre": "ダイニング",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:16+09:00",
-        "confirmed_at": "2026-11-07T18:28:16+09:00",
+        "attempted_at": "2026-12-02T00:48:36+09:00",
+        "confirmed_at": "2026-12-02T00:48:17+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "PR TIMES発表をもとにしたベストカレンダーの記事で確認",
+        "urls": [
+          "https://bestcalendar.jp/press/164764"
+        ]
       },
       "c59": {
         "key": "c59",
         "origin": "list",
-        "name": "メズム東京、オートグラフ コレクション / ウィスク",
-        "hotel_name": null,
+        "name": "ウィスク",
+        "hotel_name": "メズム東京、オートグラフ コレクション",
         "area_no": 3,
         "genre": "バー＆ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:19+09:00",
-        "confirmed_at": "2026-11-07T18:28:19+09:00",
+        "attempted_at": "2026-12-02T00:49:25+09:00",
+        "confirmed_at": "2026-12-02T00:49:04+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "Precious.jp（2026年9月7日）の実食レポートで確認。公式サイトURLはHTTP 404",
+        "urls": [
+          "https://precious.jp/articles/-/62710"
+        ]
       },
       "x-3173d559a7": {
         "key": "x-3173d559a7",
@@ -3671,12 +4308,14 @@
         "hotel_name": null,
         "area_no": 3,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:22+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:49:44+09:00",
         "confirmed_at": "2026-11-07T18:28:22+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "検索結果で現行（12月）のプランを示す公開ページは一休・OZmallのみで、今回はいずれも取得不能",
+        "urls": [
+          "https://restaurant.ikyu.com/151824/teatime"
+        ]
       },
       "x-d45c9bc461": {
         "key": "x-d45c9bc461",
@@ -3684,27 +4323,33 @@
         "name": "東京プリンスホテル / ティーサロン ピカケ",
         "hotel_name": null,
         "area_no": 3,
-        "genre": null,
+        "genre": "ティーサロン",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:25+09:00",
-        "confirmed_at": "2026-11-07T18:28:25+09:00",
+        "attempted_at": "2026-12-02T00:50:23+09:00",
+        "confirmed_at": "2026-12-02T00:50:03+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のプランページで確認",
+        "urls": [
+          "https://www.princehotels.co.jp/tokyo/restaurant/pikake/",
+          "https://www.princehotels.co.jp/tokyo/plan/pikake/afternoontea.chocolate_strawberry/"
+        ]
       },
       "c6": {
         "key": "c6",
         "origin": "list",
-        "name": "ザ・プリンスギャラリー 東京紀尾井町 / レヴィータ（35F）",
-        "hotel_name": null,
+        "name": "レヴィータ＆イルミード",
+        "hotel_name": "ザ・プリンスギャラリー 東京紀尾井町，ラグジュアリーコレクションホテル",
         "area_no": 4,
         "genre": "ラウンジ・バー",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:02+09:00",
-        "confirmed_at": "2026-11-07T18:29:02+09:00",
+        "attempted_at": "2026-12-02T00:52:23+09:00",
+        "confirmed_at": "2026-12-02T00:51:10+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のアフタヌーンティーコレクションページで期間を確認。Levitaのプラン詳細ページは本文を取得できず料金未確認",
+        "urls": [
+          "https://www.princehotels.co.jp/kioicho/plan/special/afternoontea_information/",
+          "https://www.princehotels.co.jp/kioicho/plan/levita/christmas_wish/"
+        ]
       },
       "c13": {
         "key": "c13",
@@ -3727,12 +4372,14 @@
         "hotel_name": null,
         "area_no": 4,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:28+09:00",
+        "status": "general_only",
+        "attempted_at": "2026-12-02T00:50:56+09:00",
         "confirmed_at": "2026-11-07T18:28:28+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "楽天ぐるなびの店舗トップで「週末はブランチ★アフタヌーンティーセット」の告知のみ確認（料金・期間なし）。前回出典の一休は今回robots.txt拒否",
+        "urls": [
+          "https://r.gnavi.co.jp/19vygm1m0000/"
+        ]
       },
       "c31": {
         "key": "c31",
@@ -3754,13 +4401,16 @@
         "name": "ザ・プリンスギャラリー 東京紀尾井町 / All-Day Dining OASIS GARDEN",
         "hotel_name": null,
         "area_no": 4,
-        "genre": null,
+        "genre": "オールデイダイニング",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:35+09:00",
-        "confirmed_at": "2026-11-07T18:28:35+09:00",
+        "attempted_at": "2026-12-02T00:51:55+09:00",
+        "confirmed_at": "2026-12-02T00:51:36+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のプランページで確認",
+        "urls": [
+          "https://www.princehotels.co.jp/kioicho/plan/special/afternoontea_information/",
+          "https://www.princehotels.co.jp/kioicho/plan/garden/christmas_wish/"
+        ]
       },
       "x-e8666e8fa1": {
         "key": "x-e8666e8fa1",
@@ -3769,12 +4419,14 @@
         "hotel_name": null,
         "area_no": 4,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:41+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:52:12+09:00",
         "confirmed_at": "2026-11-07T18:28:41+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "前回出典の一休は今回robots.txt拒否、OZmallはHTTP 403。公開検索ではペストリーショップの現行アフタヌーンティーを示す他のページは見つからず",
+        "urls": [
+          "https://restaurant.ikyu.com/123366/plan12533202"
+        ]
       },
       "x-78ff7ab4c8": {
         "key": "x-78ff7ab4c8",
@@ -3782,13 +4434,16 @@
         "name": "ANAインターコンチネンタルホテル東京 / アトリウムラウンジ & ジュネヴァ ロビーバー（2F）",
         "hotel_name": null,
         "area_no": 4,
-        "genre": null,
+        "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:44+09:00",
-        "confirmed_at": "2026-11-07T18:28:44+09:00",
+        "attempted_at": "2026-12-02T00:53:05+09:00",
+        "confirmed_at": "2026-12-02T00:52:49+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "レッツエンジョイ東京のイベント掲載で確認（公式サイトはrobots.txt確認不能）",
+        "urls": [
+          "https://www.enjoytokyo.jp/event/2042584/",
+          "https://www.anaintercontinental-tokyo.jp/restaurant/atrium-lounge/"
+        ]
       },
       "x-793bfc99e7": {
         "key": "x-793bfc99e7",
@@ -3797,26 +4452,31 @@
         "hotel_name": null,
         "area_no": 4,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:47+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:53:27+09:00",
         "confirmed_at": "2026-11-07T18:28:47+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "前回出典の一休は今回robots.txt拒否、公式サイトはrobots.txt確認不能。公開検索では2026年のブリュワーズでのアフタヌーンティーを示すページは見つからず（同館のクリスマス・アフタヌーンティーはアトリウムラウンジで確認）",
+        "urls": [
+          "https://restaurant.ikyu.com/122872/plan12874649",
+          "https://www.anaintercontinental-tokyo.jp/restaurant/atrium-lounge/"
+        ]
       },
       "c24": {
         "key": "c24",
         "origin": "list",
-        "name": "オークラ東京 / バーラウンジ スターライト",
-        "hotel_name": null,
-        "area_no": 4,
+        "name": "バーラウンジ スターライト",
+        "hotel_name": "オークラ東京",
+        "area_no": 5,
         "genre": "バー・ラウンジ・レストラン",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:50+09:00",
-        "confirmed_at": "2026-11-07T18:28:50+09:00",
+        "attempted_at": "2026-12-02T00:53:54+09:00",
+        "confirmed_at": "2026-12-02T00:53:40+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "オークラ東京公式のスターライトページで12月のアフタヌーンティーを確認（期間の終了日は記載なし）",
+        "urls": [
+          "https://theokuratokyo.jp/ja/dining/starlight/"
+        ]
       },
       "x-60065da7a2": {
         "key": "x-60065da7a2",
@@ -3824,13 +4484,15 @@
         "name": "ハイアット・ホテル虎ノ門ヒルズ / ル・プリスティン東京 カフェエリア",
         "hotel_name": null,
         "area_no": 4,
-        "genre": null,
+        "genre": "カフェ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:54+09:00",
-        "confirmed_at": "2026-11-07T18:28:54+09:00",
+        "attempted_at": "2026-12-02T00:54:14+09:00",
+        "confirmed_at": "2026-12-02T00:53:57+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "PR TIMES発表をもとにしたベストカレンダーの記事で確認（会場はル・プリスティン カフェ 東京）",
+        "urls": [
+          "https://bestcalendar.jp/press/158993"
+        ]
       },
       "x-1a1cc7db19": {
         "key": "x-1a1cc7db19",
@@ -3853,40 +4515,47 @@
         "hotel_name": null,
         "area_no": 4,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:28:57+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:54:14+09:00",
         "confirmed_at": "2026-11-07T18:28:57+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "前回出典の一休は今回robots.txt拒否、OZmallはHTTP 403。公開検索では2026年冬のロビーバーのアフタヌーンティーを示す読めるページは見つからず",
+        "urls": [
+          "https://restaurant.ikyu.com/115758/plan12817748"
+        ]
       },
       "c3": {
         "key": "c3",
         "origin": "list",
-        "name": "ジャヌ東京 / ジャヌ ラウンジ＆ガーデンテラス",
-        "hotel_name": null,
+        "name": "ジャヌ ラウンジ＆ガーデンテラス",
+        "hotel_name": "ジャヌ東京",
         "area_no": 5,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:17+09:00",
-        "confirmed_at": "2026-11-07T18:29:17+09:00",
+        "attempted_at": "2026-12-02T00:55:25+09:00",
+        "confirmed_at": "2026-12-02T00:55:06+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "TableCheck店舗ページの特集で確認（期間表記に年の記載なし）",
+        "urls": [
+          "https://www.tablecheck.com/ja/janu-tokyo-lounge-bar"
+        ]
       },
       "c44": {
         "key": "c44",
         "origin": "list",
-        "name": "ザ・リッツ・カールトン東京 / ザ・ロビーラウンジ＆バー 45F",
-        "hotel_name": null,
+        "name": "ザ・ロビーラウンジ＆バー",
+        "hotel_name": "ザ・リッツ・カールトン東京",
         "area_no": 5,
         "genre": "ロビーラウンジ",
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:12+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:55:04+09:00",
         "confirmed_at": "2026-11-07T18:29:12+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "HTTP_404",
+        "note": "公式ページ候補URLはHTTP 404、TableCheckの推定ページは存在せず。公開検索では12月の企画を示す読めるページが見つからず（9月〜11月20日のルネサンス アート アフタヌーンティーは終了）",
+        "urls": [
+          "https://www.ritzcarlton.com/ja/hotels/tyorz-the-ritz-carlton-tokyo/dining/the-lobby-lounge-and-bar/",
+          "https://www.tablecheck.com/ja/ritz-carlton-tokyo-lobby-lounge"
+        ]
       },
       "x-4986a300dc": {
         "key": "x-4986a300dc",
@@ -3908,27 +4577,33 @@
         "name": "小田急ホテルセンチュリーサザンタワー / ラウンジ サウスコート",
         "hotel_name": null,
         "area_no": 6,
-        "genre": null,
+        "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:53+09:00",
-        "confirmed_at": "2026-11-07T18:29:53+09:00",
+        "attempted_at": "2026-12-02T01:01:18+09:00",
+        "confirmed_at": "2026-12-02T01:00:59+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のクリスマス2026ページで確認",
+        "urls": [
+          "https://www.southerntower.co.jp/restaurant_lounge/",
+          "https://www.southerntower.co.jp/restaurant_lounge/christmas_2026/"
+        ]
       },
       "c2": {
         "key": "c2",
         "origin": "list",
-        "name": "パーク ハイアット 東京 / ピーク ラウンジ＆バー",
-        "hotel_name": null,
+        "name": "ピーク ラウンジ＆バー",
+        "hotel_name": "パーク ハイアット 東京",
         "area_no": 6,
         "genre": "カフェ",
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:48+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:58:59+09:00",
         "confirmed_at": "2026-11-07T18:29:48+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "hyatt.comはrobots.txtで拒否、parkhyatttokyo.comのトップにアフタヌーンティーへの導線なし。公開検索では12月のプランを示す読めるページが見つからず（一休は今回取得不能）",
+        "urls": [
+          "https://www.parkhyatttokyo.com/",
+          "https://www.hyatt.com/ja-JP/hotel/japan/park-hyatt-tokyo/tyoph/dining"
+        ]
       },
       "x-660c6c6e91": {
         "key": "x-660c6c6e91",
@@ -3936,13 +4611,15 @@
         "name": "ヒルトン東京 / バー＆ラウンジ ZATTA",
         "hotel_name": null,
         "area_no": 6,
-        "genre": null,
+        "genre": "バー＆ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:27+09:00",
-        "confirmed_at": "2026-11-07T18:29:27+09:00",
+        "attempted_at": "2026-12-02T00:56:00+09:00",
+        "confirmed_at": "2026-12-02T00:55:47+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "PR TIMES発表をもとにしたベストカレンダーの記事で確認",
+        "urls": [
+          "https://bestcalendar.jp/press/157343"
+        ]
       },
       "x-700cdfe93f": {
         "key": "x-700cdfe93f",
@@ -3950,13 +4627,15 @@
         "name": "キンプトン新宿東京 / District - Brasserie, Bar, Lounge",
         "hotel_name": null,
         "area_no": 6,
-        "genre": null,
+        "genre": "ブラッスリー・バー・ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:29+09:00",
-        "confirmed_at": "2026-11-07T18:29:29+09:00",
+        "attempted_at": "2026-12-02T00:56:15+09:00",
+        "confirmed_at": "2026-12-02T00:56:01+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "PR TIMES発表をもとにしたベストカレンダーの記事で確認",
+        "urls": [
+          "https://bestcalendar.jp/press/157195"
+        ]
       },
       "x-7c60b13e2d": {
         "key": "x-7c60b13e2d",
@@ -3965,26 +4644,30 @@
         "hotel_name": null,
         "area_no": 6,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:24+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:55:43+09:00",
         "confirmed_at": "2026-11-07T18:29:24+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "前回出典の一休は今回robots.txt拒否、食べログ・OZmallはHTTP 403。前回のコラボプランは2026年11月23日までとの記事あり、現行プランは未確認",
+        "urls": [
+          "https://restaurant.ikyu.com/109753/review/"
+        ]
       },
       "c16": {
         "key": "c16",
         "origin": "list",
-        "name": "京王プラザホテル / スカイラウンジ オーロラ 45F",
-        "hotel_name": null,
+        "name": "スカイラウンジ オーロラ",
+        "hotel_name": "京王プラザホテル",
         "area_no": 6,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:32+09:00",
-        "confirmed_at": "2026-11-07T18:29:32+09:00",
+        "attempted_at": "2026-12-02T00:56:48+09:00",
+        "confirmed_at": "2026-12-02T00:56:32+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "京王プラザホテル公式のオーロラページで確認",
+        "urls": [
+          "https://www.keioplaza.co.jp/restaurant/list/aurora/"
+        ]
       },
       "x-fb2146f58e": {
         "key": "x-fb2146f58e",
@@ -3993,12 +4676,14 @@
         "hotel_name": null,
         "area_no": 6,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:36+09:00",
+        "status": "no_at_found",
+        "attempted_at": "2026-12-02T00:57:08+09:00",
         "confirmed_at": "2026-11-07T18:29:36+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "京王プラザホテル公式の樹林ページのおすすめメニューにアフタヌーンティーの記載なし（ディナー・ランチ・スイーツブッフェの紹介のみ）。提供なしとは断定しない",
+        "urls": [
+          "https://www.keioplaza.co.jp/restaurant/list/jurin/"
+        ]
       },
       "x-1f3ced983a": {
         "key": "x-1f3ced983a",
@@ -4007,12 +4692,16 @@
         "hotel_name": null,
         "area_no": 6,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:39+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:57:53+09:00",
         "confirmed_at": "2026-11-07T18:29:39+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "HTTP_403",
+        "note": "公式サイトはHTTP 403。レッツエンジョイ東京で読めたのは2026年11月29日までのオータムアフタヌーンティー（終了）。12月以降のプランは確認できず",
+        "urls": [
+          "https://www.bellustartokyo.jp/restaurant-bar/bar/",
+          "https://www.enjoytokyo.jp/event/2080604/",
+          "https://www.panpacific.com/ja/hotels-and-resorts/bellustar-tokyo/dining/bar-bellustar.html"
+        ]
       },
       "x-90e6708a98": {
         "key": "x-90e6708a98",
@@ -4021,12 +4710,15 @@
         "hotel_name": null,
         "area_no": 6,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:42+09:00",
+        "status": "general_only",
+        "attempted_at": "2026-12-02T00:58:40+09:00",
         "confirmed_at": "2026-11-07T18:29:42+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のニュース一覧で「冬の午後を優雅に包むフェスティブアフタヌーンティー」（2026年11月2日）の告知を確認。詳細はPDFのみで料金・期間は未確認",
+        "urls": [
+          "https://hyattregencytokyo.com/",
+          "https://hyattregencytokyo.com/news/"
+        ]
       },
       "x-c8d1153009": {
         "key": "x-c8d1153009",
@@ -4059,16 +4751,20 @@
       "c12": {
         "key": "c12",
         "origin": "list",
-        "name": "セルリアンタワー東急ホテル / ガーデンラウンジ 坐忘",
-        "hotel_name": null,
+        "name": "ガーデンラウンジ「坐忘」",
+        "hotel_name": "セルリアンタワー東急ホテル",
         "area_no": 7,
         "genre": "ホテルラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:30:02+09:00",
-        "confirmed_at": "2026-11-07T18:30:02+09:00",
+        "attempted_at": "2026-12-02T01:03:32+09:00",
+        "confirmed_at": "2026-12-02T01:03:13+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式の坐忘プランページで確認",
+        "urls": [
+          "https://www.tokyuhotels.co.jp/cerulean-h/eat/zabou/index.html",
+          "https://www.tokyuhotels.co.jp/cerulean-h/eat/zabou/menu/123548/index.html",
+          "https://www.tokyuhotels.co.jp/cerulean-h/eat/zabou/menu/33945/index.html"
+        ]
       },
       "x-2d95d5a540": {
         "key": "x-2d95d5a540",
@@ -4076,27 +4772,33 @@
         "name": "セルリアンタワー東急ホテル / 40階 タワーズバー ベロビスト",
         "hotel_name": null,
         "area_no": 7,
-        "genre": null,
+        "genre": "バー",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:30:05+09:00",
-        "confirmed_at": "2026-11-07T18:30:05+09:00",
+        "attempted_at": "2026-12-02T01:03:32+09:00",
+        "confirmed_at": "2026-12-02T01:02:50+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のベロビストのプランページで確認",
+        "urls": [
+          "https://www.tokyuhotels.co.jp/cerulean-h/eat/bellovisto/index.html",
+          "https://www.tokyuhotels.co.jp/cerulean-h/eat/bellovisto/menu/159888/index.html"
+        ]
       },
       "c62": {
         "key": "c62",
         "origin": "list",
-        "name": "渋谷エクセルホテル東急 / 5F エスタシオン カフェ",
-        "hotel_name": null,
+        "name": "エスタシオンカフェ",
+        "hotel_name": "渋谷エクセルホテル東急",
         "area_no": 7,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:30:08+09:00",
-        "confirmed_at": "2026-11-07T18:30:08+09:00",
+        "attempted_at": "2026-12-02T01:05:22+09:00",
+        "confirmed_at": "2026-12-02T01:05:09+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ホテル公式のエスタシオン カフェのプランページで確認（季節の内容・期間の記載なし）",
+        "urls": [
+          "https://www.tokyuhotels.co.jp/shibuya-e/eat/estacion/menu/index.html",
+          "https://www.tokyuhotels.co.jp/shibuya-e/eat/estacion/menu/115989/index.html"
+        ]
       },
       "x-86183dfe6c": {
         "key": "x-86183dfe6c",
@@ -4105,12 +4807,14 @@
         "hotel_name": null,
         "area_no": 7,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:56+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T01:03:57+09:00",
         "confirmed_at": "2026-11-07T18:29:56+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "検索結果は一休・OZmall・Rettyのみで、一休はrobots.txt拒否、OZmallはHTTP 403。現行プランは未確認",
+        "urls": [
+          "https://restaurant.ikyu.com/110056/menus"
+        ]
       },
       "x-b3f4f0f2ce": {
         "key": "x-b3f4f0f2ce",
@@ -4119,12 +4823,14 @@
         "hotel_name": null,
         "area_no": 7,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:29:59+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T01:03:57+09:00",
         "confirmed_at": "2026-11-07T18:29:59+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "検索結果のプランページは一休のみで今回robots.txt拒否。前回のシャインマスカットのプランは11/30までの表記",
+        "urls": [
+          "https://restaurant.ikyu.com/106388/plan12793592"
+        ]
       },
       "x-dee3337914": {
         "key": "x-dee3337914",
@@ -4133,12 +4839,14 @@
         "hotel_name": null,
         "area_no": 7,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:30:11+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T01:06:11+09:00",
         "confirmed_at": "2026-11-07T18:30:11+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "HTTP_404",
+        "note": "公式サイトの推定URLはHTTP 404。検索結果では12月はクリスマスのランチ・ディナーコースのみで、12月のアフタヌーンティーは確認できず（OZmallは今回HTTP 403）",
+        "urls": [
+          "https://www.tokyuhotels.co.jp/stream-h/eat/index.html"
+        ]
       },
       "x-fe33f5dd92": {
         "key": "x-fe33f5dd92",
@@ -4161,12 +4869,14 @@
         "hotel_name": null,
         "area_no": 8,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:30:20+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T01:05:45+09:00",
         "confirmed_at": "2026-11-07T18:30:20+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "robots_txt_refused",
+        "note": "前回出典の一休は今回robots.txt拒否。読めたベストカレンダーの記事は同ホテル1階のCafe & Dining ZelkovAの企画で、2階TAVERN by the greenの現行プランは未確認",
+        "urls": [
+          "https://bestcalendar.jp/press/155234"
+        ]
       },
       "c49": {
         "key": "c49",
@@ -4455,7 +5165,7 @@
         "hotel_name": null,
         "area_no": 4,
         "genre": null,
-        "status": "plan_confirmed",
+        "status": "plans_ended",
         "attempted_at": "2026-11-08T11:31:54+09:00",
         "confirmed_at": "2026-11-08T11:31:54+09:00",
         "reason": null,
@@ -4469,7 +5179,7 @@
         "hotel_name": null,
         "area_no": 4,
         "genre": null,
-        "status": "plan_confirmed",
+        "status": "plans_ended",
         "attempted_at": "2026-11-08T11:32:02+09:00",
         "confirmed_at": "2026-11-08T11:32:02+09:00",
         "reason": null,
@@ -4571,7 +5281,7 @@
         "hotel_name": "グランドプリンスホテル新高輪",
         "area_no": 10,
         "genre": "ラウンジ",
-        "status": "plan_confirmed",
+        "status": "plans_ended",
         "attempted_at": "2026-11-12T22:20:05+09:00",
         "confirmed_at": "2026-11-12T22:19:34+09:00",
         "reason": null,
@@ -4589,13 +5299,15 @@
         "area_no": 2,
         "genre": "カフェ・ラウンジ",
         "status": "failed",
-        "attempted_at": "2026-11-21T07:23:46+09:00",
+        "attempted_at": "2026-12-02T00:19:41+09:00",
         "confirmed_at": null,
-        "reason": "robots_txt_unavailable",
-        "note": "公式サイトはrobots.txt確認不能、一休はrobots.txtで拒否、オズモールはHTTP 403で今回も現行プランを読めず",
+        "reason": "HTTP_403",
+        "note": "OZmallはHTTP 403、一休はrobots.txtで拒否、公式はrobots.txt確認不能。TableCheckは読めたが特集メニューなし",
         "urls": [
-          "https://www.the-grand-ginza.jp/",
-          "https://the-grand-ginza.jp/lounge/"
+          "https://www.ozmall.co.jp/restaurant/3288/afternoontea/",
+          "https://restaurant.ikyu.com/107408/plan12877546",
+          "https://www.thegrandginza.jp/",
+          "https://www.tablecheck.com/ja/the-grand-lounge/reserve/experiences"
         ]
       },
       "c8": {
@@ -4622,13 +5334,15 @@
         "hotel_name": "ブルガリ ホテル 東京",
         "area_no": 1,
         "genre": "ラウンジ",
-        "status": "general_only",
-        "attempted_at": "2026-11-16T07:18:44+09:00",
-        "confirmed_at": null,
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-02T00:22:33+09:00",
+        "confirmed_at": "2026-12-02T00:21:29+09:00",
         "reason": null,
-        "note": "公式ページでアフタヌーンティー提供（120分制）を確認。価格・期間はPDFメニューのみで読めず、プラン未確認。一休.comはrobots.txtで取得拒否",
+        "note": "公式フェスティブシーズンページでフェスティブ アフタヌーンティー（2026/11/26〜2027/1/3）を確認。公式ページに料金記載なし。TableCheck店舗ページにシーズナルアフタヌーンティー13,500円・ブルガリシーズナル17,000円（税サ込）の記載があるが、フェスティブ版との対応は明記なし",
         "urls": [
-          "https://www.bulgarihotels.com/ja-JP/tokyo/dining/the-bvlgari-lounge"
+          "https://www.bulgarihotels.com/ja-JP/tokyo/festive-season",
+          "https://www.bulgarihotels.com/ja-JP/tokyo/dining/the-bvlgari-lounge",
+          "https://www.tablecheck.com/ja/bulgarihotels-tokyo-the-bulgari-lounge"
         ]
       },
       "c21": {
@@ -4638,13 +5352,14 @@
         "hotel_name": "ウェスティンホテル東京",
         "area_no": 9,
         "genre": "ロビーラウンジ＆バー",
-        "status": "failed",
-        "attempted_at": "2026-11-16T07:19:00+09:00",
-        "confirmed_at": null,
-        "reason": "HTTP_403",
-        "note": "検索結果は終了済み企画のみ。ozmallはHTTP 403で取得不能、現行プランを読めず",
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-02T00:24:45+09:00",
+        "confirmed_at": "2026-12-02T00:24:17+09:00",
+        "reason": null,
+        "note": "ザ・ラウンジ公式サイトで料金・期間を確認。年は公式ページに記載なく、クリスマス版の年はプレスリリース紹介記事で確認。westin-tokyo.co.jpはrobots.txtで拒否",
         "urls": [
-          "https://www.ozmall.co.jp/restaurant/afternoontea/43473/"
+          "https://www.theloungetokyo.com/jp",
+          "https://bestcalendar.jp/press/159700"
         ]
       },
       "c43": {
@@ -4654,14 +5369,13 @@
         "hotel_name": "ホテル ザ セレスティン 東京芝",
         "area_no": 3,
         "genre": "カフェ＆バーラウンジ",
-        "status": "general_only",
-        "attempted_at": "2026-11-21T06:57:34+09:00",
-        "confirmed_at": null,
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-02T00:26:37+09:00",
+        "confirmed_at": "2026-12-02T00:26:25+09:00",
         "reason": null,
-        "note": "公式サイトの店舗紹介でアフタヌーンティー提供の記載のみ。現行プランの詳細ページは見つからず。一休はrobots.txtで拒否、オズモールはHTTP 403",
+        "note": "ホテル公式の食事ページでセレクロワのアフタヌーンティー（平日販売価格）を確認。季節限定の内容・期間は記載なし。OZmall・一休は今回取得不能",
         "urls": [
-          "https://www.celestinehotels.jp/tokyo-shiba/restaurant/",
-          "https://www.celestinehotels.jp/tokyo-shiba/"
+          "https://www.celestinehotels.jp/tokyo-shiba/restaurant/"
         ]
       },
       "c46": {
@@ -4671,7 +5385,7 @@
         "hotel_name": null,
         "area_no": 2,
         "genre": "カフェ",
-        "status": "plan_confirmed",
+        "status": "plans_ended",
         "attempted_at": "2026-11-21T06:59:27+09:00",
         "confirmed_at": "2026-11-21T06:59:13+09:00",
         "reason": null,
@@ -4690,13 +5404,12 @@
         "hotel_name": null,
         "area_no": 14,
         "genre": "モダンリゾートダイニング",
-        "status": "general_only",
-        "attempted_at": "2026-11-21T07:00:22+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-02T00:27:20+09:00",
         "confirmed_at": null,
-        "reason": null,
-        "note": "紹介記事（2026年8月時点の掲載例）のみで現行プラン未確認。一休はrobots.txt、オズモールはHTTP 403で今回取得不能。公式サイトは検索で見つからず",
+        "reason": "HTTP_403",
+        "note": "検索結果はOZmall・一休のみで、今回の実行ではOZmall（HTTP 403）・一休（robots.txt拒否）・hamoni（HTTP 403）とも取得不能。公式ページは検索で見つからず",
         "urls": [
-          "https://matcha-jp.com/jp/27545",
           "https://hamoni.jp/shop/ZnGegNd4F10n4URNd0ES"
         ]
       },
@@ -4708,15 +5421,13 @@
         "area_no": 6,
         "genre": "ティーラウンジ",
         "status": "general_only",
-        "attempted_at": "2026-11-21T07:02:02+09:00",
+        "attempted_at": "2026-12-02T00:28:01+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "公式でアフタヌーンティー提供と12/26からのストロベリーアフタヌーンティー告知を確認（料金・メニュー記載なし）。現行のクリスマスメニューPDFはpage_too_largeで読めず。一休はrobots.txt、ひとさらもrobots.txtで拒否",
+        "note": "るるぶ&more.（2025年5月更新）でアフタヌーンティー提供の紹介のみ確認。現行プランの一休・OZmallは今回取得不能、ヒトサラはrobots.txt拒否。公式サイトは検索で見つからず",
         "urls": [
-          "https://operahouse-tokyo.com/desert-restaurant/",
-          "https://operahouse-tokyo.com/news/news-449-2-2-3-3-2-2-3-2/",
-          "https://operahouse-tokyo.com/news/news-449-2-2-3-3-2-2/",
-          "https://rurubu.jp/andmore/article/23252"
+          "https://rurubu.jp/andmore/article/23252",
+          "https://hitosara.com/0004038694/"
         ]
       },
       "c55": {
@@ -4727,12 +5438,14 @@
         "area_no": 2,
         "genre": "カフェ・バー",
         "status": "general_only",
-        "attempted_at": "2026-11-21T07:02:58+09:00",
+        "attempted_at": "2026-12-02T00:28:53+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "2019年の紹介記事でアフタヌーンティーセットの記載のみ（現行未確認）。dunhill公式の店舗ページはHTTP 404、一休はrobots.txt、食べログはrobots.txt確認不能",
+        "note": "MEN'S Precious（2019年）の店舗紹介のみ読めた。dunhill公式ページはHTTP 404、食べログはrobots.txt確認不能、一休は今回取得不能",
         "urls": [
-          "https://precious.jp/articles/-/16177"
+          "https://precious.jp/articles/-/16177",
+          "https://www.dunhill.com/experience/en/dunhill-bar-ginza",
+          "https://ssl.tabelog.com/en/tokyo/A1301/A130101/13224293/party/"
         ]
       },
       "c60": {
@@ -4835,13 +5548,13 @@
         "area_no": 10,
         "genre": "港区",
         "status": "no_at_found",
-        "attempted_at": "2026-11-21T07:11:08+09:00",
+        "attempted_at": "2026-12-02T00:29:32+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "公式サイトとTableCheckの店舗ページ（鉄板焼のランチ・ディナーコース）にアフタヌーンティーの記載なし。公開検索でも見つからず。一休・ぐるなび・EPARKは今回取得不能",
+        "note": "TableCheck店舗ページ（ジャンル：鉄板焼き、ランチ・コースのみ）と公式サイトにアフタヌーンティーの記載なし。提供なしとは断定しない",
         "urls": [
-          "https://teppan-yaki10takanawa.com/",
-          "https://www.tablecheck.com/ja/teppan-yaki10takanawa"
+          "https://www.tablecheck.com/ja/teppan-yaki10takanawa",
+          "https://teppan-yaki10takanawa.com/"
         ]
       },
       "c70": {
@@ -4852,10 +5565,10 @@
         "area_no": 2,
         "genre": "カフェ",
         "status": "failed",
-        "attempted_at": "2026-11-21T07:11:37+09:00",
+        "attempted_at": "2026-12-02T00:29:55+09:00",
         "confirmed_at": null,
         "reason": "robots_txt_refused",
-        "note": "店舗名「GINZA CAFE」が一般的で公開検索では同一店舗を特定できず（天賞堂カフェ等の別店舗のみ）。参考URLの一休はrobots.txtで拒否され、今回は所在地・施設名を確認できず",
+        "note": "公開検索では天賞堂カフェ（一休155237）など別店舗のみで、参考URL（一休120875）の店舗を特定できず。一休は今回もrobots.txtで拒否",
         "urls": [
           "https://restaurant.ikyu.com/120875/"
         ]
@@ -4868,10 +5581,10 @@
         "area_no": 13,
         "genre": "宴会場/期間限定レストラン",
         "status": "general_only",
-        "attempted_at": "2026-11-21T07:12:26+09:00",
+        "attempted_at": "2026-12-02T00:30:34+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "2025年秋の日程限定アフタヌーンティー（終了済み）の記事のみ。2026年の現行企画は公開検索で見つからず、一休はrobots.txtで拒否",
+        "note": "るるぶ&more.（2025年10月更新）で2025年11月23日までの過去開催の紹介のみ確認。今回の対象期間のプランは一休（今回取得不能）以外で見つからず",
         "urls": [
           "https://rurubu.jp/andmore/article/23940"
         ]
@@ -4902,12 +5615,12 @@
         "area_no": 1,
         "genre": "カフェ",
         "status": "no_at_found",
-        "attempted_at": "2026-11-21T07:14:13+09:00",
+        "attempted_at": "2026-12-02T00:30:55+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "アマン東京公式ダイニングページでザ・カフェ by アマンはフランス料理（ランチ・ディナー・フランス菓子のティータイム）と紹介され、アフタヌーンティーは別店舗のザ・ラウンジ by アマン（候補c22）で提供。一休はrobots.txtで拒否",
+        "note": "アマン東京公式のザ・カフェ by アマンのクリスマスページはランチ・ディナーのみでアフタヌーンティーの記載なし（同館のアフタヌーンティーはザ・ラウンジ by アマン＝c22で扱う）",
         "urls": [
-          "https://www.aman.com/ja-jp/hotels/aman-tokyo/dining"
+          "https://www.aman.com/hotels/aman-tokyo/dining/seasonal-exclusives/christmas-at-the-cafe-by-aman"
         ]
       },
       "c74": {
@@ -4918,13 +5631,12 @@
         "area_no": 6,
         "genre": "ラウンジ",
         "status": "no_at_found",
-        "attempted_at": "2026-11-21T07:14:56+09:00",
+        "attempted_at": "2026-12-02T00:31:40+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "公式の店舗ページのメニューはロールケーキセット・焼き菓子セット等でアフタヌーンティーの記載なし（同ホテルのアフタヌーンティーはスカイラウンジ＜オーロラ＞で告知）",
+        "note": "京王プラザホテル公式のデュエットページはロールケーキセット・焼き菓子セット等の喫茶メニューのみでアフタヌーンティーの記載なし（同館のアフタヌーンティーはスカイラウンジ オーロラ＝c16で扱う）",
         "urls": [
-          "https://www.keioplaza.co.jp/restaurant/list/duet/",
-          "https://www.keioplaza.co.jp/restaurant/"
+          "https://www.keioplaza.co.jp/restaurant/list/duet/"
         ]
       },
       "c76": {
@@ -4935,12 +5647,11 @@
         "area_no": 10,
         "genre": "ラウンジ",
         "status": "failed",
-        "attempted_at": "2026-11-21T07:15:32+09:00",
+        "attempted_at": "2026-12-02T00:32:05+09:00",
         "confirmed_at": null,
         "reason": "robots_txt_unavailable",
-        "note": "公式サイトはrobots.txt確認不能、一休はrobots.txtで拒否、オズモールはHTTP 403で今回は読めず。公開検索ではKANADE LOUNGEの現行プランは見つからず（同館のカナデ テラス等の別店舗のみ）",
+        "note": "公式サイトはrobots.txt確認不能のため読まず。検索結果は過去のOZmall記事等で、OZmallは今回HTTP 403。カナデテラスでのクリスマスアフタヌーンティーの過去記事があるが今回は読めず",
         "urls": [
-          "https://www.hotelgajoen-tokyo.com/restaurant",
           "https://www.hotelgajoen-tokyo.com/"
         ]
       },
@@ -4951,13 +5662,14 @@
         "hotel_name": null,
         "area_no": 6,
         "genre": "ダイニングバー、イタリアン、居酒屋",
-        "status": "failed",
-        "attempted_at": "2026-11-21T07:16:15+09:00",
-        "confirmed_at": null,
-        "reason": "HTTP_403",
-        "note": "検索ではいちごの深海アフタヌーンティーの案内があるが、食べログ・オズモールはHTTP 403、ぐるなびはrobots.txt確認不能で今回はプラン本文を読めず。公式サイトは見つからず",
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-02T00:33:18+09:00",
+        "confirmed_at": "2026-12-02T00:32:45+09:00",
+        "reason": null,
+        "note": "楽天ぐるなびの店舗トップとコースページで深海アフタヌーンティー（いちご）を確認。パスタランチ付きプランはランチのため含めない",
         "urls": [
-          "https://tabelog.com/tokyo/A1304/A130401/13248660/party/"
+          "https://r.gnavi.co.jp/j0z8pygn0000/",
+          "https://r.gnavi.co.jp/j0z8pygn0000/menu3/"
         ]
       },
       "c81": {
@@ -4985,12 +5697,13 @@
         "area_no": 8,
         "genre": "カフェ、ケーキ",
         "status": "general_only",
-        "attempted_at": "2026-11-21T07:18:16+09:00",
+        "attempted_at": "2026-12-02T00:33:57+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "2022年の紹介記事でアフタヌーンティー提供の記載のみ（現行プラン未確認）。公式サイトはrobots.txt確認不能、食べログはHTTP 403",
+        "note": "るるぶ&more.（2022年8月更新）で「ラッキーキャッツアフタヌーンティー」の過去の紹介のみ確認（現行の料金・期間は未確認）。公式サイトはrobots.txt確認不能、食べログは今回確認不能",
         "urls": [
-          "https://rurubu.jp/andmore/article/17341"
+          "https://rurubu.jp/andmore/article/17341",
+          "https://www.janat.jp/"
         ]
       },
       "c83": {
@@ -5001,12 +5714,12 @@
         "area_no": 8,
         "genre": "カフェ、レストラン、スイーツ",
         "status": "general_only",
-        "attempted_at": "2026-11-21T07:18:59+09:00",
+        "attempted_at": "2026-12-02T00:34:36+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "るるぶ&more.のスポット情報でアフタヌーンティー提供（時間帯）を確認。現行の季節プランの料金・内容は今回読めた公開ページになし（食べログはHTTP 403、公式サイトは見つからず）",
+        "note": "byFoodの店舗紹介（現在予約不可表示）でアフタヌーンティー提供の一般的な紹介のみ。今回の対象期間のプランは公開ページで確認できず（食べログは今回確認不能）",
         "urls": [
-          "https://rurubu.jp/andmore/spot/80128253"
+          "https://www.byfood.com/restaurant/moska-by-ginger-garden-4618"
         ]
       },
       "c84": {
@@ -5065,10 +5778,10 @@
         "area_no": 7,
         "genre": "カフェ、スイーツ",
         "status": "failed",
-        "attempted_at": "2026-11-21T07:20:46+09:00",
+        "attempted_at": "2026-12-02T00:35:00+09:00",
         "confirmed_at": null,
         "reason": "HTTP_403",
-        "note": "公開検索で店舗を特定できる公開ページが見つからず、参考URLの食べログは今回HTTP 403で取得不能",
+        "note": "参考URLの食べログはHTTP 403。公開検索では同名店舗の公式・予約ページが見つからず、所在地を確認できない",
         "urls": [
           "https://tabelog.com/tokyo/A1317/A131705/13302347/party/"
         ]
@@ -5081,14 +5794,14 @@
         "area_no": 2,
         "genre": "カフェ／アフタヌーンティー",
         "status": "no_at_found",
-        "attempted_at": "2026-11-21T07:22:05+09:00",
+        "attempted_at": "2026-12-02T00:36:03+09:00",
         "confirmed_at": null,
         "reason": null,
-        "note": "TableCheckの店舗ページで表示されたメニュー（朝食等）と特集ページ（掲載なし）、ティファニー公式の銀座店ページにはアフタヌーンティーの記載なし。メニューの追加表示ボタンは役割不明のため押していない。検索では季節限定アフタヌーンティーの報道あり",
+        "note": "TableCheck店舗ページで表示された範囲は朝食メニューのみ（残りは「表示を増やす」で折りたたみ、操作不可）。ティファニー公式の銀座ページにもアフタヌーンティーの記載なし。提供なしとは断定しない",
         "urls": [
           "https://www.tablecheck.com/ja/tiffany-blueboxcafe",
-          "https://www.tablecheck.com/ja/tiffany-blueboxcafe/reserve/experiences",
-          "https://www.tiffany.co.jp/stories/tiffany-ginza/"
+          "https://www.tiffany.co.jp/stories/tiffany-ginza/",
+          "https://home.tsuku2.jp/f/tiffanytokyo/AfrernoonTeaBlog"
         ]
       },
       "c89": {
@@ -5121,6 +5834,22 @@
         "note": "TableCheckの店舗ページでブルガリ ギンザ カフェのアフタヌーンティーを確認（会場の主ジャンルは候補リストのカフェ／アフタヌーンティーに従う）。フェスティブ版は期間の日付表示なし、通常版は1月2日（土）〜の表示",
         "urls": [
           "https://www.tablecheck.com/ja/bvlgari-ginza"
+        ]
+      },
+      "x-1bad7c2514": {
+        "key": "x-1bad7c2514",
+        "origin": "explore",
+        "name": "Cafe & Dining ZelkovA（ザ ストリングス 表参道 1F）",
+        "hotel_name": "ザ ストリングス 表参道",
+        "area_no": 8,
+        "genre": "カフェ＆ダイニング",
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-02T01:05:46+09:00",
+        "confirmed_at": "2026-12-02T01:05:24+09:00",
+        "reason": null,
+        "note": "PR TIMES発表をもとにしたベストカレンダーの記事で確認（候補リスト外）",
+        "urls": [
+          "https://bestcalendar.jp/press/155234"
         ]
       }
     }
