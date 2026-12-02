@@ -27,7 +27,6 @@ TEMPLATES = Path(__file__).resolve().parent / 'page_templates'
 # Optional click decoration. Its own folder holds the code, the styles and the on/off file.
 CLICK_SPARKLES = TEMPLATES / 'effects' / 'click_sparkles'
 CLICK_SPARKLES_TOKEN = '__CLICK_SPARKLES_SETTINGS__'
-SITES = [('ik', '一休.com'), ('tb', '食べログ'), ('tc', 'TableCheck')]
 SEASON_LABELS = {'halloween': 'ハロウィン', 'xmas': 'クリスマス', 'valentine': 'バレンタイン',
                  'whiteday': 'ホワイトデー', 'collab': 'コラボ企画', 'season': '季節の味覚'}
 CATS = [('cafe', 'カフェ', 'c-cafe'), ('hotel', 'ホテル', 'c-hotel'), ('lux', 'ホテル（高級）', 'c-lux')]
@@ -51,7 +50,61 @@ SVG_CLK = (
 )
 CLASSES = {k: (label, cls) for (k, label, cls) in CATS}
 CLASSES['unknown'] = ('分類未確認', 'c-unknown')
-HOSTS = {'restaurant.ikyu.com': 'ik', 'tabelog.com': 'tb', 'www.tabelog.com': 'tb', 'tablecheck.com': 'tc', 'www.tablecheck.com': 'tc'}
+# Reservation and listing sites get their own labelled buttons on each card.
+BOOKING = {'restaurant.ikyu.com': 'ik', 'tabelog.com': 'tb', 'www.tabelog.com': 'tb', 's.tabelog.com': 'tb',
+           'ssl.tabelog.com': 'tb', 'tablecheck.com': 'tc', 'www.tablecheck.com': 'tc', 'www.ozmall.co.jp': 'oz',
+           'r.gnavi.co.jp': 'gn', 'www.hotpepper.jp': 'hp', 'autoreserve.com': 'ar', 'www.autoreserve.com': 'ar'}
+BOOKING_LABELS = {'ik': '一休.comで予約', 'tc': 'TableCheckで予約', 'oz': 'OZmallで予約', 'gn': 'ぐるなびで予約',
+                  'hp': 'ホットペッパーで予約', 'tb': '食べログで見る', 'ar': 'AutoReserveで見る'}
+PLAN_LABELS = {'ik': '一休.comでこのプランを見る', 'tc': 'TableCheckでこのプランを見る', 'oz': 'OZmallでこのプランを見る',
+               'gn': 'ぐるなびでこのプランを見る', 'hp': 'ホットペッパーでこのプランを見る'}
+MEDIA = {'bestcalendar.jp', 'www.enjoytokyo.jp', 'precious.jp', 'rurubu.jp', 'prtimes.jp', 'www.walkerplus.com',
+         'www.fashion-press.net', 'san-tatsu.jp', 'aumo.jp', 'oggi.jp', 'www.timeout.jp'}
+MAX_ACCESS_LINKS = 6
+
+def candidate_references():
+    """The owner's reference URL for each candidate-list row (usually the 一休.com shop page)."""
+    try:
+        from afternoon_tea.research_settings import candidates
+        rows = candidates()
+    except (OSError, ValueError):
+        return {}
+    return {int(r['No']): r['参考URL'].strip() for r in rows if r.get('参考URL', '').strip().startswith('https://')}
+
+def site_key(url):
+    host = urlsplit(url).hostname or ''
+    if host in BOOKING:
+        return BOOKING[host]
+    return 'media:' + host if host in MEDIA else 'official:' + host
+
+def access_links(shop, plans, references=None):
+    """One button per reservation/official site: owner's reference URL, shop page, then plan pages."""
+    saved = [shop.get('info_url')] + [p.get('source_url') for p in plans]
+    for url in saved:
+        if url:
+            resource(url)  # an unsafe saved link stops the build, as before
+    owner = [(references or {}).get(shop.get('candidate_no'))] + list(shop.get('reference_urls') or [])
+    safe_owner = []
+    for url in owner:
+        try:
+            resource(url) if isinstance(url, str) else None
+        except ValueError:
+            continue  # the owner's list is optional input; skip a link that is not plain https
+        safe_owner.append(url)
+    picked = {}
+    for url in saved[:1] + safe_owner + saved[1:]:
+        if isinstance(url, str) and url.startswith('https://'):
+            picked.setdefault(site_key(url), url)
+    order = list(BOOKING_LABELS)
+    keys = sorted(picked, key=lambda k: (order.index(k) if k in order else len(order) + (k.startswith('media:'))))
+    out = []
+    for key in keys[:MAX_ACCESS_LINKS]:
+        label = BOOKING_LABELS.get(key) or ('紹介記事' if key.startswith('media:') else '公式サイト')
+        site = key if key in BOOKING_LABELS else ('media' if key.startswith('media:') else 'official')
+        url = picked[key]
+        out.append(f'<a class="lk lk-{site}" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(label)}{SVG_EXT}</a>')
+    return out
+
 
 def esc(value):
     return html.escape(str(value), quote=True) if value is not None else '未確認'
@@ -71,8 +124,8 @@ def condition(plan, key):
 
 def info_link(url, label=None):
     resource(url)
-    site = HOSTS.get(urlsplit(url).hostname)
-    label = label or dict(SITES).get(site, '公式・情報ページ')
+    site = BOOKING.get(urlsplit(url).hostname)
+    label = label or BOOKING_LABELS.get(site, '公式・情報ページ')
     return f'''<a class="lk lk-{site or 'official'}" href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(label)}{SVG_EXT}</a>'''
 
 def plan_html(plan, index, total, generated):
@@ -138,7 +191,7 @@ def plan_html(plan, index, total, generated):
     out.append(f'<p class="checked{" past" if past else ""}">{esc(note)}</p>')
     url = plan.get('source_url')
     if url:
-        out.append('<div class="links">' + info_link(url, 'プランの情報ページ') + '</div>')
+        out.append('<div class="links">' + info_link(url, PLAN_LABELS.get(BOOKING.get(urlsplit(url).hostname), 'プランの情報ページ')) + '</div>')
     out.append('</div>')
     return ''.join(out)
 
@@ -154,7 +207,7 @@ def nearest_stations(shop):
                 names.append(name)
     return '／'.join(names) if names else None
 
-def card(shop, plans, generated):
+def card(shop, plans, generated, references=None):
     cat = category(shop)
     (label, cls) = CLASSES[cat]
     seasons = sorted({t for p in plans for t in season_tags(p.get('season'))})
@@ -178,9 +231,9 @@ def card(shop, plans, generated):
     if shop.get('address'):
         out.append('<p class="rnote">' + esc(shop['address']) + '</p>')
     out.append('<div class="meet"><p><span class="mk">最寄駅</span>' + esc(nearest_stations(shop)) + '</p></div>')
-    url = shop.get('info_url')
-    if url:
-        out.append('<div class="links" aria-label="店舗の情報ページ">' + info_link(url) + '</div>')
+    access = access_links(shop, plans, references)
+    if access:
+        out.append('<div class="access"><span class="access-lb">予約・公式サイト</span><div class="links" aria-label="予約・公式サイト">' + ''.join(access) + '</div></div>')
     if seasons:
         out.append('<p class="season-tags" aria-label="店舗の季節・イベント">' + ''.join(('<span>' + esc(SEASON_LABELS[k]) + '</span>' for k in seasons)) + '</p>')
     out.append('<div class="plans">' + ''.join((plan_html(p, i, len(plans), generated) for (i, p) in enumerate(plans))) + '</div></article>')
@@ -220,9 +273,10 @@ def render(research):
     master = json.loads((ROOT / 'research_inputs/tokyo_areas.json').read_text())
     groups = {a['no']: [] for a in master['areas']}
     tot = Counter()
+    references = candidate_references()
     for (shop, plans) in displayable(research):
         shop = {**shop, 'plans': plans}
-        markup = card(shop, plans, generated)
+        markup = card(shop, plans, generated, references)
         target = groups[shop['area_no']]
         target.append((category(shop), markup))
         tot[category(shop)] += 1

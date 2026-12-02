@@ -77,6 +77,8 @@ svg{width:15px;height:15px;flex:none;margin-top:3px;color:var(--mute)}.theme svg
 .lk{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:500;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:3px 9px;transition:border-color .15s,background .15s}
 .lk svg{width:11px;height:11px;margin:0;color:var(--mute)}.lk:hover{border-color:var(--ink);background:var(--bg)}
 .lk-ik{border-left:3px solid #C9A33A}.lk-tb{border-left:3px solid #D0643A}.lk-tc{border-left:3px solid #2B8A8A}
+.lk-oz{border-left:3px solid #C2577A}.lk-gn{border-left:3px solid #B23A2E}.lk-hp{border-left:3px solid #D24B6A}.lk-ar{border-left:3px solid #4A6FB5}.lk-official{border-left:3px solid #3A3A3A}.lk-media{border-left:3px solid #9A9A9A}
+.lk-ik{font-weight:700}.access{margin:6px 0 2px}.access-lb{display:block;font-size:11.5px;font-weight:700;color:var(--mute);margin:0 0 4px 23px}
 .none{margin:0;padding:14px 16px;border:1px dashed var(--line);border-radius:12px;color:var(--sub);font-size:14px}
 .aside{margin-top:64px;display:grid;grid-template-columns:1fr;gap:24px}
 .box{min-width:0;overflow-wrap:anywhere;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px}

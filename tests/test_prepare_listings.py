@@ -91,6 +91,30 @@ class PriceCategoryTests(unittest.TestCase):
         for value in ['プラン1／2', 'プラン2／2', 'https://www.example.com/winter-tea/', '提供期間 未確認']:
             self.assertIn(value, result)
 
+    def test_reservation_and_official_site_buttons(self):
+        data = fixture()
+        shop = data['shops'][0]
+        shop['info_url'] = 'https://www.example.com/lounge/'
+        shop['plans'][0]['source_url'] = 'https://restaurant.ikyu.com/123456/plan111111'
+        shop['plans'].append({**shop['plans'][0], 'plan_name': 'Second',
+                              'source_url': 'https://www.tablecheck.com/ja/test-only'})
+        with patch.object(renderer, 'candidate_references', return_value={}):
+            result = render(data)
+        access = re.search('<div class="access">(.*?)</div></div>', result, re.S).group(1)
+        names = re.findall('>([^<>]+)<svg', access)
+        self.assertEqual(names, ['一休.comで予約', 'TableCheckで予約', '公式サイト'])
+        self.assertIn('一休.comでこのプランを見る', result)
+        self.assertIn('TableCheckでこのプランを見る', result)
+
+    def test_owner_reference_url_becomes_the_ikyu_button(self):
+        data = fixture()
+        shop = data['shops'][0]
+        shop['candidate_no'] = 1
+        shop['plans'][0]['source_url'] = 'https://www.example.com/tea/'
+        with patch.object(renderer, 'candidate_references', return_value={1: 'https://restaurant.ikyu.com/107408/'}):
+            result = render(data)
+        self.assertIn('href="https://restaurant.ikyu.com/107408/" target="_blank" rel="noopener noreferrer">一休.comで予約', result)
+
     def test_json_and_html_agree_for_each_category(self):
         for (price, expected) in [(5000, 'cafe'), (5001, 'hotel'), (8000, 'hotel'), (8001, 'lux'), (None, 'unknown')]:
             data = fixture()
