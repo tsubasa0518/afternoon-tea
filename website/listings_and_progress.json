@@ -35,33 +35,6 @@
     },
     {
       "address": null,
-      "station": "日本橋駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【アフタヌーンティーセット】優雅に午後のティータイムを！ デザート盛り合わせ＋お好きなドリンク",
-          "price_yen": 2400,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:06+09:00",
-          "source_url": "https://restaurant.ikyu.com/101719/plan12384641"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 2400,
-      "name": "アルポルトカフェ 日本橋高島屋店",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "x-ca3c7eabf3",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
       "station": "水天宮前駅",
       "source_site": "一休.com",
       "plans": [
@@ -85,35 +58,6 @@
       "hotel_name": null,
       "area_no": 1,
       "id": "x-80787d4fb0",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "虎ノ門ヒルズ駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "URBAN AFTERNOON TEA いちご ティーセレクション約20種飲み放題 120分 土日祝限定",
-          "price_yen": 4800,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "weekday_available": false,
-          "weekend_available": true,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:28+09:00",
-          "source_url": "https://restaurant.ikyu.com/151564/plan12874283"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 4800,
-      "name": "BISTRO & CAFE LOUNGE LA BOUCHERIE",
-      "hotel_name": null,
-      "area_no": 4,
-      "id": "x-be6f51f251",
       "candidate_no": null,
       "origin": "explore",
       "genre": null
@@ -4549,10 +4493,40 @@
           "cc": null
         }
       ]
+    },
+    {
+      "id": "x-be6f51f251",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "BISTRO & CAFE LOUNGE LA BOUCHERIE",
+      "hotel_name": null,
+      "area_no": 4,
+      "genre": "ビストロ（肉料理）",
+      "address": null,
+      "station": "虎ノ門ヒルズ駅／虎ノ門駅／神谷町駅",
+      "source_site": "楽天ぐるなび",
+      "info_url": "https://r.gnavi.co.jp/19vygm1m0000/lunch/",
+      "plans": [
+        {
+          "plan_name": "URBAN AFTERNOON TEA いちごで彩る都会の午後 -いちごのモクテルをセレクト-120分カフェフリー(土日祝限定)",
+          "source_url": "https://r.gnavi.co.jp/19vygm1m0000/lunch/",
+          "checked_at": "2026-12-03T09:13:36+09:00",
+          "price_yen": 4800,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "weekday_available": false,
+          "weekend_available": true,
+          "price_note": "1名様",
+          "time_note": "土日祝限定、来店時間11:30～13:30、120分制（L.O.30分前）、2名様から",
+          "menu": "ウェルカムドリンク（ストロベリーモクテル3種から選択）。サンド：クロックムッシュ。セイボリー：ウフエルブコンディマン、ビーフアランチーニロッソ、スモーキーポテトサラダ。スコーン：ストロベリー。ペイストリー：苺のタルト、苺のプリン、苺とチョコレートのヴェリーヌ、フォンダンショコラ、ビスコッティ、マカロン、カヌレ。紅茶・ハーブティー・コーヒー等2時間フリーフロー",
+          "cc": null
+        }
+      ]
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:13:01+09:00",
+    "updated_at": "2026-12-03T09:14:06+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -4786,16 +4760,14 @@
         "name": "アルポルトカフェ 日本橋高島屋店",
         "hotel_name": null,
         "area_no": 1,
-        "genre": null,
-        "status": "failed",
-        "attempted_at": "2026-12-02T00:37:28+09:00",
+        "genre": "イタリアン（イタリア料理）",
+        "status": "excluded_genre",
+        "attempted_at": "2026-12-03T09:14:06+09:00",
         "confirmed_at": "2026-11-07T18:26:06+09:00",
-        "reason": "robots_txt_refused",
-        "note": "前回出典の一休は今回robots.txtで拒否、EPARKはrobots.txt確認不能。ぐるなび英語版の地図ページにアフタヌーンティーの記載なし（ジャンル表記はItalian Cuisine）",
+        "reason": null,
+        "note": "楽天ぐるなびの店舗トップ（日本橋2-4-1 高島屋S.C.本館B2、同一店舗）でジャンル「イタリアン（イタリア料理）／パスタ」を確認。アフタヌーンティーの記載は同ページになし",
         "urls": [
-          "https://restaurant.ikyu.com/101719/reviews",
-          "https://epark.jp/shopinfo/ozr659513/",
-          "https://gurunavi.com/en/gj5g801/mp/rst/"
+          "https://r.gnavi.co.jp/jgnm8w500000/"
         ]
       },
       "c26": {
@@ -5150,13 +5122,14 @@
         "name": "BISTRO & CAFE LOUNGE LA BOUCHERIE",
         "hotel_name": null,
         "area_no": 4,
-        "genre": null,
-        "status": "general_only",
-        "attempted_at": "2026-12-02T00:50:56+09:00",
-        "confirmed_at": "2026-11-07T18:28:28+09:00",
+        "genre": "ビストロ（肉料理）",
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-03T09:13:43+09:00",
+        "confirmed_at": "2026-12-03T09:13:36+09:00",
         "reason": null,
-        "note": "楽天ぐるなびの店舗トップで「週末はブランチ★アフタヌーンティーセット」の告知のみ確認（料金・期間なし）。前回出典の一休は今回robots.txt拒否",
+        "note": "楽天ぐるなびのランチページでアフタヌーンティーのコース（期間・料金・内容）を確認。ぐるなびのジャンル表記はイタリアン・フレンチ／ビストロ／居酒屋、業態は肉料理（店名はBISTRO & CAFE LOUNGE）",
         "urls": [
+          "https://r.gnavi.co.jp/19vygm1m0000/lunch/",
           "https://r.gnavi.co.jp/19vygm1m0000/"
         ]
       },
