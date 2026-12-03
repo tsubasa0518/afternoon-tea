@@ -4500,7 +4500,7 @@
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:07:35+09:00",
+    "updated_at": "2026-12-03T09:08:14+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -4721,14 +4721,13 @@
         "hotel_name": null,
         "area_no": 1,
         "genre": null,
-        "status": "failed",
-        "attempted_at": "2026-12-02T00:36:47+09:00",
+        "status": "no_at_found",
+        "attempted_at": "2026-12-03T09:08:14+09:00",
         "confirmed_at": "2026-11-07T18:26:03+09:00",
-        "reason": "robots_txt_refused",
-        "note": "前回出典の一休は今回robots.txtで拒否。文明堂公式トップにアフタヌーンティーの記載なし。公開検索で他の現行プランページは見つからず",
+        "reason": null,
+        "note": "文明堂公式の店舗一覧（文明堂カフェ3店：日本橋室町・銀座・東銀座）にアフタヌーンティーの記載なし。店舗詳細ページは今回読めず、公開検索でも一休以外に現行プランを示すページは見つからず（提供なしとは断定しない）",
         "urls": [
-          "https://restaurant.ikyu.com/154158/highlights",
-          "https://www.bunmeido.co.jp/"
+          "https://www.bunmeido.co.jp/shop?type_id=5"
         ]
       },
       "x-ca3c7eabf3": {
