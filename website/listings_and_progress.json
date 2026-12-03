@@ -4500,7 +4500,7 @@
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:08:14+09:00",
+    "updated_at": "2026-12-03T09:08:30+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -6528,13 +6528,14 @@
         "hotel_name": null,
         "area_no": 4,
         "genre": "カフェ",
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:19:53+09:00",
+        "status": "general_only",
+        "attempted_at": "2026-12-03T09:08:30+09:00",
         "confirmed_at": "2026-11-21T07:19:44+09:00",
         "reason": null,
-        "note": "AutoReserveの店舗ページのコースで確認（提供期間の日付記載なし。10月限定のハロウィン版は除外）",
+        "note": "AutoReserveには「薫り栗のアフタヌーンティー」（JPY 8,625、期間記載なし）が残るが、iwafuのイベントページでは提供期間2026/09/01～2026/11/30・「本イベントは終了しました」と表示。12月以降の新プランは見つからず。公式サイトはrobots.txt確認不能のため未読。",
         "urls": [
-          "https://autoreserve.com/ja/restaurants/SSmW4vMhKKMJiSGUWNkj"
+          "https://autoreserve.com/ja/restaurants/SSmW4vMhKKMJiSGUWNkj",
+          "https://www.iwafu.com/jp/events/1156920"
         ]
       },
       "c86": {
