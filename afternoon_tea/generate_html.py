@@ -71,19 +71,35 @@ def candidate_references():
         return {}
     return {int(r['No']): r['参考URL'].strip() for r in rows if r.get('参考URL', '').strip().startswith('https://')}
 
+IKYU_LINKS = TEMPLATES.parent.parent / 'research_inputs' / 'ikyu_links.json'
+
+def ikyu_links(path=None):
+    """Shop id -> 一休.com shop page, kept by the owner so the button survives plan refreshes."""
+    try:
+        values = json.loads(Path(path or IKYU_LINKS).read_text(encoding='utf-8')).get('links', {})
+    except (OSError, ValueError, AttributeError):
+        return {}
+    out = {}
+    for key, item in values.items() if isinstance(values, dict) else ():
+        url = item.get('url') if isinstance(item, dict) else None
+        if isinstance(url, str) and urlsplit(url).hostname == 'restaurant.ikyu.com':
+            out[key] = url
+    return out
+
 def site_key(url):
     host = urlsplit(url).hostname or ''
     if host in BOOKING:
         return BOOKING[host]
     return 'media:' + host if host in MEDIA else 'official:' + host
 
-def access_links(shop, plans, references=None):
+def access_links(shop, plans, references=None, ikyu=None):
     """One button per reservation/official site: owner's reference URL, shop page, then plan pages."""
     saved = [shop.get('info_url')] + [p.get('source_url') for p in plans]
     for url in saved:
         if url:
             resource(url)  # an unsafe saved link stops the build, as before
-    owner = [(references or {}).get(shop.get('candidate_no'))] + list(shop.get('reference_urls') or [])
+    owner = [(references or {}).get(shop.get('candidate_no')), (ikyu or {}).get(shop.get('id'))]
+    owner += list(shop.get('reference_urls') or [])
     safe_owner = []
     for url in owner:
         try:
@@ -207,7 +223,7 @@ def nearest_stations(shop):
                 names.append(name)
     return '／'.join(names) if names else None
 
-def card(shop, plans, generated, references=None):
+def card(shop, plans, generated, references=None, ikyu=None):
     cat = category(shop)
     (label, cls) = CLASSES[cat]
     seasons = sorted({t for p in plans for t in season_tags(p.get('season'))})
@@ -231,7 +247,7 @@ def card(shop, plans, generated, references=None):
     if shop.get('address'):
         out.append('<p class="rnote">' + esc(shop['address']) + '</p>')
     out.append('<div class="meet"><p><span class="mk">最寄駅</span>' + esc(nearest_stations(shop)) + '</p></div>')
-    access = access_links(shop, plans, references)
+    access = access_links(shop, plans, references, ikyu)
     if access:
         out.append('<div class="access"><span class="access-lb">予約・公式サイト</span><div class="links" aria-label="予約・公式サイト">' + ''.join(access) + '</div></div>')
     if seasons:
@@ -274,9 +290,10 @@ def render(research):
     groups = {a['no']: [] for a in master['areas']}
     tot = Counter()
     references = candidate_references()
+    ikyu = ikyu_links()
     for (shop, plans) in displayable(research):
         shop = {**shop, 'plans': plans}
-        markup = card(shop, plans, generated, references)
+        markup = card(shop, plans, generated, references, ikyu)
         target = groups[shop['area_no']]
         target.append((category(shop), markup))
         tot[category(shop)] += 1

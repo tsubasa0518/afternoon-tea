@@ -9,10 +9,12 @@
 3. 準備と開始:
 
 ```sh
-pip install -r requirements-browser.txt
+python3 -m pip install -r requirements-browser.txt
 python3 -m afternoon_tea begin
 python3 -m afternoon_tea browse start
 ```
+
+`pip` が別のPythonに属する環境があるため、必ず `python3 -m pip` で入れる（`pip install` だと `python3` からPlaywrightが見えず、ブラウザが起動しない）。
 
 `begin` は保存済みの掲載と進捗を消さず、今回の対象期間と上限を設定して、次に調べる店舗を示す。ブラウザが起動しない場合は `python3 -m playwright install chromium` を一度試し、それでも使えなければ `read` で続ける。
 
@@ -66,7 +68,7 @@ python3 -m afternoon_tea report
 
 - `build` は確認日時を変えずに、終了日が過ぎたプラン・除外ジャンル・14エリア外・壊れたデータを掲載から外し、分類と表示値を作り、ローカル確認用HTMLを生成・検証する。古い確認情報は残し、サイトでは「過去の確認情報」と表示する。
 - `website/listings_and_progress.json` だけをコミットし、`[weekly-site]` タイトル・main宛ての非draft PRを作成・更新する。PR本文は `report` の出力を使い、調査途中を完了と書かない。
-- `build` の `publication` が `refused_zero_listing` の回も、進捗を残すためにPRは出す。publish.ymlは0件をマージ・公開しない（前回のサイトを維持）。
+- `build` の `publication` が `refused_zero_listing` の回も、進捗を残すためにPRは出す。publish_website.ymlは0件をマージ・公開しない（前回のサイトを維持）。
 
 | 通常料金 | 店舗の分類・プランの料金帯 |
 |---|---|
@@ -77,6 +79,7 @@ python3 -m afternoon_tea report
 
 ## 4. 公開
 
-- publish.ymlが信頼済みmainのコードでPRを審査し（作成者・同一リポジトリ・main宛て・指定ブランチとタイトル・変更ファイルが `website/listings_and_progress.json` だけ・期待head・JSONと生成HTMLの安全性・掲載件数が非ゼロ）、期待headを指定してマージし、最新mainからHTMLを生成してPagesへ公開し、HTTP 200・HTML一致・掲載カード数が非ゼロであることを確認する。週次PRはCI完了を待たない。通常PRとmainへのpushはtest.ymlで試験する。
-- 公開だけを再実行する場合は、mainを対象にpublish.ymlのworkflow_dispatchを使う。保存JSONと確認日時は変えない。
+- publish_website.ymlが信頼済みmainのコードでPRを審査し（作成者・同一リポジトリ・main宛て・指定ブランチとタイトル・変更ファイルが `website/listings_and_progress.json` だけ・期待head・JSONと生成HTMLの安全性・掲載件数が非ゼロ）、期待headを指定してマージし、最新mainからHTMLを生成してPagesへ公開し、HTTP 200・HTML一致・掲載カード数が非ゼロであることを確認する。週次PRはCI完了を待たない。通常PRとmainへのpushはrun_tests.ymlで試験する。
+- 保守PRで掲載ページの生成コード（`afternoon_tea/`）や所有者の入力（`research_inputs/`）を変更した場合も、mainへのマージ時にpublish_website.ymlが最新mainからページを再生成・公開する（0件の保護は同じ）。
+- 公開だけを再実行する場合は、mainを対象にpublish_website.ymlのworkflow_dispatchを使う。保存JSONと確認日時は変えない。
 - 結果の報告では、Routineの実行、0件による公開見送り、プログラムの異常終了、本番公開の成否を区別する。

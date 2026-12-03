@@ -1,0 +1,300 @@
+{
+ "説明": "各店舗カードに表示する一休.comの店舗ページ（予約サイトへの移動ボタン用）。キーは website/listings_and_progress.json の店舗id。予約操作はページの閲覧者が一休.comで行う。候補リストの参考URLが一休.comの場合はそちらを優先する。所有者が自由に追加・修正できる。",
+ "links": {
+  "c5": {
+   "name": "マンダリン オリエンタル 東京 / オリエンタルラウンジ（38F）",
+   "url": "https://restaurant.ikyu.com/101099/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c6": {
+   "name": "レヴィータ＆イルミード",
+   "url": "https://restaurant.ikyu.com/106682/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c22": {
+   "name": "ザ・ラウンジ by アマン",
+   "url": "https://restaurant.ikyu.com/105756/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c38": {
+   "name": "ザ ダイニング",
+   "url": "https://restaurant.ikyu.com/116186/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c44": {
+   "name": "ザ・ロビーラウンジ＆バー",
+   "url": "https://restaurant.ikyu.com/100485/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c47": {
+   "name": "ARMANI / CAFFE 表参道",
+   "url": "https://restaurant.ikyu.com/125128/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c48": {
+   "name": "JWラウンジ",
+   "url": "https://restaurant.ikyu.com/149035/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c49": {
+   "name": "St.GRACE Lounge & Dining",
+   "url": "https://restaurant.ikyu.com/105173/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c50": {
+   "name": "ストリングスホテル東京インターコンチネンタル / リュトモス",
+   "url": "https://restaurant.ikyu.com/113851/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c58": {
+   "name": "第一ホテル東京 / ロビーラウンジ",
+   "url": "https://restaurant.ikyu.com/116751/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c64": {
+   "name": "cafe VAVA",
+   "url": "https://restaurant.ikyu.com/112520/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c67": {
+   "name": "ザ・プリンス パークタワー東京 / Sky Bar & Dining Stellar Garden（バーエリア）",
+   "url": "https://restaurant.ikyu.com/101762/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "c78": {
+   "name": "新宿 アクアリウムダイニング JeMare",
+   "url": "https://restaurant.ikyu.com/115418/",
+   "basis": "公開検索結果の一休.com店舗ページ（店舗名・施設名で照合）"
+  },
+  "c90": {
+   "name": "BVLGARI GINZA CAFÉ",
+   "url": "https://restaurant.ikyu.com/146478/",
+   "basis": "公開検索結果の一休.com店舗ページ（店舗名・施設名で照合）"
+  },
+  "x-02c361161d": {
+   "name": "ホテルイースト21東京 / ロビーラウンジ",
+   "url": "https://restaurant.ikyu.com/117061/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-04f2f5a884": {
+   "name": "TIME NEST BAR LOUNGE（ザ ストリングス表参道 B1F）",
+   "url": "https://restaurant.ikyu.com/153938/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-0afc0f63c5": {
+   "name": "LE CHOCOLAT ALAIN DUCASSE 東京工房",
+   "url": "https://restaurant.ikyu.com/112311/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-1252d0968c": {
+   "name": "真不同 HONG KONG TEA ROOM 1946",
+   "url": "https://restaurant.ikyu.com/122278/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-1a1cc7db19": {
+   "name": "ザ・キャピトルホテル 東急 / ラウンジ ORIGAMI（3F）",
+   "url": "https://restaurant.ikyu.com/101360/",
+   "basis": "公開検索結果の一休.com店舗ページ（店舗名・施設名で照合）"
+  },
+  "x-1bad7c2514": {
+   "name": "Cafe & Dining ZelkovA（ザ ストリングス 表参道 1F）",
+   "url": "https://restaurant.ikyu.com/108617/",
+   "basis": "公開検索結果の一休.com店舗ページ（店舗名・施設名で照合）"
+  },
+  "x-1f3ced983a": {
+   "name": "BELLUSTAR TOKYO, A Pan Pacific Hotel / Bar Bellustar",
+   "url": "https://restaurant.ikyu.com/121396/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-2c7a943379": {
+   "name": "ザ ロイヤルパーク キャンバス 銀座8 / Opuses（14F）",
+   "url": "https://restaurant.ikyu.com/111637/",
+   "basis": "公開検索結果の一休.com店舗ページ（店舗名・施設名で照合）"
+  },
+  "x-2d95d5a540": {
+   "name": "セルリアンタワー東急ホテル / 40階 タワーズバー ベロビスト",
+   "url": "https://restaurant.ikyu.com/101738/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-2eb47a4733": {
+   "name": "品川プリンスホテル / 味街道 五十三次（メインタワー38F）",
+   "url": "https://restaurant.ikyu.com/101879/",
+   "basis": "公開検索結果の一休.com店舗ページ（店舗名・施設名で照合）"
+  },
+  "x-30ee194515": {
+   "name": "VMG CAFE 九段会館テラス",
+   "url": "https://restaurant.ikyu.com/120847/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-3173d559a7": {
+   "name": "YOTEL Tokyo Ginza / KOMYUNITI YOTEL東京銀座",
+   "url": "https://restaurant.ikyu.com/151824/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-45b69b54ac": {
+   "name": "文明堂カフェ",
+   "url": "https://restaurant.ikyu.com/154158/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-4986a300dc": {
+   "name": "六本木ホテルS（ホテル&レジデンス六本木） / Bar & Restaurant COCONOMA",
+   "url": "https://restaurant.ikyu.com/102168/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-5bf6cd412b": {
+   "name": "ザ・レギャン・トーキョー",
+   "url": "https://restaurant.ikyu.com/100272/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-60065da7a2": {
+   "name": "ハイアット・ホテル虎ノ門ヒルズ / ル・プリスティン東京 カフェエリア",
+   "url": "https://restaurant.ikyu.com/152275/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-63d80a6515": {
+   "name": "茶洒 金田中",
+   "url": "https://restaurant.ikyu.com/102572/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-660c6c6e91": {
+   "name": "ヒルトン東京 / バー＆ラウンジ ZATTA",
+   "url": "https://restaurant.ikyu.com/103985/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-6d3b6b2b55": {
+   "name": "小田急ホテルセンチュリーサザンタワー / ラウンジ サウスコート",
+   "url": "https://restaurant.ikyu.com/103306/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-6e39e9da0f": {
+   "name": "東武ホテルレバント東京 / ロビーラウンジ クリスタルムーブメント",
+   "url": "https://restaurant.ikyu.com/110552/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-700cdfe93f": {
+   "name": "キンプトン新宿東京 / District - Brasserie, Bar, Lounge",
+   "url": "https://restaurant.ikyu.com/115611/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-71e25a0679": {
+   "name": "TAVERN by the green（ザ ストリングス 表参道 2F）",
+   "url": "https://restaurant.ikyu.com/117546/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-78ff7ab4c8": {
+   "name": "ANAインターコンチネンタルホテル東京 / アトリウムラウンジ & ジュネヴァ ロビーバー（2F）",
+   "url": "https://restaurant.ikyu.com/105131/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-793bfc99e7": {
+   "name": "ANAインターコンチネンタルホテル東京 / ブリュワーズ コーヒー＆バー（3F）",
+   "url": "https://restaurant.ikyu.com/122872/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-7c60b13e2d": {
+   "name": "ル サロン ド ニナス 小田急百貨店新宿",
+   "url": "https://restaurant.ikyu.com/109753/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-80787d4fb0": {
+   "name": "HAMACHO HOTEL / SESSiON（1F）",
+   "url": "https://restaurant.ikyu.com/112036/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-86183dfe6c": {
+   "name": "BLACK TERRACE",
+   "url": "https://restaurant.ikyu.com/110056/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-90e6708a98": {
+   "name": "ハイアット リージェンシー 東京 / Nineteen Eighty Lounge and Bar",
+   "url": "https://restaurant.ikyu.com/147317/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-b3f4f0f2ce": {
+   "name": "LA COCORICO 渋谷",
+   "url": "https://restaurant.ikyu.com/106388/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-be6f51f251": {
+   "name": "BISTRO & CAFE LOUNGE LA BOUCHERIE",
+   "url": "https://restaurant.ikyu.com/151564/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-c4bf26e34c": {
+   "name": "浅草ビューホテル / THE TOP BAR Hanabi-華美-",
+   "url": "https://restaurant.ikyu.com/151232/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-ca3c7eabf3": {
+   "name": "アルポルトカフェ 日本橋高島屋店",
+   "url": "https://restaurant.ikyu.com/101719/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-d19a2fc937": {
+   "name": "パークホテル東京 / アートカラーズダイニング",
+   "url": "https://restaurant.ikyu.com/101111/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-d45c9bc461": {
+   "name": "東京プリンスホテル / ティーサロン ピカケ",
+   "url": "https://restaurant.ikyu.com/109387/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-d9e644d8d7": {
+   "name": "ホテルメトロポリタン エドモント / ダイニング・カフェ「ベルテンポ」",
+   "url": "https://restaurant.ikyu.com/101227/",
+   "basis": "公開検索結果の一休.com店舗ページ（店舗名・施設名で照合）"
+  },
+  "x-dee3337914": {
+   "name": "SHIBUYA STREAM HOTEL / Bar & Dining TORRENT",
+   "url": "https://restaurant.ikyu.com/110458/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-e3fab59785": {
+   "name": "ザ・プリンスギャラリー 東京紀尾井町 / All-Day Dining OASIS GARDEN",
+   "url": "https://restaurant.ikyu.com/106681/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-e8666e8fa1": {
+   "name": "アンダーズ 東京 / ペストリーショップ（1F）",
+   "url": "https://restaurant.ikyu.com/123366/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-eb2fd772a0": {
+   "name": "アニヴェルセルカフェ 表参道",
+   "url": "https://restaurant.ikyu.com/121853/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-ebbb2e5576": {
+   "name": "ホテル龍名館お茶の水本店 / RESTAURANT 1899 OCHANOMIZU",
+   "url": "https://restaurant.ikyu.com/105246/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-f4e4c354a3": {
+   "name": "東京エディション虎ノ門 / Lobby Bar（31F）",
+   "url": "https://restaurant.ikyu.com/115758/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-fb2146f58e": {
+   "name": "京王プラザホテル / オールデイダイニング 樹林",
+   "url": "https://restaurant.ikyu.com/101733/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-fe1b5fd111": {
+   "name": "BRASSERIE CAFE LE CONTE",
+   "url": "https://restaurant.ikyu.com/113312/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-fe33f5dd92": {
+   "name": "ブルー・ブリック・ラウンジ（ヨックモック青山本店）",
+   "url": "https://restaurant.ikyu.com/110765/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  },
+  "x-ffd6bf5b02": {
+   "name": "ROSSINI TERRACE（東京會舘）",
+   "url": "https://restaurant.ikyu.com/110781/",
+   "basis": "過去の調査で保存した一休.comのページ"
+  }
+ }
+}

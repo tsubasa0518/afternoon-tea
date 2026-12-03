@@ -115,6 +115,29 @@ class PriceCategoryTests(unittest.TestCase):
             result = render(data)
         self.assertIn('href="https://restaurant.ikyu.com/107408/" target="_blank" rel="noopener noreferrer">一休.comで予約', result)
 
+    def test_ikyu_link_file_adds_the_button_after_a_plan_refresh(self):
+        data = fixture()
+        shop = data['shops'][0]
+        shop['id'] = 'x-test'
+        shop['plans'][0]['source_url'] = 'https://www.example.com/tea/'
+        with patch.object(renderer, 'candidate_references', return_value={}), \
+             patch.object(renderer, 'ikyu_links', return_value={shop['id']: 'https://restaurant.ikyu.com/111637/'}):
+            result = render(data)
+        self.assertIn('href="https://restaurant.ikyu.com/111637/" target="_blank" rel="noopener noreferrer">一休.comで予約', result)
+
+    def test_ikyu_link_file_ignores_other_hosts(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'links.json'
+            path.write_text(json.dumps({'links': {'c1': {'url': 'https://restaurant.ikyu.com/1/'},
+                                                  'c2': {'url': 'https://www.example.com/'}}}), encoding='utf-8')
+            self.assertEqual(renderer.ikyu_links(path), {'c1': 'https://restaurant.ikyu.com/1/'})
+
+    def test_owner_ikyu_link_file_is_valid(self):
+        links = renderer.ikyu_links()
+        self.assertTrue(links)
+        for url in links.values():
+            self.assertRegex(url, '^https://restaurant[.]ikyu[.]com/[0-9]+/$')
+
     def test_json_and_html_agree_for_each_category(self):
         for (price, expected) in [(5000, 'cafe'), (5001, 'hotel'), (8000, 'hotel'), (8001, 'lux'), (None, 'unknown')]:
             data = fixture()
