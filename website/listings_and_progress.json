@@ -321,33 +321,6 @@
       "source_site": "一休.com",
       "plans": [
         {
-          "plan_name": "【期間限定】シャインマスカットのアフタヌーンティー＋カフェフリー（11/30迄）",
-          "price_yen": 2980,
-          "price_note": "税サ込（1人あたり）・通常価格",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:29:59+09:00",
-          "source_url": "https://restaurant.ikyu.com/106388/plan12793689"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 2980,
-      "name": "LA COCORICO 渋谷",
-      "hotel_name": null,
-      "area_no": 7,
-      "id": "x-b3f4f0f2ce",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "渋谷駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
           "plan_name": "【チョコレートアフタヌーンティー】＋モクテル＋メッセージプレート付（平日・11/1～・2部制）",
           "price_yen": 6000,
           "price_note": "税サ込（1人あたり）",
@@ -4579,7 +4552,7 @@
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:12:36+09:00",
+    "updated_at": "2026-12-03T09:13:01+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -5630,14 +5603,14 @@
         "name": "LA COCORICO 渋谷",
         "hotel_name": null,
         "area_no": 7,
-        "genre": null,
-        "status": "failed",
-        "attempted_at": "2026-12-02T01:03:57+09:00",
+        "genre": "イタリアン（イタリア料理）",
+        "status": "excluded_genre",
+        "attempted_at": "2026-12-03T09:13:01+09:00",
         "confirmed_at": "2026-11-07T18:29:59+09:00",
-        "reason": "robots_txt_refused",
-        "note": "検索結果のプランページは一休のみで今回robots.txt拒否。前回のシャインマスカットのプランは11/30までの表記",
+        "reason": null,
+        "note": "楽天ぐるなびの店舗トップで業態「渋谷 イタリア料理」、ジャンル「イタリアン（イタリア料理）」を確認（ピザ＆ロティサリーの店）。季節のアフタヌーンティー（カフェフリー付きデザートセット）の告知はあるが料金・期間は未確認",
         "urls": [
-          "https://restaurant.ikyu.com/106388/plan12793592"
+          "https://r.gnavi.co.jp/8j715d210000/"
         ]
       },
       "x-dee3337914": {
