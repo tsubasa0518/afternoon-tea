@@ -691,59 +691,6 @@
       "category_price_yen": 8000
     },
     {
-      "id": "c66",
-      "candidate_no": 66,
-      "origin": "list",
-      "name": "ラデュレ 日比谷店",
-      "hotel_name": null,
-      "area_no": 2,
-      "genre": "ティーサロン",
-      "address": "東京都千代田区有楽町1-2-2 日比谷シャンテ 1F",
-      "station": null,
-      "source_site": "公式サイト",
-      "info_url": "https://www.laduree.jp/view/page/shoplist",
-      "plans": [
-        {
-          "plan_name": "クリスマス アフタヌーンティー",
-          "source_url": "https://www.laduree.jp/view/page/christmas_afternoontea2026",
-          "checked_at": "2026-11-21T07:09:19+09:00",
-          "price_yen": null,
-          "discount_price_yen": null,
-          "start": "2026-11-27",
-          "end": "2026-12-18",
-          "weekday_available": true,
-          "weekend_available": null,
-          "price_note": "2名様 ¥14,300（税込）～。平日限定でおひとり様プランあり",
-          "time_note": null,
-          "menu": "マカロン1種（プリントマカロンノエル）、ミニパティスリー2種（サントノレ・フレーズ・ピスタッシュ、プレジール・シュクレ）、セイボリー3種（小さなウエリントン、プティ・エッグベネディクト、根セロリとコンテチーズ）、ウェルカムドリンク、ホットドリンク（コーヒーまたは紅茶）",
-          "cc": null,
-          "season": [
-            "xmas"
-          ]
-        },
-        {
-          "plan_name": "ホーリークリスマス アフタヌーンティー",
-          "source_url": "https://www.laduree.jp/view/page/holychristmas_afternoontea2026",
-          "checked_at": "2026-11-21T07:09:24+09:00",
-          "price_yen": null,
-          "discount_price_yen": null,
-          "start": "2026-12-19",
-          "end": "2026-12-25",
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "2名様 ¥18,700（税込）～",
-          "time_note": null,
-          "menu": "マカロン1種（プリントマカロンノエル）、パティスリー2種（ビュシェット・イスパハン、ビュシェット・ショコラ・キャラメル・ノワゼット）、セイボリー3種（小さなウエリントン、プティ・エッグベネディクト、根セロリとコンテチーズ）、ミニャルディーズ2種（フランボワーズとピスタチオのタルトレット、パンナコッタのヴェリーヌ）、ウェルカムドリンク、ホットドリンク（コーヒーまたは紅茶）",
-          "cc": null,
-          "season": [
-            "xmas"
-          ]
-        }
-      ],
-      "category": "unknown",
-      "category_price_yen": null
-    },
-    {
       "id": "c72",
       "candidate_no": 72,
       "origin": "list",
@@ -4540,10 +4487,55 @@
           "cc": null
         }
       ]
+    },
+    {
+      "id": "c66",
+      "candidate_no": 66,
+      "origin": "list",
+      "name": "ラデュレ 日比谷店",
+      "hotel_name": null,
+      "area_no": 2,
+      "genre": "ティーサロン",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.laduree.jp/view/page/afternoontea",
+      "plans": [
+        {
+          "plan_name": "クリスマス アフタヌーンティー",
+          "source_url": "https://www.laduree.jp/view/page/christmas_afternoontea2026",
+          "checked_at": "2026-12-03T09:06:17+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "2名様 ¥14,300（税込）～。平日限定でおひとり様プランあり",
+          "time_note": "期間：11月27日（金）～12月18日（金）（日比谷店で予約）",
+          "menu": "ウェルカムドリンク／マカロン1種（プリントマカロンノエル）／ミニパティスリー2種（サントノレ・フレーズ・ピスタッシュ、プレジール・シュクレ）／セイボリー3種（小さなウエリントン、プティ・エッグベネディクト、根セロリとコンテチーズ）／ホットドリンク（コーヒーまたは紅茶）",
+          "cc": null
+        },
+        {
+          "plan_name": "ホーリークリスマス アフタヌーンティー",
+          "source_url": "https://www.laduree.jp/view/page/holychristmas_afternoontea2026",
+          "checked_at": "2026-12-03T09:06:09+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "2名様 ¥18,700（税込）～",
+          "time_note": "期間：12月19日（土）～12月25日（金）（日比谷店で予約）",
+          "menu": "ウェルカムドリンク／マカロン1種（プリントマカロンノエル）／パティスリー2種（ビュシェット・イスパハン、ビュシェット・ショコラ・キャラメル・ノワゼット）／セイボリー3種（小さなウエリントン、プティ・エッグベネディクト、根セロリとコンテチーズ）／ミニャルディーズ2種（フランボワーズとピスタチオのタルトレット、パンナコッタのヴェリーヌ）／ホットドリンク（コーヒーまたは紅茶）",
+          "cc": null
+        }
+      ]
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:06:22+09:00",
+    "updated_at": "2026-12-03T09:06:32+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -6355,15 +6347,14 @@
         "area_no": 2,
         "genre": "ティーサロン",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:10:01+09:00",
-        "confirmed_at": "2026-11-21T07:09:24+09:00",
+        "attempted_at": "2026-12-03T09:06:32+09:00",
+        "confirmed_at": "2026-12-03T09:06:17+09:00",
         "reason": null,
-        "note": "ラデュレ公式「今月のアフタヌーンティー」で確認。アフタヌーンティーページに店舗名の明記はないが、公式店舗一覧で首都圏のサロン・ド・テは日比谷店のみ。料金は2名様分の表記",
+        "note": "ラデュレ公式「今月のアフタヌーンティー」と各プランページで再確認。料金は2名様の表記のみ（1名あたりの記載なし）のためprice_yenはnull。ページ本文に年の記載がないため日付はtime_noteに記載。",
         "urls": [
           "https://www.laduree.jp/view/page/afternoontea",
           "https://www.laduree.jp/view/page/christmas_afternoontea2026",
-          "https://www.laduree.jp/view/page/holychristmas_afternoontea2026",
-          "https://www.laduree.jp/view/page/shoplist"
+          "https://www.laduree.jp/view/page/holychristmas_afternoontea2026"
         ]
       },
       "c69": {
