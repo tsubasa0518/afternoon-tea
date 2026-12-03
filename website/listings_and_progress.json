@@ -635,211 +635,6 @@
       "category_price_yen": 8625
     },
     {
-      "id": "c89",
-      "candidate_no": 89,
-      "origin": "list",
-      "name": "CAFÉ DIOR by Anne-Sophie Pic Ginza",
-      "hotel_name": null,
-      "area_no": 2,
-      "genre": "カフェ／スイーツ",
-      "address": "東京都中央区銀座6-10-1 ハウスオブディオールギンザ4F",
-      "station": "銀座駅／東銀座駅／新橋駅",
-      "source_site": "TableCheck",
-      "info_url": "https://www.tablecheck.com/ja/cafe-dior-by-anne-sophie-pic-ginza",
-      "plans": [
-        {
-          "plan_name": "L’INSTANT COUTURE アフタヌーンティーセット",
-          "source_url": "https://www.tablecheck.com/ja/cafe-dior-by-anne-sophie-pic-ginza",
-          "checked_at": "2026-11-21T07:22:22+09:00",
-          "price_yen": null,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "¥20,900（税込）の表示。人数単位の記載なし。偶数人数でのご用意（1名・3名は不可）。シャンパーニュ追加は1グラス3,500円",
-          "time_note": "予約可能時間14:00〜18:00、ドリンクは90分制フリーフロー",
-          "menu": "セットのドリンクはコーヒー類（エスプレッソ、ラテ、カプチーノなど）とDior Tea 3種類から選択、90分制のフリーフロー",
-          "cc": null
-        }
-      ],
-      "category": "unknown",
-      "category_price_yen": null
-    },
-    {
-      "id": "c90",
-      "candidate_no": 90,
-      "origin": "list",
-      "name": "BVLGARI GINZA CAFÉ",
-      "hotel_name": null,
-      "area_no": 2,
-      "genre": "カフェ／アフタヌーンティー",
-      "address": "東京都中央区銀座2-7-12",
-      "station": "銀座一丁目駅／銀座駅／東銀座駅",
-      "source_site": "TableCheck",
-      "info_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
-      "plans": [
-        {
-          "plan_name": "ギンザ カフェ フェスティブ アフタヌーンティー / スイーツ",
-          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
-          "checked_at": "2026-11-21T07:22:42+09:00",
-          "price_yen": 12500,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "税サ込",
-          "time_note": null,
-          "menu": "ミシュラン3つ星シェフ ニコ・ロミート監修。ブルガリ銀座タワーで作るスイーツとセイボリー",
-          "cc": null
-        },
-        {
-          "plan_name": "ギンザ カフェ フェスティブ テイスト・オブ・アフタヌーンティー / スイーツ",
-          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
-          "checked_at": "2026-11-21T07:22:42+09:00",
-          "price_yen": 9500,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "税サ込",
-          "time_note": null,
-          "menu": "ミシュラン3つ星シェフ ニコ・ロミート監修。ブルガリ銀座タワーで作るスイーツとセイボリー",
-          "cc": null
-        },
-        {
-          "plan_name": "ギンザ カフェ アフタヌーンティー / スイーツ",
-          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
-          "checked_at": "2026-11-21T07:22:42+09:00",
-          "price_yen": 12500,
-          "discount_price_yen": null,
-          "start": "2027-01-02",
-          "end": null,
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "税サ込",
-          "time_note": null,
-          "menu": "ミシュラン3つ星シェフ ニコ・ロミート監修。ブルガリ銀座タワーで作るスイーツとセイボリー",
-          "cc": null
-        },
-        {
-          "plan_name": "ギンザ カフェ テイスト・オブ・アフタヌーンティー / セイボリー",
-          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
-          "checked_at": "2026-11-21T07:22:42+09:00",
-          "price_yen": 9500,
-          "discount_price_yen": null,
-          "start": "2027-01-02",
-          "end": null,
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "税サ込",
-          "time_note": "12:00〜",
-          "menu": "ミシュラン3つ星シェフ ニコ・ロミート監修。ブルガリ銀座タワーで作るスイーツとセイボリー",
-          "cc": null
-        }
-      ],
-      "category": "lux",
-      "category_price_yen": 9500
-    },
-    {
-      "id": "x-ffd6bf5b02",
-      "candidate_no": null,
-      "origin": "explore",
-      "name": "ROSSINI TERRACE（東京會舘）",
-      "hotel_name": null,
-      "area_no": 1,
-      "genre": "オールデイダイニング",
-      "address": "東京都千代田区丸の内3-2-1 1F",
-      "station": "二重橋前駅／東京駅／有楽町駅",
-      "source_site": "公式サイト",
-      "info_url": "https://www.kaikan.co.jp/restaurant/rossini-terrace/",
-      "plans": [
-        {
-          "plan_name": "白雪に実る果実のプレミアムアフタヌーンティーセット",
-          "source_url": "https://www.kaikan.co.jp/restaurant/rossini-terrace/menu/afternoon_tea_set.html",
-          "checked_at": "2026-11-21T07:24:28+09:00",
-          "price_yen": 5500,
-          "discount_price_yen": null,
-          "start": "2026-12-26",
-          "end": "2027-02-28",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "税込・サービス料別（15%）。グラスシャンパーニュ付き8,800円。予約制。1/2〜4の利用は12/28までの要予約",
-          "time_note": "14:30〜16:30、2時間制（ドリンクは90分制）",
-          "menu": "白雪のもちもちロール～フランボワーズ～、ホワイトシュー、レアチーズケーキ、温州みかんのホワイトチョコムース、雪の贈り物ショートケーキ、リンゴとノンアルコールスパークリングワインのヴェリーヌ、柚子香る雪だるまギモーブ、金柑コンポートのフロマージュブラン、フォア・グラ入りチキンのブルテ、コーングリッツバンズのパストラミバーガー、スコーン2種（プレーン・ホワイトバニラチョコチップ）、フルーツジャム・クロテッドクリーム、紅茶またはコーヒー",
-          "cc": null
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 5500
-    },
-    {
-      "id": "x-1252d0968c",
-      "candidate_no": null,
-      "origin": "explore",
-      "name": "真不同 HONG KONG TEA ROOM 1946",
-      "hotel_name": null,
-      "area_no": 1,
-      "genre": "カフェ",
-      "address": "東京都千代田区丸の内1-5-1 新丸の内ビルディング B1F",
-      "station": "東京駅／二重橋前駅",
-      "source_site": "AutoReserve",
-      "info_url": "https://autoreserve.com/ja/restaurants/tkCuHTVpR8c9hYHkXtyz",
-      "plans": [
-        {
-          "plan_name": "秋の恵みを味わう香港スタイルのオータムアフタヌーンティーコース",
-          "source_url": "https://autoreserve.com/ja/restaurants/tkCuHTVpR8c9hYHkXtyz",
-          "checked_at": "2026-11-21T07:25:07+09:00",
-          "price_yen": 4600,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "ドリンクは一人ずつプランを選択。平日（月〜木）は+550円で2.5時間に延長可",
-          "time_note": "2時間制",
-          "menu": "手作り点心、エッグタルト、香港スイーツ。英国ブランド バーレイの茶器で提供",
-          "cc": "hk"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 4600
-    },
-    {
-      "id": "x-0afc0f63c5",
-      "candidate_no": null,
-      "origin": "explore",
-      "name": "LE CHOCOLAT ALAIN DUCASSE 東京工房",
-      "hotel_name": null,
-      "area_no": 1,
-      "genre": "デザートサロン",
-      "address": null,
-      "station": "三越前駅",
-      "source_site": "公式サイト",
-      "info_url": "https://lechocolat-alainducasse.jp/le-gouter",
-      "plans": [
-        {
-          "plan_name": "Le goûter（ル・グテ）ショコラ尽くしのアフタヌーンティーセット",
-          "source_url": "https://lechocolat-alainducasse.jp/le-gouter",
-          "checked_at": "2026-11-21T07:26:09+09:00",
-          "price_yen": 6300,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "税込。平日6,300円、土日祝日6,800円。ハーフボトルのシャンパーニュ付き+4,400円。予約限定（電話は前日12:00まで）",
-          "time_note": null,
-          "menu": "10種のクリエイション（メニュー例：フイユテ・ショコラ・ピスターシュ、パリ・ブレスト・ノワゼット、ビスキュイ・キャラメル・ノワゼット、ケーク・ショコラ・ココ、サブレ・マロン・ミルティーユ、クルスティアン・ショコラ・ヴァニーユ、ティラミス・ショコラ・カフェ、パン・ペルデュ・ショコラ、ショコラ3種）と紅茶・フレーバーティーまたはコーヒーのフリーフロー",
-          "cc": null
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6300
-    },
-    {
       "id": "c15",
       "candidate_no": 15,
       "origin": "list",
@@ -4523,10 +4318,250 @@
           "cc": null
         }
       ]
+    },
+    {
+      "id": "c89",
+      "candidate_no": 89,
+      "origin": "list",
+      "name": "CAFÉ DIOR by Anne-Sophie Pic Ginza",
+      "hotel_name": null,
+      "area_no": 2,
+      "genre": "カフェ／スイーツ",
+      "address": "東京都中央区銀座6-10-1 ハウスオブディオールギンザ4F",
+      "station": "銀座駅",
+      "source_site": "TableCheck",
+      "info_url": "https://www.tablecheck.com/ja/cafe-dior-by-anne-sophie-pic-ginza",
+      "plans": [
+        {
+          "plan_name": "L’INSTANT COUTURE アフタヌーンティーセット",
+          "source_url": "https://www.tablecheck.com/ja/cafe-dior-by-anne-sophie-pic-ginza",
+          "checked_at": "2026-12-03T09:08:57+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "表示価格 ¥20,900 税込（人数単位の記載なし）。シャンパーニュ追加は1グラス3,500円",
+          "time_note": "予約時間は14時〜18時に限定。偶数人数でのご用意（1名・3名不可）。数量限定",
+          "menu": "ドリンクはコーヒー類（エスプレッソ、ラテ、カプチーノなど）とDior Tea 3種類から選択、90分制フリーフロー",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "c90",
+      "candidate_no": 90,
+      "origin": "list",
+      "name": "BVLGARI GINZA CAFÉ",
+      "hotel_name": null,
+      "area_no": 2,
+      "genre": "カフェ／アフタヌーンティー",
+      "address": "東京都中央区銀座2-7-12",
+      "station": "銀座一丁目駅／銀座駅",
+      "source_site": "TableCheck",
+      "info_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
+      "plans": [
+        {
+          "plan_name": "ギンザ カフェ フェスティブ アフタヌーンティー / スイーツ",
+          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
+          "checked_at": "2026-12-03T09:09:15+09:00",
+          "price_yen": 12500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税サ込",
+          "time_note": "フェスティブシーズン期間限定（期間の記載なし）",
+          "menu": "ニコ・ロミート監修。フェスティブシーズンの期間限定アフタヌーンティー（スイーツ中心）",
+          "cc": null
+        },
+        {
+          "plan_name": "ギンザ カフェ アフタヌーンティー / スイーツ",
+          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
+          "checked_at": "2026-12-03T09:09:15+09:00",
+          "price_yen": 12500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税サ込",
+          "time_note": "1月2日（土）～（年の記載なし）",
+          "menu": "ニコ・ロミート監修。イタリアの味を現代的に表現したスイーツとセイボリー",
+          "cc": null
+        },
+        {
+          "plan_name": "12:00～ ギンザ カフェ アフタヌーンティー / セイボリー",
+          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
+          "checked_at": "2026-12-03T09:09:15+09:00",
+          "price_yen": 12500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税サ込",
+          "time_note": "12:00～、1月2日（土）～（年の記載なし）",
+          "menu": "ニコ・ロミート監修。イタリアの味を現代的に表現したスイーツとセイボリー",
+          "cc": null
+        },
+        {
+          "plan_name": "ギンザ カフェ テイスト・オブ・アフタヌーンティー / セイボリー",
+          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
+          "checked_at": "2026-12-03T09:09:15+09:00",
+          "price_yen": 9500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税サ込",
+          "time_note": "12:00～、1月2日（土）～（年の記載なし）",
+          "menu": "ニコ・ロミート監修。イタリアの味を現代的に表現したスイーツとセイボリー",
+          "cc": null
+        },
+        {
+          "plan_name": "ギンザ カフェ フェスティブ テイスト・オブ・アフタヌーンティー / スイーツ",
+          "source_url": "https://www.tablecheck.com/ja/bvlgari-ginza",
+          "checked_at": "2026-11-21T07:22:42+09:00",
+          "price_yen": 9500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税サ込",
+          "time_note": null,
+          "menu": "ミシュラン3つ星シェフ ニコ・ロミート監修。ブルガリ銀座タワーで作るスイーツとセイボリー",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "x-ffd6bf5b02",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "ROSSINI TERRACE（東京會舘）",
+      "hotel_name": null,
+      "area_no": 1,
+      "genre": "オールデイダイニング",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.kaikan.co.jp/restaurant/rossini-terrace/menu/afternoon_tea_set.html",
+      "plans": [
+        {
+          "plan_name": "白雪のクリスマスアフタヌーンティーセット",
+          "source_url": "https://www.kaikan.co.jp/restaurant/rossini-terrace/menu/afternoon_tea_set.html",
+          "checked_at": "2026-12-03T09:10:11+09:00",
+          "price_yen": 5500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料別（15%）。グラスシャンパン付き￥8,800",
+          "time_note": "【期間】12月1日（火）～12月25日（金）（年の記載なし）。2時間制（ドリンク90分制）",
+          "menu": "白雪のもちもちロール ～フランボワーズ～、トナカイのホワイトシュー、クリスマスツリーのレアチーズ、温州みかんのホワイトチョコレートムース、雪の贈り物 ショートケーキ、りんごとスパークリングワイン（ノンアルコール）のヴェリーヌ ～ジンジャーマンを添えて～、柚子香る 雪だるまギモーブ、フォワ・グラ入りチキンのブルテ、金柑コンポートのフロマージュブラン、コーングリッツバンズのパストラミバーガー、スコーン2種（プレーン／ホワイトバニラチョコチップ）、フルーツジャム・クロテッドクリーム／紅茶・コーヒーはメニューから選択",
+          "cc": null
+        },
+        {
+          "plan_name": "白雪に実る果実のプレミアムアフタヌーンティーセット",
+          "source_url": "https://www.kaikan.co.jp/restaurant/rossini-terrace/menu/afternoon_tea_set.html",
+          "checked_at": "2026-12-03T09:10:11+09:00",
+          "price_yen": 5500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料別（15%）。グラスシャンパーニュ付き￥8,800",
+          "time_note": "【期間】12月26日(土)～2月28日(日)（年の記載なし）。14:30～16:30、ご予約制、2時間制（ドリンク90分制）。1/2～4の利用は12/28までの要予約",
+          "menu": "白雪のもちもちロール～フランボワーズ～、ホワイトシュー、レアチーズケーキ、温州みかんのホワイトチョコムース、雪の贈り物ショートケーキ、リンゴとノンアルコールスパークリングワインのヴェリーヌ、柚子香る雪だるまギモーブ、金柑コンポートのフロマージュブラン、フォア・グラ入りチキンのブルテ、コーングリッツバンズのパストラミバーガー、スコーン2種（プレーン・ホワイトバニラチョコチップ）、フルーツジャム・クロテッドクリーム／紅茶・コーヒーはメニューから選択",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "x-1252d0968c",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "真不同 HONG KONG TEA ROOM 1946",
+      "hotel_name": null,
+      "area_no": 1,
+      "genre": "カフェ",
+      "address": "東京都千代田区丸の内1-5-1 新丸の内ビルディング B1F",
+      "station": "東京駅",
+      "source_site": "AutoReserve",
+      "info_url": "https://autoreserve.com/ja/restaurants/tkCuHTVpR8c9hYHkXtyz",
+      "plans": [
+        {
+          "plan_name": "秋の恵みを味わう香港スタイルのオータムアフタヌーンティーコース",
+          "source_url": "https://autoreserve.com/ja/restaurants/tkCuHTVpR8c9hYHkXtyz",
+          "checked_at": "2026-12-03T09:10:33+09:00",
+          "price_yen": 4600,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "JPY 4,600（ドリンクは一人ずつプランを選択）",
+          "time_note": "期間の記載なし（秋の季節メニューとして掲載）。平日（月～木）は+550円で2時間→2.5時間に延長可",
+          "menu": "自慢の手作り点心、エッグタルト、香港スイーツを英国ブランド バーレイの茶器で提供",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "x-0afc0f63c5",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "LE CHOCOLAT ALAIN DUCASSE 東京工房",
+      "hotel_name": null,
+      "area_no": 1,
+      "genre": "デザートサロン",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://lechocolat-alainducasse.jp/le-gouter",
+      "plans": [
+        {
+          "plan_name": "ル・グテ・ド・ノエル（平日）",
+          "source_url": "https://lechocolat-alainducasse.jp/le-gouter",
+          "checked_at": "2026-12-03T09:10:57+09:00",
+          "price_yen": 6500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "税込。ハーフボトルのシャンパーニュ付き+¥4,400",
+          "time_note": "期間 11月26日～12月30日（年の記載なし）。東京工房のル・サロン限定・予約限定",
+          "menu": "約12種のクリエイションとお好みのドリンク：ビュシェット・ショコラ・フランボワーズ、タルト・ショコラ・アグリュム、フォレ・ノワール、サブレ・ノワゼット＆ピスターシュ、ブリオッシュ・ア・オランジュ、シュトーレン、トリュフ・マング・ココ、クープ・マロン・オランジュ、ショコラ・オ・エピス、プレッゼル・オ・フロマージュ、ノエル限定ショコラ3種／紅茶・フレーバーティー・コーヒーのフリーフロー",
+          "cc": null
+        },
+        {
+          "plan_name": "ル・グテ・ド・ノエル（土日祝日）",
+          "source_url": "https://lechocolat-alainducasse.jp/le-gouter",
+          "checked_at": "2026-12-03T09:10:57+09:00",
+          "price_yen": 7000,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": false,
+          "weekend_available": true,
+          "price_note": "税込。ハーフボトルのシャンパーニュ付き+¥4,400",
+          "time_note": "期間 11月26日～12月30日（年の記載なし）。東京工房のル・サロン限定・予約限定",
+          "menu": "平日と同内容（約12種のクリエイション：ビュシェット・ショコラ・フランボワーズ、フォレ・ノワール、シュトーレン、ノエル限定ショコラ3種 ほか）／紅茶・フレーバーティー・コーヒーのフリーフロー",
+          "cc": null
+        }
+      ]
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:08:51+09:00",
+    "updated_at": "2026-12-03T09:11:27+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -4553,13 +4588,11 @@
         "area_no": 1,
         "genre": "オールデイダイニング",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:24:50+09:00",
-        "confirmed_at": "2026-11-21T07:24:28+09:00",
+        "attempted_at": "2026-12-03T09:10:27+09:00",
+        "confirmed_at": "2026-12-03T09:10:11+09:00",
         "reason": null,
-        "note": "東京會舘公式のRossini Terraceメニューページで再確認",
+        "note": "東京會舘公式ロッシニテラスのアフタヌーンティーセットページで再確認。クリスマス版（12/1～12/25）を新規確認。アフタヌーンティーの期間表記に年の記載なし。",
         "urls": [
-          "https://www.kaikan.co.jp/restaurant/rossini-terrace/",
-          "https://www.kaikan.co.jp/restaurant/rossini-terrace/menu/afternoon_tea_set2611.html",
           "https://www.kaikan.co.jp/restaurant/rossini-terrace/menu/afternoon_tea_set.html"
         ]
       },
@@ -4715,10 +4748,10 @@
         "area_no": 1,
         "genre": "カフェ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:25:16+09:00",
-        "confirmed_at": "2026-11-21T07:25:07+09:00",
+        "attempted_at": "2026-12-03T09:10:53+09:00",
+        "confirmed_at": "2026-12-03T09:10:33+09:00",
         "reason": null,
-        "note": "AutoReserveの店舗ページのコースで再確認（提供期間の日付記載なし）",
+        "note": "AutoReserveの店舗ページのコース一覧で再確認。秋のアフタヌーンティーが期間表記なしで引き続き掲載（冬・クリスマスのプランは掲載なし）。",
         "urls": [
           "https://autoreserve.com/ja/restaurants/tkCuHTVpR8c9hYHkXtyz"
         ]
@@ -4731,13 +4764,12 @@
         "area_no": 1,
         "genre": "デザートサロン",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:26:27+09:00",
-        "confirmed_at": "2026-11-21T07:26:09+09:00",
+        "attempted_at": "2026-12-03T09:11:09+09:00",
+        "confirmed_at": "2026-12-03T09:10:57+09:00",
         "reason": null,
-        "note": "公式サイトの「ル・グテ」ページで再確認（提供期間の記載なし）",
+        "note": "公式「LE GOÛTER」ページで再確認。現在はクリスマス版「ル・グテ・ド・ノエル」（期間11月26日～12月30日、年の記載なし）を掲載。東京工房のル・サロン限定・予約限定。",
         "urls": [
-          "https://lechocolat-alainducasse.jp/le-gouter",
-          "https://lechocolat-alainducasse.jp/"
+          "https://lechocolat-alainducasse.jp/le-gouter"
         ]
       },
       "x-45b69b54ac": {
@@ -4831,14 +4863,11 @@
         "area_no": 1,
         "genre": null,
         "status": "failed",
-        "attempted_at": "2026-12-02T00:40:01+09:00",
+        "attempted_at": "2026-12-03T09:10:49+09:00",
         "confirmed_at": "2026-11-07T18:26:22+09:00",
         "reason": "robots_txt_unavailable",
-        "note": "公式サイトはrobots.txt確認不能、TableCheckは予約系URLとして開かず、前回出典の一休は今回robots.txtで拒否",
-        "urls": [
-          "https://hamacho-hotel.jp/",
-          "https://www.tablecheck.com/ja/session-hamacho"
-        ]
+        "note": "ホテル公式（hamacho-hotel.jp）はrobots.txt確認不能、TableCheck店舗ページ（session-hamacho）は読み取りツールがURL判定で拒否、一休・食べログは取得不能。公開検索でも他の現行プランページは見つからず",
+        "urls": []
       },
       "c68": {
         "key": "c68",
@@ -5210,14 +5239,14 @@
         "hotel_name": null,
         "area_no": 4,
         "genre": null,
-        "status": "failed",
-        "attempted_at": "2026-12-02T00:53:27+09:00",
+        "status": "no_at_found",
+        "attempted_at": "2026-12-03T09:09:39+09:00",
         "confirmed_at": "2026-11-07T18:28:47+09:00",
-        "reason": "robots_txt_refused",
-        "note": "前回出典の一休は今回robots.txt拒否、公式サイトはrobots.txt確認不能。公開検索では2026年のブリュワーズでのアフタヌーンティーを示すページは見つからず（同館のクリスマス・アフタヌーンティーはアトリウムラウンジで確認）",
+        "reason": null,
+        "note": "ホテル公式のブリュワーズ紹介ページとTableCheck店舗ページ（メニュー欄はメッセージプレート・ケーキのみ）にアフタヌーンティーのプラン記載なし。公式アフタヌーンティー特集ページはアクセスチャレンジで読めず。同館のクリスマス・アフタヌーンティーはアトリウムラウンジの企画（提供なしとは断定しない）",
         "urls": [
-          "https://restaurant.ikyu.com/122872/plan12874649",
-          "https://www.anaintercontinental-tokyo.jp/restaurant/atrium-lounge/"
+          "https://anaintercontinental-tokyo.jp/dine/brewers-coffee-bar/",
+          "https://www.tablecheck.com/ja/anaintercontinentaltokyo-brewers-coffee-bar"
         ]
       },
       "c24": {
@@ -5404,13 +5433,14 @@
         "hotel_name": null,
         "area_no": 6,
         "genre": null,
-        "status": "failed",
-        "attempted_at": "2026-12-02T00:55:43+09:00",
+        "status": "general_only",
+        "attempted_at": "2026-12-03T09:10:19+09:00",
         "confirmed_at": "2026-11-07T18:29:24+09:00",
-        "reason": "robots_txt_refused",
-        "note": "前回出典の一休は今回robots.txt拒否、食べログ・OZmallはHTTP 403。前回のコラボプランは2026年11月23日までとの記事あり、現行プランは未確認",
+        "reason": null,
+        "note": "Rettyの店舗ページで「本格アフタヌーンティーと香り高い紅茶を堪能できる広々カフェ」の紹介と口コミのみ確認。メニュー欄はドリンクのみでプラン・料金・期間の記載なし。公式サイトは見つからず、前回のコラボプランは11月23日までとの検索情報あり",
         "urls": [
-          "https://restaurant.ikyu.com/109753/review/"
+          "https://retty.me/area/PRE13/ARE1/SUB112/100001399375/",
+          "https://retty.me/area/PRE13/ARE1/SUB112/100001399375/menu/"
         ]
       },
       "c16": {
@@ -5569,13 +5599,11 @@
         "area_no": 7,
         "genre": null,
         "status": "failed",
-        "attempted_at": "2026-12-02T01:03:57+09:00",
+        "attempted_at": "2026-12-03T09:11:27+09:00",
         "confirmed_at": "2026-11-07T18:29:56+09:00",
-        "reason": "robots_txt_refused",
-        "note": "検索結果は一休・OZmall・Rettyのみで、一休はrobots.txt拒否、OZmallはHTTP 403。現行プランは未確認",
-        "urls": [
-          "https://restaurant.ikyu.com/110056/menus"
-        ]
+        "reason": "no_readable_public_source",
+        "note": "公開検索の結果は一休・OZmall・食べログのみ（いずれも取得不能）。fashion-press地図ページはrobots.txtで不可、savorjapanはHTTP 404。公式サイト・TableCheckは見つからず。検索要約では薪火グリル料理の店とされる（未確認）",
+        "urls": []
       },
       "x-b3f4f0f2ce": {
         "key": "x-b3f4f0f2ce",
@@ -6623,10 +6651,10 @@
         "area_no": 2,
         "genre": "カフェ／スイーツ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:22:40+09:00",
-        "confirmed_at": "2026-11-21T07:22:22+09:00",
+        "attempted_at": "2026-12-03T09:09:07+09:00",
+        "confirmed_at": "2026-12-03T09:08:57+09:00",
         "reason": null,
-        "note": "TableCheckの店舗ページでアフタヌーンティーセットを確認。料金表示の人数単位は記載なし",
+        "note": "TableCheckの店舗ページのメニュー欄で再確認。表示価格¥20,900（税込）が1名分か2名分かの記載がない（偶数人数でのご用意）ためprice_yenはnull。",
         "urls": [
           "https://www.tablecheck.com/ja/cafe-dior-by-anne-sophie-pic-ginza"
         ]
@@ -6639,12 +6667,14 @@
         "area_no": 2,
         "genre": "カフェ／アフタヌーンティー",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:23:03+09:00",
-        "confirmed_at": "2026-11-21T07:22:42+09:00",
+        "attempted_at": "2026-12-03T09:09:55+09:00",
+        "confirmed_at": "2026-12-03T09:09:15+09:00",
         "reason": null,
-        "note": "TableCheckの店舗ページでブルガリ ギンザ カフェのアフタヌーンティーを確認（会場の主ジャンルは候補リストのカフェ／アフタヌーンティーに従う）。フェスティブ版は期間の日付表示なし、通常版は1月2日（土）〜の表示",
+        "note": "TableCheck店舗ページのメニュー・特集欄と公式Festive Seasonページで再確認。フェスティブ テイスト・オブ・アフタヌーンティーは「表示を増やす」の折りたたみ内で今回読めず（前回情報を保持）。1月2日(土)～の表記に年なし。",
         "urls": [
-          "https://www.tablecheck.com/ja/bvlgari-ginza"
+          "https://www.tablecheck.com/ja/bvlgari-ginza",
+          "https://www.bulgarihotels.com/ja-JP/tokyo-ginza-bar-cafe/Festive-Season",
+          "https://www.bulgarihotels.com/ja-JP/tokyo-ginza-bar-cafe/ginza-cafe"
         ]
       },
       "x-1bad7c2514": {
