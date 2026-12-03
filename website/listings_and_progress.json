@@ -91,35 +91,6 @@
     },
     {
       "address": null,
-      "station": "新橋駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "平日オータムアフタヌーンティー【9/15～12/14】＋ウェルカムドリンク付きカフェフリー",
-          "price_yen": 3850,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:28:22+09:00",
-          "source_url": "https://restaurant.ikyu.com/151824/plan12826471"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 3850,
-      "name": "YOTEL Tokyo Ginza / KOMYUNITI YOTEL東京銀座",
-      "hotel_name": null,
-      "area_no": 3,
-      "id": "x-3173d559a7",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
       "station": "虎ノ門ヒルズ駅",
       "source_site": "一休.com",
       "plans": [
@@ -492,33 +463,6 @@
       "source_site": "一休.com",
       "plans": [
         {
-          "plan_name": "「夜カフェ」夕ざりのアフターヌーンセット 料理と甘味 全13品＋飲物お替り自由（2時間制・テーブル席）",
-          "price_yen": 5500,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:30:30+09:00",
-          "source_url": "https://restaurant.ikyu.com/102572/plan12631502"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 5500,
-      "name": "茶洒 金田中",
-      "hotel_name": null,
-      "area_no": 8,
-      "id": "x-63d80a6515",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "表参道駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
           "plan_name": "【アフターヌーンティーコース】本格スコーンと自家製スイーツなど全9品 ＋カフェフリー",
           "price_yen": 3400,
           "price_note": "税サ込（1人あたり）",
@@ -689,88 +633,6 @@
       ],
       "category": "hotel",
       "category_price_yen": 8000
-    },
-    {
-      "id": "c81",
-      "candidate_no": 81,
-      "origin": "list",
-      "name": "サラベス 表参道店",
-      "hotel_name": null,
-      "area_no": 8,
-      "genre": "カフェ、アメリカ料理",
-      "address": "東京都港区北青山三丁目8番15号 GREEN TERRACE 表参道2階",
-      "station": "表参道駅",
-      "source_site": "公式サイト",
-      "info_url": "https://sarabethsrestaurants.jp/location/omotesando/",
-      "plans": [
-        {
-          "plan_name": "アフタヌーンセット 3段 乾杯スパークリングワイン付",
-          "source_url": "https://sarabethsrestaurants.jp/news/ja/5089",
-          "checked_at": "2026-11-21T07:17:16+09:00",
-          "price_yen": 3990,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "price_note": "税サ込。平日限定。2時間制（紅茶・コーヒーのフリーフローは90分でラストオーダー）",
-          "time_note": "ランチ・ティータイム",
-          "menu": "3段のティースタンドにホームメイドのサンドウィッチ、スコーン、ビスケット、クッキー、ケーキ、旬のフルーツなど。コーヒーとHarney & Sonsの紅茶5〜6種類のフリーフロー、乾杯スパークリングワイン",
-          "cc": null
-        },
-        {
-          "plan_name": "夜アフタヌーンセット3段 乾杯スパークリング＆サイドディッシュ付",
-          "source_url": "https://sarabethsrestaurants.jp/news/ja/5089",
-          "checked_at": "2026-11-21T07:17:16+09:00",
-          "price_yen": 4777,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "price_note": "税サ込。平日限定。2時間制",
-          "time_note": "ディナータイム",
-          "menu": "3段のアフタヌーンセットに、別皿で「トリュフフレンチフライ」「フライドチキン」「ワカモレ＆チップス」から1品、乾杯スパークリング、コーヒー・紅茶のフリーフロー",
-          "cc": null
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 3990
-    },
-    {
-      "id": "c84",
-      "candidate_no": 84,
-      "origin": "list",
-      "name": "Minimal The Specialty 麻布台ヒルズ",
-      "hotel_name": null,
-      "area_no": 5,
-      "genre": "チョコレート、カフェ、スイーツ",
-      "address": "東京都港区虎ノ門5-8-1 麻布台ヒルズ ガーデンプラザA 2F",
-      "station": "神谷町駅",
-      "source_site": "AutoReserve",
-      "info_url": "https://autoreserve.com/ja/restaurants/ZbqLFXmiT6SyqGFYgQgt",
-      "plans": [
-        {
-          "plan_name": "【10～11月】Minimal チョコレートアフタヌーンティー vol.12",
-          "source_url": "https://autoreserve.com/ja/restaurants/ZbqLFXmiT6SyqGFYgQgt",
-          "checked_at": "2026-11-21T07:19:16+09:00",
-          "price_yen": 7900,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "1名。90分制。予約は2日前9:00締切",
-          "time_note": "90分制（時間ごとに一斉スタート）",
-          "menu": "茨城県笠間の和栗とチョコレートを楽しむ秋限定のアフタヌーンティー。スペシャルデザートの和栗のモンブラングラスパフェ（チョコレートアイス、栗ペースト、フィアンティーヌ）、三段のティースタンドに秋の味覚を取り入れたスイーツとセイボリー",
-          "cc": null,
-          "season": [
-            "season"
-          ]
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 7900
     },
     {
       "id": "c85",
@@ -4530,10 +4392,115 @@
           "cc": null
         }
       ]
+    },
+    {
+      "id": "x-3173d559a7",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "YOTEL Tokyo Ginza / KOMYUNITI YOTEL東京銀座",
+      "hotel_name": null,
+      "area_no": 3,
+      "genre": "オールデイダイニング",
+      "address": "東京都港区新橋1-7-7",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.komyunititokyo.com/winter-afternoon-tea",
+      "plans": [
+        {
+          "plan_name": "冬のアフタヌーンティー",
+          "source_url": "https://www.komyunititokyo.com/winter-afternoon-tea",
+          "checked_at": "2026-12-03T09:06:36+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": "2026-12-15",
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "料金はページに記載なし",
+          "time_note": "開始時間14:00・14:30・15:00から選択。フリードリンク120分制（L.O.終了30分前）。平日プラン・土日祝プランあり",
+          "menu": "スイーツ：イチゴのティラミス、いちじくの赤ワイン煮、フィナンシェ ショコラ、マカロン フランボワーズ。セイボリー：金柑コンフィチュールとモッツァレラチーズのサンドイッチ、プレゼントボックスに見立てたラタトゥイユのムース、あん肝のブリーニ ミョウガと土佐酢のジュレ、カボチャとクリームチーズのタルト、国産牛サーロインのローストビーフ。スコーン。コーヒー・紅茶フリー（Sumik Teaの季節の紅茶など）",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "c81",
+      "candidate_no": 81,
+      "origin": "list",
+      "name": "サラベス 表参道店",
+      "hotel_name": null,
+      "area_no": 8,
+      "genre": "カフェ、アメリカ料理",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://sarabethsrestaurants.jp/news/ja/5089",
+      "plans": [
+        {
+          "plan_name": "アフタヌーンセット 3段 乾杯スパークリングワイン付",
+          "source_url": "https://sarabethsrestaurants.jp/news/ja/5089",
+          "checked_at": "2026-12-03T09:07:03+09:00",
+          "price_yen": 3990,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "税サ込",
+          "time_note": "平日限定、ランチ・ティータイム。お席2時間制（紅茶・コーヒーのフリーフローは90分でL.O.）",
+          "menu": "3段のティースタンド：ホームメイドのサンドウィッチ、スコーン、ビスケット、クッキー、ケーキ、旬のフルーツなど／乾杯スパークリングワイン／コーヒーとHarney & Sonsの紅茶5〜6種類のフリーフロー",
+          "cc": null
+        },
+        {
+          "plan_name": "夜アフタヌーンセット3段 乾杯スパークリング＆サイドディッシュ付",
+          "source_url": "https://sarabethsrestaurants.jp/news/ja/5089",
+          "checked_at": "2026-12-03T09:07:03+09:00",
+          "price_yen": 4777,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "税サ込",
+          "time_note": "平日限定、ディナータイム。お席2時間制",
+          "menu": "3段のアフタヌーンセット＋乾杯スパークリング＋サイドディッシュ1品（トリュフフレンチフライ／フライドチキン／ワカモレ＆チップスから選択）",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "c84",
+      "candidate_no": 84,
+      "origin": "list",
+      "name": "Minimal The Specialty 麻布台ヒルズ",
+      "hotel_name": null,
+      "area_no": 5,
+      "genre": "チョコレート、カフェ、スイーツ",
+      "address": "東京都港区虎ノ門5-8-1 麻布台ヒルズ ガーデンプラザA 2F",
+      "station": "神谷町駅",
+      "source_site": "AutoReserve",
+      "info_url": "https://autoreserve.com/ja/restaurants/ZbqLFXmiT6SyqGFYgQgt",
+      "plans": [
+        {
+          "plan_name": "【12月】Minimal チョコレートアフタヌーンティー vol.13",
+          "source_url": "https://autoreserve.com/ja/restaurants/ZbqLFXmiT6SyqGFYgQgt",
+          "checked_at": "2026-12-03T09:07:24+09:00",
+          "price_yen": 7900,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "JPY 7,900",
+          "time_note": "12月の提供（年の記載なし）。90分制・時間ごとの一斉スタート",
+          "menu": "スペシャルデザート「チョコレートオペラ」（5つのパーツを9層に重ねたもの）、苺やピスタチオを使ったスイーツ、チョコレートをソースに取り入れたローストビーフやナチョスなどのセイボリー、産地や製法の異なるチョコレートの食べ比べ",
+          "cc": null
+        }
+      ]
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:06:48+09:00",
+    "updated_at": "2026-12-03T09:07:35+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -5071,14 +5038,16 @@
         "name": "YOTEL Tokyo Ginza / KOMYUNITI YOTEL東京銀座",
         "hotel_name": null,
         "area_no": 3,
-        "genre": null,
-        "status": "failed",
-        "attempted_at": "2026-12-02T00:49:44+09:00",
-        "confirmed_at": "2026-11-07T18:28:22+09:00",
-        "reason": "robots_txt_refused",
-        "note": "検索結果で現行（12月）のプランを示す公開ページは一休・OZmallのみで、今回はいずれも取得不能",
+        "genre": "オールデイダイニング",
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-03T09:06:55+09:00",
+        "confirmed_at": "2026-12-03T09:06:36+09:00",
+        "reason": null,
+        "note": "KOMYUNITI公式サイトの冬のアフタヌーンティーページ（2026年12月15日開始）で内容を確認。料金・終了日は記載なし。オータム（10/1〜12/14、年表記なし）は年が不明のため保存せず",
         "urls": [
-          "https://restaurant.ikyu.com/151824/teatime"
+          "https://www.komyunititokyo.com/winter-afternoon-tea",
+          "https://www.komyunititokyo.com/",
+          "https://www.komyunititokyo.com/afternoontea"
         ]
       },
       "x-d45c9bc461": {
@@ -5686,13 +5655,15 @@
         "name": "茶洒 金田中",
         "hotel_name": null,
         "area_no": 8,
-        "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:30:30+09:00",
+        "genre": "日本料理",
+        "status": "excluded_genre",
+        "attempted_at": "2026-12-03T09:07:12+09:00",
         "confirmed_at": "2026-11-07T18:30:30+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "ぐるなび店舗ページのジャンル欄が「日本料理・郷土料理／日本料理／カフェ・スイーツ」の順で、主ジャンルは日本料理（除外ジャンル）。ぐるなびのメニューページにアフタヌーンセットの記載なし。公式サイトはrobots.txtで停止中",
+        "urls": [
+          "https://r.gnavi.co.jp/g080507/"
+        ]
       },
       "x-fe1b5fd111": {
         "key": "x-fe1b5fd111",
@@ -6493,13 +6464,13 @@
         "area_no": 8,
         "genre": "カフェ、アメリカ料理",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:17:34+09:00",
-        "confirmed_at": "2026-11-21T07:17:16+09:00",
+        "attempted_at": "2026-12-03T09:07:12+09:00",
+        "confirmed_at": "2026-12-03T09:07:03+09:00",
         "reason": null,
-        "note": "サラベス公式のお知らせ（表参道店 平日限定アフタヌーンティー）と店舗案内で確認",
+        "note": "公式ニュース（2026/09/16掲載、表参道店 平日限定アフタヌーンティー）を再確認。ニュース一覧に表参道店の新しいアフタヌーンティー告知はなし。",
         "urls": [
           "https://sarabethsrestaurants.jp/news/ja/5089",
-          "https://sarabethsrestaurants.jp/location/omotesando/"
+          "https://sarabethsrestaurants.jp/news/"
         ]
       },
       "c82": {
@@ -6543,10 +6514,10 @@
         "area_no": 5,
         "genre": "チョコレート、カフェ、スイーツ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:19:25+09:00",
-        "confirmed_at": "2026-11-21T07:19:16+09:00",
+        "attempted_at": "2026-12-03T09:07:35+09:00",
+        "confirmed_at": "2026-12-03T09:07:24+09:00",
         "reason": null,
-        "note": "AutoReserveの店舗ページ（【公式】表記）のコースで確認。提供月は「10～11月」の表記のみで年の記載なし",
+        "note": "AutoReserveの店舗ページで再確認。【12月】vol.13が掲載。【10～11月】vol.12は月表記上12月は対象外のため保存せず。年の記載なし。",
         "urls": [
           "https://autoreserve.com/ja/restaurants/ZbqLFXmiT6SyqGFYgQgt"
         ]
