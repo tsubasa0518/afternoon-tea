@@ -431,38 +431,6 @@
       "source_site": "一休.com",
       "plans": [
         {
-          "plan_name": "【Xmas2026】クリスマスアフタヌーンティー×TWGカフェフリー 11/18～（平日限定）",
-          "price_yen": 6800,
-          "price_note": "税サ込（1人あたり）",
-          "start": "2026-11-18",
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:30:20+09:00",
-          "source_url": "https://restaurant.ikyu.com/117546/plan12844393"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6800,
-      "name": "TAVERN by the green（ザ ストリングス 表参道 2F）",
-      "hotel_name": null,
-      "area_no": 8,
-      "id": "x-71e25a0679",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
-      "station": "表参道駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
           "plan_name": "【アフターヌーンティーコース】本格スコーンと自家製スイーツなど全9品 ＋カフェフリー",
           "price_yen": 3400,
           "price_note": "税サ込（1人あたり）",
@@ -665,53 +633,6 @@
       ],
       "category": "lux",
       "category_price_yen": 8625
-    },
-    {
-      "id": "c86",
-      "candidate_no": 86,
-      "origin": "list",
-      "name": "上野 アクアリウムレストラン Nautilus",
-      "hotel_name": null,
-      "area_no": 11,
-      "genre": "ダイニングバー、イタリアン、フレンチ",
-      "address": "東京都台東区上野2-12-23 上野ユーワンビル 5F",
-      "station": "京成上野駅",
-      "source_site": "AutoReserve",
-      "info_url": "https://autoreserve.com/ja/restaurants/K1683aXrBepnn8kiLZ3i",
-      "plans": [
-        {
-          "plan_name": "【プリンセスジュエリーボックス】選べるMighty Leaf紅茶付き♪ ミニアフタヌーンティーセット (平日限定)",
-          "source_url": "https://autoreserve.com/ja/restaurants/K1683aXrBepnn8kiLZ3i",
-          "checked_at": "2026-11-21T07:20:10+09:00",
-          "price_yen": 4200,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "price_note": "平日限定",
-          "time_note": null,
-          "menu": "ジュエリーボックス入りのミニアフタヌーンティー。トリュフ、キャビアなどの食材、マカロンやカヌレをはじめ6種のスイーツ。Mighty Leaf社の9種の紅茶付き",
-          "cc": null
-        },
-        {
-          "plan_name": "【平日限定】シンデレラアフタヌーンティー付き・ランチセット！乾杯スパークリング＆選べるパスタ♪",
-          "source_url": "https://autoreserve.com/ja/restaurants/K1683aXrBepnn8kiLZ3i",
-          "checked_at": "2026-11-21T07:20:10+09:00",
-          "price_yen": 4800,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "price_note": "平日限定。プリフィクスランチ＋アフタヌーンティー",
-          "time_note": null,
-          "menu": "乾杯ドリンク、選べるパスタ、食後のドリンクのプリフィクスランチと、シンデレラ・アフタヌーンティー（メッセージ添え可）",
-          "cc": null
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 4200
     },
     {
       "id": "c89",
@@ -4497,10 +4418,115 @@
           "cc": null
         }
       ]
+    },
+    {
+      "id": "x-71e25a0679",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "TAVERN by the green（ザ ストリングス 表参道 2F）",
+      "hotel_name": null,
+      "area_no": 8,
+      "genre": "レストラン（ニューヨークスタイル）",
+      "address": "東京都港区北青山3-6-8 ザ ストリングス 表参道2階",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.strings-group.jp/omotesando/restaurant/tavern/info/tavern-afternoontea.html",
+      "plans": [
+        {
+          "plan_name": "ホワイトパール ノエル アフタヌーンティー",
+          "source_url": "https://www.strings-group.jp/omotesando/restaurant/tavern/info/tavern-afternoontea.html",
+          "checked_at": "2026-12-03T09:08:34+09:00",
+          "price_yen": 6800,
+          "discount_price_yen": null,
+          "start": "2026-11-18",
+          "end": "2026-12-27",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税・サ込。平日6,800円、土日祝7,500円、12月19日～25日は7,500円",
+          "time_note": "11:30～17:00（L.O.15:00）、2時間制。12月19日～25日は2部制（ベストカレンダー記事より）",
+          "menu": "サラダ（スモークサーモンとブルーベリー）、スープ（マッシュルームとほうれん草のグリーンポタージュ パイ包み焼き）、セイボリー3品（ローストビーフのクロワッサンサンド トリュフソース、苺とブラータチーズのマリネ、アランチーニ ピスタチオソース）、スイーツ：クリスマスシャンパンゼリー&パンナコッタ、スノーマン チョコレートムース、ストロベリー&フロマージュブランムース、ホワイトチョコチャンクスコーン、苺のホワイトパールエクレア、ピスタチオカヌレ、苺のホワイトクリスマスツリータルト。TWG Teaの紅茶・コーヒーなど全16種類",
+          "cc": null
+        },
+        {
+          "plan_name": "ウィンターパール ストロベリー&ピスタチオ アフタヌーンティー",
+          "source_url": "https://www.strings-group.jp/omotesando/restaurant/tavern/info/tavern-afternoontea.html",
+          "checked_at": "2026-12-03T09:08:34+09:00",
+          "price_yen": 6500,
+          "discount_price_yen": null,
+          "start": "2026-12-28",
+          "end": "2027-03-09",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税・サ込。平日6,500円、土日祝7,000円",
+          "time_note": null,
+          "menu": "サラダ：イチゴとモッツァレラチーズのサラダ仕立て ピスタチオソース。スープ：セロリラブのポタージュ。セイボリー：牛すじ煮込みのタルトレット カカオのアクセント、ホワイトチョコレートとカリフラワーのムース クリスピーベーコン、アボカドとスモークサーモンのクロワッサンサンド。スイーツ：ストロベリーパンナコッタ&ローズゼリー、TAVERN's ドバイチョコレート、ピスタチオベイクドチーズケーキ、ストロベリータルト、ピスタチオバターサンド、ホワイトパールムース、いちごコフレ（お一人様につき2粒）。TWG teaの紅茶、コーヒーなど全16種類",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "c86",
+      "candidate_no": 86,
+      "origin": "list",
+      "name": "上野 アクアリウムレストラン Nautilus",
+      "hotel_name": null,
+      "area_no": 11,
+      "genre": "ダイニングバー、イタリアン、フレンチ",
+      "address": "東京都台東区上野2-12-23 上野ユーワンビル 5F",
+      "station": "京成上野駅",
+      "source_site": "AutoReserve",
+      "info_url": "https://autoreserve.com/ja/restaurants/K1683aXrBepnn8kiLZ3i",
+      "plans": [
+        {
+          "plan_name": "【プリンセスジュエリーボックス】選べるMighty Leaf紅茶付き♪ ミニアフタヌーンティーセット (平日限定)",
+          "source_url": "https://autoreserve.com/ja/restaurants/K1683aXrBepnn8kiLZ3i",
+          "checked_at": "2026-12-03T09:08:40+09:00",
+          "price_yen": 4200,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "JPY 4,200",
+          "time_note": "平日限定",
+          "menu": "ジュエリーボックスに入ったミニアフタヌーンティー：トリュフ、キャビアなどの食材、マカロンやカヌレをはじめ6種のスイーツ／Mighty Leaf社の9種の紅茶付き",
+          "cc": null
+        },
+        {
+          "plan_name": "【平日限定】シンデレラアフタヌーンティー付き・ランチセット！乾杯スパークリング＆選べるパスタ♪",
+          "source_url": "https://autoreserve.com/ja/restaurants/K1683aXrBepnn8kiLZ3i",
+          "checked_at": "2026-12-03T09:08:40+09:00",
+          "price_yen": 4800,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "JPY 4,800",
+          "time_note": "平日限定のランチセット",
+          "menu": "乾杯ドリンク、選べるパスタ、食後のドリンクのプリフィクスランチ＋シンデレラ・アフタヌーンティー（メッセージ添え可）",
+          "cc": null
+        },
+        {
+          "plan_name": "<11月1日～>【プリンセスアフタヌーンティー】乾杯スパークリング付き！キャビアなど世界三大珍味＆旬のいちごスイーツ",
+          "source_url": "https://autoreserve.com/ja/restaurants/K1683aXrBepnn8kiLZ3i",
+          "checked_at": "2026-12-03T09:08:40+09:00",
+          "price_yen": 5000,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "JPY 5,000",
+          "time_note": "11月1日～（年の記載なし）",
+          "menu": "スワロフスキーのプリンセスグラスで乾杯スパークリング／フォアグラ、トリュフ、キャビアなどの食材と旬のいちごスイーツの「深海アフタヌーンティー」／Mighty Leaf社の9種の紅茶飲み放題",
+          "cc": null
+        }
+      ]
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:08:30+09:00",
+    "updated_at": "2026-12-03T09:08:51+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -5605,14 +5631,15 @@
         "name": "TAVERN by the green（ザ ストリングス 表参道 2F）",
         "hotel_name": null,
         "area_no": 8,
-        "genre": null,
-        "status": "failed",
-        "attempted_at": "2026-12-02T01:05:45+09:00",
-        "confirmed_at": "2026-11-07T18:30:20+09:00",
-        "reason": "robots_txt_refused",
-        "note": "前回出典の一休は今回robots.txt拒否。読めたベストカレンダーの記事は同ホテル1階のCafe & Dining ZelkovAの企画で、2階TAVERN by the greenの現行プランは未確認",
+        "genre": "レストラン（ニューヨークスタイル）",
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-03T09:08:50+09:00",
+        "confirmed_at": "2026-12-03T09:08:34+09:00",
+        "reason": null,
+        "note": "ザ ストリングス 表参道公式のTAVERNアフタヌーンティーページでクリスマスと次回（冬）の2プランを確認。時間はベストカレンダー記事で補足",
         "urls": [
-          "https://bestcalendar.jp/press/155234"
+          "https://www.strings-group.jp/omotesando/restaurant/tavern/info/tavern-afternoontea.html",
+          "https://bestcalendar.jp/press/158887"
         ]
       },
       "c49": {
@@ -6546,10 +6573,10 @@
         "area_no": 11,
         "genre": "ダイニングバー、イタリアン、フレンチ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:20:20+09:00",
-        "confirmed_at": "2026-11-21T07:20:10+09:00",
+        "attempted_at": "2026-12-03T09:08:51+09:00",
+        "confirmed_at": "2026-12-03T09:08:40+09:00",
         "reason": null,
-        "note": "AutoReserveの店舗ページのコースで確認（提供期間の記載なし）",
+        "note": "AutoReserveの店舗ページのコース一覧で再確認。既存2プランに加え「<11月1日～>プリンセスアフタヌーンティー」を確認（年の記載なし）。",
         "urls": [
           "https://autoreserve.com/ja/restaurants/K1683aXrBepnn8kiLZ3i"
         ]
