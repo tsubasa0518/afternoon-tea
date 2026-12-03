@@ -7,7 +7,12 @@ on:
     paths: ['website/listings_and_progress.json']
   push:
     branches: [main]
-    paths: ['website/listings_and_progress.json']
+    # Anything that changes the generated page republishes it: data, generator code/templates, owner inputs.
+    paths:
+      - 'website/listings_and_progress.json'
+      - 'afternoon_tea/**'
+      - 'research_inputs/**'
+      - '.github/workflows/publish_website.yml'
   workflow_dispatch:
 
 permissions:
