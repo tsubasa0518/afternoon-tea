@@ -691,38 +691,6 @@
       "category_price_yen": 8000
     },
     {
-      "id": "c72",
-      "candidate_no": 72,
-      "origin": "list",
-      "name": "CAFe&BAR STROPSe",
-      "hotel_name": null,
-      "area_no": 2,
-      "genre": "カフェ",
-      "address": "東京都中央区銀座一丁目11番1号",
-      "station": null,
-      "source_site": "公式サイト",
-      "info_url": "https://www.konami.com/ginza/stropse/",
-      "plans": [
-        {
-          "plan_name": "【秋季限定】実り、彩り、香り。秋が満ちるアフタヌーンティー",
-          "source_url": "https://www.konami.com/ginza/stropse/afternoon.html",
-          "checked_at": "2026-11-21T07:13:19+09:00",
-          "price_yen": 4000,
-          "discount_price_yen": null,
-          "start": null,
-          "end": null,
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "税込。2〜4名様、2時間・フリーフロー付き。3日前17:00までの予約制",
-          "time_note": "14:30〜18:00（最終入店受付16:00）",
-          "menu": "■デザート：りんごとシナモンのタルト、紅茶香るモンブラン、ブルーベリーとチーズのマカロン、カシスのパンナコッタ、ロイヤルミルクティーのクレームブリュレ ■セイボリー：ローストビーフ リンゴ、ケールのサラダ仕立て、ローストいちじくと生ハムのカプレーゼ、塩キャラメルナッツとリンゴのブルスケッタ ■ウェルカムドリンク：りんごのアールグレイスパークリング（ノンアルコール）■フリーフロー：コーヒー、カフェラテ、ロンネフェルト紅茶3種",
-          "cc": null
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 4000
-    },
-    {
       "id": "c81",
       "candidate_no": 81,
       "origin": "list",
@@ -4532,10 +4500,40 @@
           "cc": null
         }
       ]
+    },
+    {
+      "id": "c72",
+      "candidate_no": 72,
+      "origin": "list",
+      "name": "CAFe&BAR STROPSe",
+      "hotel_name": null,
+      "area_no": 2,
+      "genre": "カフェ",
+      "address": null,
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.konami.com/ginza/stropse/afternoon.html",
+      "plans": [
+        {
+          "plan_name": "【冬季限定】華やかに、贅沢に。冬に贈る特別なアフタヌーンティー",
+          "source_url": "https://www.konami.com/ginza/stropse/afternoon.html",
+          "checked_at": "2026-12-03T09:06:39+09:00",
+          "price_yen": 4000,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込",
+          "time_note": "冬季限定（期間の記載なし）。利用可能時間14:30〜18:00（最終入店16:00）、2時間・フリーフロー付き、2〜4名、3日前17:00まで予約",
+          "menu": "デザート：苺とマシュマロのチョコレートフォンデュ、生ショコラテリーヌ キャンドル仕立て、クレームブリュレ・オ・ショコラ～芳醇なラムの香り～、苺のショートケーキマカロン、苺のジュレとパンナコッタ／セイボリー：生ハムと苺のクロワッサンサンド、冬野菜とベーコンのキッシュ、苺とビーツのスムージー／ウェルカムドリンク：クラフト・アメリカンレモネード（ノンアルコール）／フリーフロー：コーヒー、カフェラテ、ロンネフェルト アールグレイ、スイートベリーズティー、ルイボスクリームオレンジティー",
+          "cc": null
+        }
+      ]
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:06:32+09:00",
+    "updated_at": "2026-12-03T09:06:48+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -6414,14 +6412,12 @@
         "area_no": 2,
         "genre": "カフェ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:13:36+09:00",
-        "confirmed_at": "2026-11-21T07:13:19+09:00",
+        "attempted_at": "2026-12-03T09:06:48+09:00",
+        "confirmed_at": "2026-12-03T09:06:39+09:00",
         "reason": null,
-        "note": "公式サイトのアフタヌーンティーページで秋季限定プランを確認（提供期間の日付は記載なし）",
+        "note": "公式アフタヌーンティーページで再確認。秋季限定プランは掲載終了し、冬季限定プランに切替（期間の記載なし）。",
         "urls": [
-          "https://www.konami.com/ginza/stropse/",
-          "https://www.konami.com/ginza/stropse/afternoon.html",
-          "https://autoreserve.com/ja/restaurants/6Ehwf19LUj2aYUS7rJfx"
+          "https://www.konami.com/ginza/stropse/afternoon.html"
         ]
       },
       "c73": {
