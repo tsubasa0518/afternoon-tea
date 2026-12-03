@@ -8,35 +8,6 @@
   "shops": [
     {
       "address": null,
-      "station": "日本橋駅／東京駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【VAVAアフタヌーンティー】全て手作りのスイーツ・セイボリーなど＋5種飲み放題（平日限定30食）",
-          "price_yen": 4950,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "weekday_available": true,
-          "weekend_available": false,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:26:50+09:00",
-          "source_url": "https://restaurant.ikyu.com/112520/plan12815171"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 4950,
-      "name": "cafe VAVA",
-      "hotel_name": null,
-      "area_no": 1,
-      "id": "c64",
-      "candidate_no": 64,
-      "origin": "list",
-      "genre": "カフェ／カジュアル"
-    },
-    {
-      "address": null,
       "station": "三越前駅",
       "source_site": "一休.com",
       "plans": [
@@ -375,33 +346,6 @@
     },
     {
       "address": null,
-      "station": "渋谷駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【苺×栗・紫芋・かぼちゃ】ストロベリー＆秋の実り アフタヌーンティー＋カフェフリー",
-          "price_yen": 4800,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:30:14+09:00",
-          "source_url": "https://restaurant.ikyu.com/100272/plan12814237"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 4800,
-      "name": "ザ・レギャン・トーキョー",
-      "hotel_name": null,
-      "area_no": 7,
-      "id": "x-5bf6cd412b",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
       "station": "神泉駅",
       "source_site": "一休.com",
       "plans": [
@@ -689,36 +633,6 @@
     },
     {
       "address": null,
-      "station": "九段下駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "【Xmas2026】Afternoon Tea＋2時間カフェフリー（11～12月）",
-          "price_yen": 4950,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "season": [
-            "xmas"
-          ],
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:31:27+09:00",
-          "source_url": "https://restaurant.ikyu.com/120847/plan12815369"
-        }
-      ],
-      "category": "cafe",
-      "category_price_yen": 4950,
-      "name": "VMG CAFE 九段会館テラス",
-      "hotel_name": null,
-      "area_no": 12,
-      "id": "x-30ee194515",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
       "station": "新御茶ノ水駅",
       "source_site": "一休.com",
       "plans": [
@@ -775,41 +689,6 @@
       ],
       "category": "hotel",
       "category_price_yen": 8000
-    },
-    {
-      "id": "c65",
-      "candidate_no": 65,
-      "origin": "list",
-      "name": "JUNCTION",
-      "hotel_name": "プルマン東京田町",
-      "area_no": 10,
-      "genre": "バー・ラウンジ",
-      "address": "東京都港区芝浦3-1-21 2F",
-      "station": "田町駅／三田駅",
-      "source_site": "公式サイト",
-      "info_url": "https://www.pullmantokyotamachi.com/ja/offers/xmas-afternoon-tea/",
-      "plans": [
-        {
-          "plan_name": "クリスマスアフタヌーンティー",
-          "source_url": "https://www.pullmantokyotamachi.com/ja/offers/xmas-afternoon-tea/",
-          "checked_at": "2026-11-21T07:08:16+09:00",
-          "price_yen": 7500,
-          "discount_price_yen": null,
-          "start": "2026-11-01",
-          "end": "2026-12-25",
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "税込・サービス料なし。2時間制7,500円、3時間制8,000円、滞在時間無制限8,500円。クリスマス限定カクテルまたはモクテル1杯、ロンネフェルト紅茶のプチギフト付き。前日までの予約制",
-          "time_note": "14:30〜",
-          "menu": "7種のスイーツ（苺のミルフィーユ、バナナとチョコレートのトナカイムース、マンゴーと杏仁のクーゲル、ジンジャーブレッドサンド、フランボワーズのサヴァラン、シュトーレン、バタースコッチマカロン）、日替わりセイボリー3種（ブロッコリーと卵のサンドイッチ、白舞茸とフェタチーズのライスクラッカー、カリフラワーのポタージュなどから）、焼き立てスコーン（苺のジャム、クロテッドクリーム）、ロンネフェルトティー14種＆コーヒーのフリーフロー",
-          "cc": null,
-          "season": [
-            "xmas"
-          ]
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 7500
     },
     {
       "id": "c66",
@@ -4286,10 +4165,385 @@
           "cc": null
         }
       ]
+    },
+    {
+      "id": "c64",
+      "candidate_no": 64,
+      "origin": "list",
+      "name": "cafe VAVA",
+      "hotel_name": null,
+      "area_no": 1,
+      "genre": "カフェ／カジュアル",
+      "address": "東京都中央区日本橋2-5-1 日本橋髙島屋S.C.新館3F",
+      "station": "日本橋駅",
+      "source_site": "TableCheck",
+      "info_url": "https://www.tablecheck.com/ja/vava",
+      "plans": [
+        {
+          "plan_name": "【アフタヌーンティー】紅茶・コーヒーなど5種飲み放題[平日]",
+          "source_url": "https://www.tablecheck.com/ja/vava",
+          "checked_at": "2026-12-03T09:04:40+09:00",
+          "price_yen": 4500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "税別",
+          "time_note": "平日",
+          "menu": "ある日の一例：フルーツサンド、マカロン、ガトーショコラ、北海道ソフトクリーム、スコーンなど全10品",
+          "cc": null
+        },
+        {
+          "plan_name": "【アフタヌーンティー】フレーバーティーなども含めた全15種飲み放題[平日]",
+          "source_url": "https://www.tablecheck.com/ja/vava",
+          "checked_at": "2026-12-03T09:04:40+09:00",
+          "price_yen": 5400,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": true,
+          "weekend_available": false,
+          "price_note": "税別",
+          "time_note": "平日",
+          "menu": "ある日の一例：フルーツサンド、マカロン、ガトーショコラ、北海道ソフトクリーム、スコーンなど全10品",
+          "cc": null
+        },
+        {
+          "plan_name": "【アフタヌーンティー】紅茶・コーヒーなど5種飲み放題[土日祝]",
+          "source_url": "https://www.tablecheck.com/ja/vava",
+          "checked_at": "2026-12-03T09:04:40+09:00",
+          "price_yen": 5000,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": false,
+          "weekend_available": true,
+          "price_note": "税別",
+          "time_note": "土日祝",
+          "menu": "ある日の一例：フルーツサンド、マカロン、ガトーショコラ、北海道ソフトクリーム、スコーンなど全10品",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "x-30ee194515",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "VMG CAFE 九段会館テラス",
+      "hotel_name": null,
+      "area_no": 12,
+      "genre": "カフェ",
+      "address": "東京都千代田区九段南一丁目6番5号 九段会館テラス 5F",
+      "station": null,
+      "source_site": "TableCheck",
+      "info_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+      "plans": [
+        {
+          "plan_name": "クリスマスアフタヌーンティー2026",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 4500,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "（上段）金柑オランジェットタルト、スモークチキンのクロワッサンサンド、ストロベリーロマノフ（中段）蕪のムースとカニサラダ、ピスタチオのロールケーキ、シュトーレン、タルタルサーモンとシャンパンジュレ（下段）ローストビーフと紫キャベツのルーロー、コーヒークレームブリュレ、ほうれん草とエビのキッシュ／ドリンク：マイティーリーフティー・コーヒーなど14種から選べる2時間カフェフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "〈カクテル付き〉クリスマスアフタヌーンティー2026（11/1〜12/20,28,29）",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 5000,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-29",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ。予約可能日：11月1日〜12月20日、12月28日〜29日",
+          "menu": "（上段）金柑オランジェットタルト、スモークチキンのクロワッサンサンド、ストロベリーロマノフ（中段）蕪のムースとカニサラダ、ピスタチオのロールケーキ、シュトーレン、タルタルサーモンとシャンパンジュレ（下段）ローストビーフと紫キャベツのルーロー、コーヒークレームブリュレ、ほうれん草とエビのキッシュ／ドリンク：マイティーリーフティー・コーヒーなど14種から選べる2時間カフェフリー／カクテル付き",
+          "cc": null
+        },
+        {
+          "plan_name": "〈カクテル付き〉クリスマスアフタヌーンティー2026（12/21〜27）",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 5500,
+          "discount_price_yen": null,
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "（上段）金柑オランジェットタルト、スモークチキンのクロワッサンサンド、ストロベリーロマノフ（中段）蕪のムースとカニサラダ、ピスタチオのロールケーキ、シュトーレン、タルタルサーモンとシャンパンジュレ（下段）ローストビーフと紫キャベツのルーロー、コーヒークレームブリュレ、ほうれん草とエビのキッシュ／ドリンク：マイティーリーフティー・コーヒーなど14種から選べる2時間カフェフリー／カクテル付き",
+          "cc": null
+        },
+        {
+          "plan_name": "9色から選べるカラードリンク付きクリスマスアフタヌーンティー2026",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 5000,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "（上段）金柑オランジェットタルト、スモークチキンのクロワッサンサンド、ストロベリーロマノフ（中段）蕪のムースとカニサラダ、ピスタチオのロールケーキ、シュトーレン、タルタルサーモンとシャンパンジュレ（下段）ローストビーフと紫キャベツのルーロー、コーヒークレームブリュレ、ほうれん草とエビのキッシュ／ドリンク：マイティーリーフティー・コーヒーなど14種から選べる2時間カフェフリー／カラードリンク付き",
+          "cc": null
+        },
+        {
+          "plan_name": "【ローストビーフ付】クリスマスアフタヌーンティー2026",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 5500,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "黒毛和牛のローストビーフ付き／（上段）金柑オランジェットタルト、スモークチキンのクロワッサンサンド、ストロベリーロマノフ（中段）蕪のムースとカニサラダ、ピスタチオのロールケーキ、シュトーレン、タルタルサーモンとシャンパンジュレ（下段）ローストビーフと紫キャベツのルーロー、コーヒークレームブリュレ、ほうれん草とエビのキッシュ／ドリンク：マイティーリーフティー・コーヒーなど14種から選べる2時間カフェフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【ローストビーフ付】クリスマスアフタヌーンティー2026＋カクテルなど30種以上フリードリンク",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 6500,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-31",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "黒毛和牛のローストビーフ付き／（上段）金柑オランジェットタルト、スモークチキンのクロワッサンサンド、ストロベリーロマノフ（中段）蕪のムースとカニサラダ、ピスタチオのロールケーキ、シュトーレン、タルタルサーモンとシャンパンジュレ（下段）ローストビーフと紫キャベツのルーロー、コーヒークレームブリュレ、ほうれん草とエビのキッシュ／ドリンク：マイティーリーフティー・コーヒーなど14種から選べる2時間カフェフリー／カクテルなど30種以上フリードリンク",
+          "cc": null
+        },
+        {
+          "plan_name": "【2027年1～2月】苺アフタヌーンティー",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 4500,
+          "discount_price_yen": null,
+          "start": "2027-01-04",
+          "end": "2027-02-28",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "（上段）パンナコッタ いちごソース添え、苺ショコラのモンブランロール、苺のマカロン ピスタチオクリーム（中段）苺のスコーン 生ハムとバルサミコのアクセント、ベリーのムース ショコラビスキュイ、苺のタルト、紅ズワイガニのタルタル 苺とトマトコンソメのジュレ仕立て（下段）フロマージュブランとサーモンムース、鶏ももの低温調理 苺の白和え、鴨のパストラミのオープンサンド 苺のピクルス添え／ドリンク：マイティーリーフティー・コーヒーなどカフェフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【2027年1～2月】〈カクテル付き〉苺アフタヌーンティー",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 5000,
+          "discount_price_yen": null,
+          "start": "2027-01-04",
+          "end": "2027-02-28",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "（上段）パンナコッタ いちごソース添え、苺ショコラのモンブランロール、苺のマカロン ピスタチオクリーム（中段）苺のスコーン 生ハムとバルサミコのアクセント、ベリーのムース ショコラビスキュイ、苺のタルト、紅ズワイガニのタルタル 苺とトマトコンソメのジュレ仕立て（下段）フロマージュブランとサーモンムース、鶏ももの低温調理 苺の白和え、鴨のパストラミのオープンサンド 苺のピクルス添え／ドリンク：マイティーリーフティー・コーヒーなどカフェフリー／カクテル付き",
+          "cc": null
+        },
+        {
+          "plan_name": "【2027年1～2月】9色から選べるカラードリンク＋苺アフタヌーンティー",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 5000,
+          "discount_price_yen": null,
+          "start": "2027-01-04",
+          "end": "2027-02-28",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "（上段）パンナコッタ いちごソース添え、苺ショコラのモンブランロール、苺のマカロン ピスタチオクリーム（中段）苺のスコーン 生ハムとバルサミコのアクセント、ベリーのムース ショコラビスキュイ、苺のタルト、紅ズワイガニのタルタル 苺とトマトコンソメのジュレ仕立て（下段）フロマージュブランとサーモンムース、鶏ももの低温調理 苺の白和え、鴨のパストラミのオープンサンド 苺のピクルス添え／ドリンク：マイティーリーフティー・コーヒーなどカフェフリー／カラードリンク付き",
+          "cc": null
+        },
+        {
+          "plan_name": "【2027年1～2月｜ローストビーフ付】苺アフタヌーンティー",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 5500,
+          "discount_price_yen": null,
+          "start": "2027-01-04",
+          "end": "2027-02-28",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "ローストビーフ付き／（上段）パンナコッタ いちごソース添え、苺ショコラのモンブランロール、苺のマカロン ピスタチオクリーム（中段）苺のスコーン 生ハムとバルサミコのアクセント、ベリーのムース ショコラビスキュイ、苺のタルト、紅ズワイガニのタルタル 苺とトマトコンソメのジュレ仕立て（下段）フロマージュブランとサーモンムース、鶏ももの低温調理 苺の白和え、鴨のパストラミのオープンサンド 苺のピクルス添え／ドリンク：マイティーリーフティー・コーヒーなどカフェフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【2027年1～2月｜ローストビーフ付】苺アフタヌーンティー＋カクテルなど30種以上フリードリンク",
+          "source_url": "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve",
+          "checked_at": "2026-12-03T09:05:00+09:00",
+          "price_yen": 6500,
+          "discount_price_yen": null,
+          "start": "2027-01-04",
+          "end": "2027-02-28",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込・サービス料10％別",
+          "time_note": "2時間制、屋内テーブルのみ",
+          "menu": "ローストビーフ付き／（上段）パンナコッタ いちごソース添え、苺ショコラのモンブランロール、苺のマカロン ピスタチオクリーム（中段）苺のスコーン 生ハムとバルサミコのアクセント、ベリーのムース ショコラビスキュイ、苺のタルト、紅ズワイガニのタルタル 苺とトマトコンソメのジュレ仕立て（下段）フロマージュブランとサーモンムース、鶏ももの低温調理 苺の白和え、鴨のパストラミのオープンサンド 苺のピクルス添え／ドリンク：マイティーリーフティー・コーヒーなどカフェフリー／カクテルなど30種以上フリードリンク",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "c65",
+      "candidate_no": 65,
+      "origin": "list",
+      "name": "JUNCTION",
+      "hotel_name": "プルマン東京田町",
+      "area_no": 10,
+      "genre": "バー・ラウンジ",
+      "address": "東京都港区芝浦3-1-21 プルマン東京田町 2F",
+      "station": "田町駅／三田駅",
+      "source_site": "公式サイト",
+      "info_url": "https://www.pullmantokyotamachi.com/ja/offers/xmas-afternoon-tea/",
+      "plans": [
+        {
+          "plan_name": "クリスマスアフタヌーンティー",
+          "source_url": "https://www.pullmantokyotamachi.com/ja/offers/xmas-afternoon-tea/",
+          "checked_at": "2026-12-03T09:05:29+09:00",
+          "price_yen": 7500,
+          "discount_price_yen": null,
+          "start": "2026-11-01",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税込・サービス料なし（2時間制。3時間制8,000円、滞在時間無制限8,500円）",
+          "time_note": "14:30〜（最終入店20:00）、前日までに要予約",
+          "menu": "テーマ「雪降るクリスマスの森」：7種のスイーツ（苺ミルフィーユのツリー、トナカイのムース、シュトーレン など）／日替わりセイボリー3種（ブロッコリーと卵のサンドイッチ、白舞茸とフェタチーズのライスクラッカー、カリフラワーのポタージュ などから）／焼き立てスコーン（苺のジャム、クロテッドクリーム）／ロンネフェルトティー14種＆コーヒーのフリーフロー／クリスマス限定カクテル「Blushing Noel」またはモクテル1杯／ロンネフェルト紅茶5種のプチギフト",
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "x-5bf6cd412b",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "ザ・レギャン・トーキョー",
+      "hotel_name": null,
+      "area_no": 7,
+      "genre": "レストラン",
+      "address": "東京都渋谷区渋谷1-23-16 cocoti ビル 12F",
+      "station": null,
+      "source_site": "TableCheck",
+      "info_url": "https://www.tablecheck.com/ja/shops/the-legian-tokyo/reserve",
+      "plans": [
+        {
+          "plan_name": "【苺づくしのベリー＆ベリー・アフタヌーンティー】",
+          "source_url": "https://www.tablecheck.com/ja/shops/the-legian-tokyo/reserve",
+          "checked_at": "2026-12-03T09:06:02+09:00",
+          "price_yen": 4800,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込",
+          "time_note": "予約可能日：11月16日〜12月23日、12月26日〜（年の記載なし）",
+          "menu": "2時間滞在／10種類ティーフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【苺＆チーズ・プレミアムアフタヌーンティー】",
+          "source_url": "https://www.tablecheck.com/ja/shops/the-legian-tokyo/reserve",
+          "checked_at": "2026-12-03T09:06:02+09:00",
+          "price_yen": 5800,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込",
+          "time_note": "予約可能日：11月16日〜12月23日、12月26日〜（年の記載なし）",
+          "menu": "2時間滞在／10種類ティーフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【苺づくしのベリー＆ベリー・アフタヌーンティー】＋フラワープレート",
+          "source_url": "https://www.tablecheck.com/ja/shops/the-legian-tokyo/reserve",
+          "checked_at": "2026-12-03T09:06:02+09:00",
+          "price_yen": 5800,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込",
+          "time_note": "予約可能日：11月16日〜12月23日、12月26日〜（年の記載なし）",
+          "menu": "2時間滞在／10種類ティーフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【苺＆チーズ・プレミアムアフタヌーンティー】＋フラワープレート",
+          "source_url": "https://www.tablecheck.com/ja/shops/the-legian-tokyo/reserve",
+          "checked_at": "2026-12-03T09:06:02+09:00",
+          "price_yen": 6800,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込",
+          "time_note": "予約可能日：11月16日〜12月23日、12月26日〜（年の記載なし）",
+          "menu": "2時間滞在／10種類ティーフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【クリスマス】くまちゃんクリスマスケーキ＋苺づくしのアフタヌーンティー",
+          "source_url": "https://www.tablecheck.com/ja/shops/the-legian-tokyo/reserve",
+          "checked_at": "2026-12-03T09:06:02+09:00",
+          "price_yen": 7480,
+          "discount_price_yen": 5800,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込",
+          "time_note": "予約可能日：12月1日〜12月23日（年の記載なし）",
+          "menu": "くまちゃんクリスマスケーキ＋苺づくしのアフタヌーンティー／2時間滞在／10種類ティーフリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【クリスマス】くまちゃんクリスマスケーキ＋苺づくしのアフタヌーンティー(12/24・25)",
+          "source_url": "https://www.tablecheck.com/ja/shops/the-legian-tokyo/reserve",
+          "checked_at": "2026-12-03T09:06:02+09:00",
+          "price_yen": 7480,
+          "discount_price_yen": 6800,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込",
+          "time_note": "予約可能日：12月24日〜12月25日（年の記載なし）",
+          "menu": "くまちゃんクリスマスケーキ＋苺づくしのアフタヌーンティー／2時間滞在／10種類ティーフリー",
+          "cc": null
+        }
+      ]
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:04:30+09:00",
+    "updated_at": "2026-12-03T09:06:22+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -4298,13 +4552,14 @@
         "hotel_name": null,
         "area_no": 1,
         "genre": "カフェ／カジュアル",
-        "status": "failed",
-        "attempted_at": "2026-12-02T00:44:16+09:00",
-        "confirmed_at": "2026-11-07T18:26:50+09:00",
-        "reason": "robots_txt_refused",
-        "note": "検索結果は一休・食べログ・OZmallのみで、今回の実行ではいずれも取得不能（一休robots.txt拒否、食べログ・OZmall HTTP 403）。公式ページは見つからず",
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-03T09:04:50+09:00",
+        "confirmed_at": "2026-12-03T09:04:40+09:00",
+        "reason": null,
+        "note": "TableCheckの店舗ページ（メニュー欄）でアフタヌーンティー3種の料金を確認。公式トップにもアフタヌーンティー4,500円の告知あり。期間の記載なし（通年メニューとみられるが未確認）",
         "urls": [
-          "https://restaurant.ikyu.com/112520/reviews"
+          "https://www.tablecheck.com/ja/vava",
+          "https://www.vava-cafe.jp/"
         ]
       },
       "x-ffd6bf5b02": {
@@ -5213,15 +5468,14 @@
         "hotel_name": null,
         "area_no": 6,
         "genre": null,
-        "status": "failed",
-        "attempted_at": "2026-12-02T00:57:53+09:00",
+        "status": "no_at_found",
+        "attempted_at": "2026-12-03T09:05:46+09:00",
         "confirmed_at": "2026-11-07T18:29:39+09:00",
-        "reason": "HTTP_403",
-        "note": "公式サイトはHTTP 403。レッツエンジョイ東京で読めたのは2026年11月29日までのオータムアフタヌーンティー（終了）。12月以降のプランは確認できず",
+        "reason": null,
+        "note": "TableCheck店舗ページの特集・メニュー欄はカウントダウンパーティーとディナーコースのみでアフタヌーンティーの記載なし。レッツエンジョイ東京のオータムアフタヌーンティーは2026年11月29日で終了。12月以降のプランは公開検索でも見つからず（提供なしとは断定しない）",
         "urls": [
-          "https://www.bellustartokyo.jp/restaurant-bar/bar/",
-          "https://www.enjoytokyo.jp/event/2080604/",
-          "https://www.panpacific.com/ja/hotels-and-resorts/bellustar-tokyo/dining/bar-bellustar.html"
+          "https://www.tablecheck.com/ja/bar-bellustartokyo",
+          "https://www.enjoytokyo.jp/event/2080604/"
         ]
       },
       "x-90e6708a98": {
@@ -5261,13 +5515,15 @@
         "name": "ザ・レギャン・トーキョー",
         "hotel_name": null,
         "area_no": 7,
-        "genre": null,
+        "genre": "レストラン",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:30:14+09:00",
-        "confirmed_at": "2026-11-07T18:30:14+09:00",
+        "attempted_at": "2026-12-03T09:06:22+09:00",
+        "confirmed_at": "2026-12-03T09:06:02+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "TableCheck店舗ページ（プラン一覧）で苺アフタヌーンティー・クリスマスプランの料金と予約可能日を確認（年表記なしのため日付はtime_noteに記載）",
+        "urls": [
+          "https://www.tablecheck.com/ja/shops/the-legian-tokyo/reserve"
+        ]
       },
       "c12": {
         "key": "c12",
@@ -5376,12 +5632,14 @@
         "hotel_name": null,
         "area_no": 8,
         "genre": null,
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:30:17+09:00",
+        "status": "failed",
+        "attempted_at": "2026-12-03T09:05:41+09:00",
         "confirmed_at": "2026-11-07T18:30:17+09:00",
-        "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "reason": "only_blocked_sources_found",
+        "note": "今季プランの掲載は一休のみ（今回利用不可）。公式サイトに青山本店カフェのティーセット案内ページは見つからず",
+        "urls": [
+          "https://yokumoku.co.jp/"
+        ]
       },
       "x-71e25a0679": {
         "key": "x-71e25a0679",
@@ -5629,13 +5887,15 @@
         "name": "VMG CAFE 九段会館テラス",
         "hotel_name": null,
         "area_no": 12,
-        "genre": null,
+        "genre": "カフェ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-07T18:31:27+09:00",
-        "confirmed_at": "2026-11-07T18:31:27+09:00",
+        "attempted_at": "2026-12-03T09:05:32+09:00",
+        "confirmed_at": "2026-12-03T09:05:00+09:00",
         "reason": null,
-        "note": "Git履歴の公開データから確認日時を変えずに復旧",
-        "urls": []
+        "note": "TableCheck店舗ページ（予約前のプラン一覧）でクリスマス2026・2027年苺アフタヌーンティーの料金・予約可能日・メニューを確認",
+        "urls": [
+          "https://www.tablecheck.com/ja/shops/qdk-cafe/reserve"
+        ]
       },
       "x-ebbb2e5576": {
         "key": "x-ebbb2e5576",
@@ -6060,11 +6320,11 @@
         "hotel_name": "リーガロイヤルホテル東京",
         "area_no": 13,
         "genre": "ラウンジ",
-        "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:07:27+09:00",
+        "status": "general_only",
+        "attempted_at": "2026-12-03T09:05:16+09:00",
         "confirmed_at": "2026-11-21T07:07:05+09:00",
         "reason": null,
-        "note": "ホテル公式のガーデンラウンジ スイーツページで確認",
+        "note": "公式ガーデンラウンジのページ（2026年12月1日更新）は「アフタヌーンティー ￥8,000～」の料金表記とアフタヌーンティー欄（画像のみ）だけで、プラン名・期間・内容を本文で読めず。Voyage du Cacaoの記載は今回の本文になし。予約システムのページは開いていない。",
         "urls": [
           "https://www.rihga.co.jp/tokyo/restaurant/list/garden_lounge/sweets",
           "https://www.rihga.co.jp/tokyo/restaurant/list/garden_lounge"
@@ -6078,14 +6338,13 @@
         "area_no": 10,
         "genre": "バー・ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-11-21T07:08:34+09:00",
-        "confirmed_at": "2026-11-21T07:08:16+09:00",
+        "attempted_at": "2026-12-03T09:06:01+09:00",
+        "confirmed_at": "2026-12-03T09:05:29+09:00",
         "reason": null,
-        "note": "ホテル公式オファーページで料金・期間・内容を確認。スイーツ名はるるぶ&more.記事で確認",
+        "note": "ホテル公式のクリスマスアフタヌーンティーのオファーページで再確認。冬のハイティー（17時〜、セイボリー＋酒類フリーフロー）はアフタヌーンティーではないため対象外。",
         "urls": [
           "https://www.pullmantokyotamachi.com/ja/offers/xmas-afternoon-tea/",
-          "https://rurubu.jp/andmore/article/25635",
-          "https://www.enjoytokyo.jp/event/2067196/"
+          "https://www.pullmantokyotamachi.com/ja/special-offers/"
         ]
       },
       "c66": {
