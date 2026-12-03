@@ -290,33 +290,6 @@
     },
     {
       "address": null,
-      "station": "新宿駅",
-      "source_site": "一休.com",
-      "plans": [
-        {
-          "plan_name": "ピエール・エルメ・パリ 新宿の実り アフタヌーンティー＋カフェフリー",
-          "price_yen": 7500,
-          "price_note": "税サ込（1人あたり）",
-          "start": null,
-          "end": null,
-          "cc": null,
-          "menu": null,
-          "checked_at": "2026-11-07T18:29:42+09:00",
-          "source_url": "https://restaurant.ikyu.com/147317/plan12827569"
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 7500,
-      "name": "ハイアット リージェンシー 東京 / Nineteen Eighty Lounge and Bar",
-      "hotel_name": null,
-      "area_no": 6,
-      "id": "x-90e6708a98",
-      "candidate_no": null,
-      "origin": "explore",
-      "genre": null
-    },
-    {
-      "address": null,
       "station": "神泉駅",
       "source_site": "一休.com",
       "plans": [
@@ -3165,51 +3138,6 @@
       ]
     },
     {
-      "id": "c5",
-      "candidate_no": 5,
-      "origin": "list",
-      "name": "オリエンタルラウンジ",
-      "hotel_name": "マンダリン オリエンタル 東京",
-      "area_no": 1,
-      "genre": "ラウンジ",
-      "address": null,
-      "station": null,
-      "source_site": "Have a Good Holiday",
-      "info_url": "https://haveagood-holiday.com/en/articles/mandarin-oriental-tokyo-festive-plans-2026-2027",
-      "plans": [
-        {
-          "plan_name": "フェスティブ アフタヌーンティー（Festive Afternoon Tea）",
-          "source_url": "https://haveagood-holiday.com/en/articles/mandarin-oriental-tokyo-festive-plans-2026-2027",
-          "checked_at": "2026-12-03T09:02:26+09:00",
-          "price_yen": 9900,
-          "discount_price_yen": null,
-          "start": "2026-11-16",
-          "end": "2026-12-17",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "平日9,900円、土日祝11,000円（記事表記）",
-          "time_note": null,
-          "menu": "季節の食材を使ったプティフールとセイボリー。オリジナルブレンドティー、季節の紅茶、ティーモクテル",
-          "cc": null
-        },
-        {
-          "plan_name": "プレミアム クリスマス アフタヌーンティー（Premium Christmas Afternoon Tea）",
-          "source_url": "https://haveagood-holiday.com/en/articles/mandarin-oriental-tokyo-festive-plans-2026-2027",
-          "checked_at": "2026-12-03T09:02:26+09:00",
-          "price_yen": 11000,
-          "discount_price_yen": null,
-          "start": "2026-12-18",
-          "end": "2026-12-25",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "12月21日〜23日は9,900円（記事表記）",
-          "time_note": null,
-          "menu": "クリスマスモチーフで彩ったアフタヌーンティー。オリジナルブレンドティー、季節の紅茶、ティーモクテル",
-          "cc": null
-        }
-      ]
-    },
-    {
       "id": "c67",
       "candidate_no": 67,
       "origin": "list",
@@ -4558,10 +4486,100 @@
           "cc": null
         }
       ]
+    },
+    {
+      "id": "x-90e6708a98",
+      "candidate_no": null,
+      "origin": "explore",
+      "name": "ハイアット リージェンシー 東京 / Nineteen Eighty Lounge and Bar",
+      "hotel_name": null,
+      "area_no": 6,
+      "genre": "ラウンジ",
+      "address": "東京都新宿区西新宿2-7-2 ハイアット リージェンシー 東京",
+      "station": "都庁前駅／西新宿駅",
+      "source_site": "TableCheck",
+      "info_url": "https://www.tablecheck.com/ja/hyattregencytokyo-nineteeneightyloungeandbar",
+      "plans": [
+        {
+          "plan_name": "ピエール・エルメ・パリ フェスティブアフタヌーンティー",
+          "source_url": "https://www.tablecheck.com/ja/hyattregencytokyo-nineteeneightyloungeandbar",
+          "checked_at": "2026-12-03T09:11:42+09:00",
+          "price_yen": 7500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込",
+          "time_note": "提供期間はページに記載なし",
+          "menu": null,
+          "cc": null
+        },
+        {
+          "plan_name": "ピエール・エルメ・パリ フェスティブアフタヌーンティー + グラスシャンパン",
+          "source_url": "https://www.tablecheck.com/ja/hyattregencytokyo-nineteeneightyloungeandbar",
+          "checked_at": "2026-12-03T09:11:42+09:00",
+          "price_yen": 10500,
+          "discount_price_yen": null,
+          "start": null,
+          "end": null,
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "税込。グラスシャンパンはノンアルコールスパークリングワイン「French Bloom」へ変更可",
+          "time_note": "提供期間はページに記載なし",
+          "menu": null,
+          "cc": null
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "candidate_no": 5,
+      "origin": "list",
+      "name": "オリエンタルラウンジ",
+      "hotel_name": "マンダリン オリエンタル 東京",
+      "area_no": 1,
+      "genre": "ラウンジ",
+      "address": "東京都中央区日本橋室町2-1-1",
+      "station": null,
+      "source_site": "Precious.jp",
+      "info_url": "https://precious.jp/articles/-/63871",
+      "plans": [
+        {
+          "plan_name": "フェスティブ アフタヌーンティー",
+          "source_url": "https://precious.jp/articles/-/63871",
+          "checked_at": "2026-12-03T09:11:54+09:00",
+          "price_yen": 9900,
+          "discount_price_yen": null,
+          "start": "2026-11-16",
+          "end": "2026-12-17",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税込・サービス料別。平日9,900円、土日祝11,000円",
+          "time_note": "11:00～18:00",
+          "menu": "プティフールと旬の食材のセイボリー。オリジナルブレンドティー、季節限定の紅茶、ティーモクテル",
+          "cc": null
+        },
+        {
+          "plan_name": "プレミアム クリスマス アフタヌーンティー",
+          "source_url": "https://precious.jp/articles/-/63871",
+          "checked_at": "2026-12-03T09:11:54+09:00",
+          "price_yen": 11000,
+          "discount_price_yen": null,
+          "start": "2026-12-18",
+          "end": "2026-12-25",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "税込・サービス料別。12月21～23日は9,900円",
+          "time_note": "11:00～18:00",
+          "menu": "プティフールと旬の食材のセイボリー。オリジナルブレンドティー、季節限定の紅茶、ティーモクテル",
+          "cc": null
+        }
+      ]
     }
   ],
   "progress": {
-    "updated_at": "2026-12-03T09:11:27+09:00",
+    "updated_at": "2026-12-03T09:12:36+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -4668,11 +4686,12 @@
         "area_no": 1,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-12-03T09:02:38+09:00",
-        "confirmed_at": "2026-12-03T09:02:26+09:00",
+        "attempted_at": "2026-12-03T09:12:36+09:00",
+        "confirmed_at": "2026-12-03T09:11:54+09:00",
         "reason": null,
-        "note": "Have a Good Holiday（英語記事、2026-2027フェスティブプラン）でオリエンタルラウンジの2プランの期間・料金を確認。税・サ表記は記事になし",
+        "note": "Precious.jp（2026.11.14）のクリスマスアフタヌーンティー特集でオリエンタルラウンジ（38F）の2プランの期間・料金・時間を確認",
         "urls": [
+          "https://precious.jp/articles/-/63871",
           "https://haveagood-holiday.com/en/articles/mandarin-oriental-tokyo-festive-plans-2026-2027"
         ]
       },
@@ -5498,14 +5517,14 @@
         "name": "ハイアット リージェンシー 東京 / Nineteen Eighty Lounge and Bar",
         "hotel_name": null,
         "area_no": 6,
-        "genre": null,
-        "status": "general_only",
-        "attempted_at": "2026-12-02T00:58:40+09:00",
-        "confirmed_at": "2026-11-07T18:29:42+09:00",
+        "genre": "ラウンジ",
+        "status": "plan_confirmed",
+        "attempted_at": "2026-12-03T09:12:29+09:00",
+        "confirmed_at": "2026-12-03T09:11:42+09:00",
         "reason": null,
-        "note": "ホテル公式のニュース一覧で「冬の午後を優雅に包むフェスティブアフタヌーンティー」（2026年11月2日）の告知を確認。詳細はPDFのみで料金・期間は未確認",
+        "note": "TableCheck店舗ページのメニュー欄でピエール・エルメ・パリ フェスティブアフタヌーンティー2種の料金を確認（同欄に2026-2027カウントダウン企画も掲載）。公式ニュース一覧に2026年11月2日付で告知あり（詳細PDFは読めず）。提供期間は未確認",
         "urls": [
-          "https://hyattregencytokyo.com/",
+          "https://www.tablecheck.com/ja/hyattregencytokyo-nineteeneightyloungeandbar",
           "https://hyattregencytokyo.com/news/"
         ]
       },
