@@ -4769,138 +4769,6 @@
       "category_price_yen": 8200
     },
     {
-      "id": "c29",
-      "candidate_no": 29,
-      "origin": "list",
-      "name": "Lounge Momiji",
-      "hotel_name": "グランドプリンスホテル新高輪",
-      "area_no": 10,
-      "genre": "ラウンジ",
-      "address": "東京都港区高輪3-13-1 1F",
-      "station": null,
-      "source_site": "公式サイト",
-      "info_url": "https://www.princehotels.co.jp/shintakanawa/restaurant/momiji/",
-      "plans": [
-        {
-          "plan_name": "バラが彩る いちごとチョコレートのアフタヌーンティー",
-          "source_url": "https://www.princehotels.co.jp/shintakanawa/plan/momiji/afternoontea_winter_2027/",
-          "checked_at": "2026-12-07T07:22:12+09:00",
-          "price_yen": 7000,
-          "discount_price_yen": 6600,
-          "start": "2026-11-26",
-          "end": "2027-02-21",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "消費税込、別途サービス料13%。早割（利用日20日前まで）6,600円、SEIBU PRINCE CLUB会員 6,000円。Web予約限定、2名さまより",
-          "time_note": "平日 12:00NOON～最終入店6:00P.M.（3時間制）／土休日 1:00P.M.～最終入店6:00P.M.（2時間制）。除外日 12/31～1/3。前日5:00P.M.までの予約制",
-          "menu": "いちごフォンデュをはじめとするいちごとチョコレートのスイーツコレクション。果実味溢れるいちごゼリーの中に、ほろ苦いカカオが香るアミューズ／シグネチャー「ラザーニア」や、スコーンなど／旬のいちごと濃厚なチョコレートに、バラの香りを重ねたスイーツ／いちごの甘酸っぱさとチーズや肉の旨みが調和する、華やかなセイボリー",
-          "cc": null
-        },
-        {
-          "plan_name": "【クリスマスディナー】メインプレート付アフタヌーンティー",
-          "source_url": "https://www.princehotels.co.jp/shintakanawa/plan/momiji/Christmas-2026-afternoon-tea/",
-          "checked_at": "2026-12-07T07:22:22+09:00",
-          "price_yen": 9800,
-          "discount_price_yen": 9300,
-          "start": "2026-12-18",
-          "end": "2026-12-25",
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "消費税込、別途サービス料13%。早割（利用日20日前まで）9,300円、SEIBU PRINCE CLUB会員 8,800円。Web予約限定、2名さまより",
-          "time_note": "5:00P.M.～最終入店7:00P.M.（2時間制）。前日5:00P.M.までの予約制",
-          "menu": "バラが彩る いちごとチョコレートのアフタヌーンティー＋メインプレート（牛ホホ肉の赤ワイン煮込み）。果実味溢れるいちごゼリーの中に、ほろ苦いカカオが香るアミューズ／旬のいちごと濃厚なチョコレートに、バラの香りを重ねたスイーツ／いちごの甘酸っぱさとチーズや肉の旨みが調和する、華やかなセイボリー／シグネチャー「ラザーニア」や、シュトーレンなど",
-          "cc": null,
-          "season": [
-            "xmas"
-          ]
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 7000
-    },
-    {
-      "id": "c46",
-      "candidate_no": 46,
-      "origin": "list",
-      "name": "ル サロン ド ニナス 日比谷",
-      "hotel_name": null,
-      "area_no": 2,
-      "genre": "カフェ",
-      "address": "東京都千代田区有楽町1-5-2 東宝日比谷プロムナードビル2階",
-      "station": "日比谷駅",
-      "source_site": "公式サイト",
-      "info_url": "https://www.les-deux.co.jp/nns/shops/",
-      "plans": [
-        {
-          "plan_name": "【日比谷限定】季節のアフタヌーンティー（冬）",
-          "source_url": "https://www.les-deux.co.jp/nns/menu/",
-          "checked_at": "2026-12-07T07:22:44+09:00",
-          "price_yen": null,
-          "discount_price_yen": null,
-          "start": "2026-11-24",
-          "end": "2027-03-03",
-          "weekday_available": null,
-          "weekend_available": null,
-          "price_note": "料金は公式ページに記載なし。2名様より",
-          "time_note": "日比谷店限定メニュー。店舗営業時間 11:00-21:00（店内飲食ラストオーダー20:00）",
-          "menu": "[1ère assiette] 白い林檎のフロマージュグラッセ／マリー・アントワネットケーキ／白薔薇のパンナコッタ／ココスノーボール [2ème assiette] 焼き林檎のローズミニタルト／林檎とベリーの紅茶ゼリー／カリフラワーのヴルーテ [3ème assiette] 王妃のクロックムッシュ（りんごとチーズ）／マッシュルームとトリュフのキッシュ／スコーン（フランス産発酵ホイップバター＆バラとりんごのコンポート）",
-          "cc": null
-        }
-      ],
-      "category": "unknown",
-      "category_price_yen": null
-    },
-    {
-      "id": "x-272a790979",
-      "candidate_no": null,
-      "origin": "explore",
-      "name": "新宿プリンスホテル / 和風ダイニング&バー FUGA（風雅）25F",
-      "hotel_name": "新宿プリンスホテル",
-      "area_no": 6,
-      "genre": "ダイニング&バー",
-      "address": "東京都新宿区歌舞伎町1-30-1",
-      "station": null,
-      "source_site": "公式サイト",
-      "info_url": "https://www.princehotels.co.jp/shinjuku/restaurant/contents/afternoon/record_winter/",
-      "plans": [
-        {
-          "plan_name": "レコード＆クリスマスアフタヌーンティー ～音楽と迎えるクリスマス～",
-          "source_url": "https://www.princehotels.co.jp/shinjuku/restaurant/contents/afternoon/record_winter/",
-          "checked_at": "2026-12-07T07:23:50+09:00",
-          "price_yen": 7000,
-          "discount_price_yen": null,
-          "start": "2026-12-01",
-          "end": "2026-12-25",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "平日 一般7,000円（会員6,500円）／土日祝 一般7,500円（会員7,000円）。消費税込、別途サービス料13%",
-          "time_note": "2:30P.M. – 5:00P.M.（L.O. 4:30P.M.）、2時間制（お飲みもの含む）",
-          "menu": "パフェ：フォレノワール風クリスマスパフェ／スイーツ：ラズベリーゼリーとパンナコッタ、ラズベリームース（サンタの帽子）、紅茶ムース、イチゴのバームクーヘン、ショコラマカロン、トナカイチョコロール、シュトーレン風スコーン／セイボリー：ローストビーフ ベリーソース、クリスマス風カプレーゼ、ほうれん草のキッシュ、ビスク",
-          "cc": null,
-          "season": [
-            "xmas"
-          ]
-        },
-        {
-          "plan_name": "レコード＆ウィンターアフタヌーンティー ～冬を彩る音楽とスイーツ～",
-          "source_url": "https://www.princehotels.co.jp/shinjuku/restaurant/contents/afternoon/record_winter/",
-          "checked_at": "2026-12-07T07:23:50+09:00",
-          "price_yen": 6500,
-          "discount_price_yen": null,
-          "start": "2026-12-26",
-          "end": "2027-01-31",
-          "weekday_available": true,
-          "weekend_available": true,
-          "price_note": "平日 一般6,500円（会員6,000円）／土日祝 一般7,000円（会員6,500円）。消費税込、別途サービス料13%",
-          "time_note": "2:30P.M. – 5:00P.M.（L.O. 4:30P.M.）、2時間制（お飲みもの含む）。2026年11月1日～30日にも提供",
-          "menu": "パフェ：フォレノワール風パフェ／スイーツ：カシスゼリーとショコラパンナコッタ、ラズベリームース、紅茶ムース、イチゴのバームクーヘン、ショコラマカロン、ショコラロールケーキ、チョコスコーン／セイボリー：ローストビーフ ベリーソース、オリーブのアヒージョ風、スモークサーモンのタパス、ビスク",
-          "cc": null
-        }
-      ],
-      "category": "hotel",
-      "category_price_yen": 6500
-    },
-    {
       "id": "x-ae29870451",
       "candidate_no": null,
       "origin": "explore",
@@ -4996,10 +4864,92 @@
       ],
       "category": "hotel",
       "category_price_yen": 5600
+    },
+    {
+      "id": "c46",
+      "candidate_no": 46,
+      "origin": "list",
+      "name": "ル サロン ド ニナス 日比谷",
+      "hotel_name": null,
+      "area_no": 2,
+      "genre": "カフェ",
+      "address": "東京都千代田区有楽町1-5-2 東宝日比谷プロムナードビル2階",
+      "station": "日比谷駅",
+      "source_site": "公式サイト",
+      "info_url": "https://www.les-deux.co.jp/nns/shops/",
+      "plans": [
+        {
+          "plan_name": "【日比谷限定】季節のアフタヌーンティー（冬）",
+          "source_url": "https://www.les-deux.co.jp/nns/menu/",
+          "checked_at": "2026-12-07T07:22:44+09:00",
+          "price_yen": null,
+          "discount_price_yen": null,
+          "start": "2026-11-24",
+          "end": "2027-03-03",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "料金は公式ページに記載なし。2名様より",
+          "time_note": "日比谷店限定メニュー。店舗営業時間 11:00-21:00（店内飲食ラストオーダー20:00）",
+          "menu": "[1ère assiette] 白い林檎のフロマージュグラッセ／マリー・アントワネットケーキ／白薔薇のパンナコッタ／ココスノーボール [2ème assiette] 焼き林檎のローズミニタルト／林檎とベリーの紅茶ゼリー／カリフラワーのヴルーテ [3ème assiette] 王妃のクロックムッシュ（りんごとチーズ）／マッシュルームとトリュフのキッシュ／スコーン（フランス産発酵ホイップバター＆バラとりんごのコンポート）",
+          "cc": null
+        }
+      ],
+      "category": "unknown",
+      "category_price_yen": null
+    },
+    {
+      "id": "c29",
+      "candidate_no": 29,
+      "origin": "list",
+      "name": "Lounge Momiji",
+      "hotel_name": "グランドプリンスホテル新高輪",
+      "area_no": 10,
+      "genre": "ラウンジ",
+      "address": "東京都港区高輪3-13-1 1F",
+      "station": null,
+      "source_site": "公式サイト",
+      "info_url": "https://www.princehotels.co.jp/shintakanawa/restaurant/momiji/",
+      "plans": [
+        {
+          "plan_name": "バラが彩る いちごとチョコレートのアフタヌーンティー",
+          "source_url": "https://www.princehotels.co.jp/shintakanawa/plan/momiji/afternoontea_winter_2027/",
+          "checked_at": "2026-12-07T07:22:12+09:00",
+          "price_yen": 7000,
+          "discount_price_yen": 6600,
+          "start": "2026-11-26",
+          "end": "2027-02-21",
+          "weekday_available": true,
+          "weekend_available": true,
+          "price_note": "消費税込、別途サービス料13%。早割（利用日20日前まで）6,600円、SEIBU PRINCE CLUB会員 6,000円。Web予約限定、2名さまより",
+          "time_note": "平日 12:00NOON～最終入店6:00P.M.（3時間制）／土休日 1:00P.M.～最終入店6:00P.M.（2時間制）。除外日 12/31～1/3。前日5:00P.M.までの予約制",
+          "menu": "いちごフォンデュをはじめとするいちごとチョコレートのスイーツコレクション。果実味溢れるいちごゼリーの中に、ほろ苦いカカオが香るアミューズ／シグネチャー「ラザーニア」や、スコーンなど／旬のいちごと濃厚なチョコレートに、バラの香りを重ねたスイーツ／いちごの甘酸っぱさとチーズや肉の旨みが調和する、華やかなセイボリー",
+          "cc": null
+        },
+        {
+          "plan_name": "【クリスマスディナー】メインプレート付アフタヌーンティー",
+          "source_url": "https://www.princehotels.co.jp/shintakanawa/plan/momiji/Christmas-2026-afternoon-tea/",
+          "checked_at": "2026-12-07T07:22:22+09:00",
+          "price_yen": 9800,
+          "discount_price_yen": 9300,
+          "start": "2026-12-18",
+          "end": "2026-12-25",
+          "weekday_available": null,
+          "weekend_available": null,
+          "price_note": "消費税込、別途サービス料13%。早割（利用日20日前まで）9,300円、SEIBU PRINCE CLUB会員 8,800円。Web予約限定、2名さまより",
+          "time_note": "5:00P.M.～最終入店7:00P.M.（2時間制）。前日5:00P.M.までの予約制",
+          "menu": "バラが彩る いちごとチョコレートのアフタヌーンティー＋メインプレート（牛ホホ肉の赤ワイン煮込み）。果実味溢れるいちごゼリーの中に、ほろ苦いカカオが香るアミューズ／旬のいちごと濃厚なチョコレートに、バラの香りを重ねたスイーツ／いちごの甘酸っぱさとチーズや肉の旨みが調和する、華やかなセイボリー／シグネチャー「ラザーニア」や、シュトーレンなど",
+          "cc": null,
+          "season": [
+            "xmas"
+          ]
+        }
+      ],
+      "category": "hotel",
+      "category_price_yen": 7000
     }
   ],
   "progress": {
-    "updated_at": "2026-12-07T07:28:58+09:00",
+    "updated_at": "2026-12-07T07:32:37+09:00",
     "entries": {
       "c64": {
         "key": "c64",
@@ -6572,14 +6522,16 @@
         "area_no": 10,
         "genre": "ラウンジ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-12-07T07:22:37+09:00",
+        "attempted_at": "2026-12-07T07:32:37+09:00",
         "confirmed_at": "2026-12-07T07:22:22+09:00",
         "reason": null,
-        "note": "公式プラン詳細ページで冬のアフタヌーンティー（2026/11/26〜2027/2/21）とクリスマスのメインプレート付プラン（12/18〜25）を確認",
+        "note": "公式プラン詳細ページで冬のアフタヌーンティー（2026/11/26〜2027/2/21）とクリスマスのメインプレート付プラン（12/18〜25）を確認。以前の出典URLも再調査用に保持",
         "urls": [
           "https://www.princehotels.co.jp/shintakanawa/restaurant/momiji/",
           "https://www.princehotels.co.jp/shintakanawa/plan/momiji/afternoontea_winter_2027/",
-          "https://www.princehotels.co.jp/shintakanawa/plan/momiji/Christmas-2026-afternoon-tea/"
+          "https://www.princehotels.co.jp/shintakanawa/plan/momiji/Christmas-2026-afternoon-tea/",
+          "https://www.princehotels.co.jp/shintakanawa/plan/momiji/autumn-afternoon-tea-2026/",
+          "https://www.princehotels.co.jp/press/260807_06/"
         ]
       },
       "c1": {
@@ -6676,13 +6628,16 @@
         "area_no": 2,
         "genre": "カフェ",
         "status": "plan_confirmed",
-        "attempted_at": "2026-12-07T07:23:12+09:00",
+        "attempted_at": "2026-12-07T07:32:37+09:00",
         "confirmed_at": "2026-12-07T07:22:44+09:00",
         "reason": null,
-        "note": "公式メニューページで日比谷店限定の冬のアフタヌーンティー（2026/11/24〜2027/3/3）の期間・メニューを確認。料金は公式に記載なし（未確認）。オズモールは前回HTTP 403のため今回は再試行せず",
+        "note": "公式メニューページで日比谷店限定の冬のアフタヌーンティー（2026/11/24〜2027/3/3）の期間・メニューを確認。料金は公式に記載なし（未確認）。オズモールは前回HTTP 403のため今回は再試行せず。以前の出典URLも再調査用に保持",
         "urls": [
           "https://www.les-deux.co.jp/nns/menu/",
-          "https://www.les-deux.co.jp/nns/shops/"
+          "https://www.les-deux.co.jp/nns/shops/",
+          "https://www.les-deux.co.jp/nns/news/2026/20261116.html",
+          "https://www.enjoytokyo.jp/spot/l_20113068/",
+          "https://baila.hpplus.jp/blogs/ohno_mio/83857"
         ]
       },
       "c51": {
@@ -7135,13 +7090,14 @@
         "area_no": 8,
         "genre": "カフェ＆ダイニング",
         "status": "plan_confirmed",
-        "attempted_at": "2026-12-07T07:28:58+09:00",
+        "attempted_at": "2026-12-07T07:32:37+09:00",
         "confirmed_at": "2026-12-07T07:28:41+09:00",
         "reason": null,
-        "note": "公式アフタヌーンティーページでレッドジュエル クリスマス（〜12/28）と次回Sweet Rose Dance（2026/12/29〜2027/3/3）の期間・料金・メニューを確認",
+        "note": "公式アフタヌーンティーページでレッドジュエル クリスマス（〜12/28）と次回Sweet Rose Dance（2026/12/29〜2027/3/3）の期間・料金・メニューを確認。以前の出典URLも再調査用に保持",
         "urls": [
           "https://www.strings-group.jp/omotesando/restaurant/zelkova/info/zelkova-aft.html",
-          "https://bestcalendar.jp/press/167090"
+          "https://bestcalendar.jp/press/167090",
+          "https://bestcalendar.jp/press/155234"
         ]
       },
       "x-272a790979": {
@@ -7150,13 +7106,14 @@
         "name": "新宿プリンスホテル / 和風ダイニング&バー FUGA（風雅）25F",
         "hotel_name": "新宿プリンスホテル",
         "area_no": 6,
-        "genre": "ダイニング&バー",
-        "status": "plan_confirmed",
-        "attempted_at": "2026-12-07T07:24:07+09:00",
+        "genre": "日本料理",
+        "status": "excluded_genre",
+        "attempted_at": "2026-12-07T07:32:37+09:00",
         "confirmed_at": "2026-12-07T07:23:50+09:00",
         "reason": null,
-        "note": "リスト外探索。公式特集ページで冬・クリスマスのアフタヌーンティーの期間・料金・時間・メニューを確認",
+        "note": "リスト外探索。公式店舗ページのジャンルが「日本料理 カフェ・ラウンジ・バー」で主ジャンルが日本料理のため除外ジャンル（冬・クリスマスのアフタヌーンティー自体は公式特集ページで確認）",
         "urls": [
+          "https://www.princehotels.co.jp/shinjuku/restaurant/fuga/",
           "https://www.princehotels.co.jp/shinjuku/restaurant/contents/afternoon/record_winter/"
         ]
       },
